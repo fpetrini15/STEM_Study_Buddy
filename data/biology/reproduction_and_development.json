@@ -1,0 +1,1211 @@
+{
+  "title": "Reproduction and Development",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is asexual reproduction?"
+      },
+      "options": [
+        "Offspring come from one parent, without fusion of egg and sperm. Apart from mutation, they match that parent's genes.",
+        "Offspring come from the fusion of egg and sperm, so they combine genes from two parents.",
+        "One animal makes both eggs and sperm, and fertilization still joins those gametes.",
+        "Females produce offspring only from unfertilized eggs. Budding and splitting are not included."
+      ],
+      "answer": "Offspring come from one parent, without fusion of egg and sperm. Apart from mutation, they match that parent's genes.",
+      "explanation": "Asexual reproduction produces offspring from one parent, with no fusion of egg and sperm. Apart from mutation, the offspring match that parent's genes. A sponge can bud, or a fragment can grow into a new sponge. A planarian can reproduce by fission, separating into two flatworms of about the same size. Parthenogenesis is another form. A female produces offspring from an unfertilized egg, as many rotifers do. Budding, splitting, and parthenogenesis are all asexual. Sexual reproduction is the fusion of egg and sperm, so the offspring combine genes from two parents. A hermaphrodite makes both eggs and sperm. Fertilization can still join those gametes, so that reproduction is sexual. Making both gametes is not itself asexual reproduction."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every benefit of asexual reproduction."
+      },
+      "bank": [
+        "A mate is not required.",
+        "Many offspring can be produced quickly.",
+        "In a stable environment, offspring match a parent that is already successful there.",
+        "Offspring combine genes from two parents.",
+        "A changing environment is easy to meet because the offspring differ genetically.",
+        "Finding a mate is required before any offspring are produced."
+      ],
+      "answers": [
+        "A mate is not required.",
+        "Many offspring can be produced quickly.",
+        "In a stable environment, offspring match a parent that is already successful there."
+      ],
+      "explanation": "Asexual reproduction has three benefits. A mate is not required, so an animal living alone can still reproduce. A sponge can bud, and a planarian can reproduce by fission, and many offspring can be produced quickly. In a stable environment, the offspring match a parent that is already successful there, because they share that parent's genes apart from mutation. Combining genes from two parents is sexual reproduction. That mixing, not asexual reproduction, makes a changing environment easier to meet. Finding a mate is a cost of sexual reproduction, not a benefit of asexual reproduction."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every drawback of asexual reproduction."
+      },
+      "bank": [
+        "Apart from mutation, the offspring share the parent's genes.",
+        "If the environment changes, the offspring may all be poorly suited to it.",
+        "A disease that defeats the parent can defeat the offspring as well.",
+        "A mate is not required.",
+        "Many offspring can be produced quickly.",
+        "In a stable environment, offspring match a parent that is already successful there."
+      ],
+      "answers": [
+        "Apart from mutation, the offspring share the parent's genes.",
+        "If the environment changes, the offspring may all be poorly suited to it.",
+        "A disease that defeats the parent can defeat the offspring as well."
+      ],
+      "explanation": "Asexual reproduction has three drawbacks. Apart from mutation, the offspring share the parent's genes, so the population has little genetic variety. If the environment changes, those offspring may all be poorly suited to it. A disease that defeats the parent can defeat the offspring as well, because they have the same defenses. Needing no mate, producing many offspring quickly, and matching a successful parent in a stable environment are benefits, not drawbacks."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is parthenogenesis?"
+      },
+      "options": [
+        "An egg develops into an offspring without being fertilized.",
+        "A bud grows from the parent's body and becomes a new individual.",
+        "A piece of the parent breaks off and becomes a new individual.",
+        "One animal makes both eggs and sperm, and fertilization joins those gametes."
+      ],
+      "answer": "An egg develops into an offspring without being fertilized.",
+      "explanation": "Parthenogenesis is asexual reproduction in which an egg develops without being fertilized. Many rotifers produce females from unfertilized eggs. In honeybees, an unfertilized egg develops into a male. Some lizards are all female and also reproduce this way. A bud that grows from the parent's body is budding, as in a sponge or a hydra. A piece that breaks off and grows into a new individual is fragmentation, as when a sponge fragment becomes a new sponge. A planarian that separates into two individuals of about the same size is reproducing by fission. One animal that makes both eggs and sperm is a hermaphrodite. If fertilization joins those gametes, the reproduction is sexual."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is sexual reproduction?"
+      },
+      "options": [
+        "Offspring come from the fusion of egg and sperm, so they combine genes from two parents.",
+        "Offspring come from one parent, without fusion of egg and sperm. Apart from mutation, they match that parent's genes.",
+        "An egg develops into an offspring without being fertilized.",
+        "A bud grows from the parent's body and becomes a new individual."
+      ],
+      "answer": "Offspring come from the fusion of egg and sperm, so they combine genes from two parents.",
+      "explanation": "Sexual reproduction is the fusion of egg and sperm. The offspring combine genes from two parents, so they are not copies of either parent. A human and a frog reproduce this way when a sperm fertilizes an egg. A hermaphrodite makes both eggs and sperm. If those gametes fuse, the reproduction is still sexual. Offspring from one parent, with no fusion of gametes, are asexual. An egg that develops without fertilization is parthenogenesis. A bud that becomes a new individual is budding. A sponge can bud. Those three do not combine genes from two parents."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every benefit of sexual reproduction."
+      },
+      "bank": [
+        "Offspring combine genes from two parents.",
+        "A changing environment is easier to meet because the offspring differ genetically.",
+        "A disease that defeats one individual may spare others, because their genes differ.",
+        "A mate is not required.",
+        "Many offspring are produced as quickly as by asexual reproduction.",
+        "Apart from mutation, every offspring matches one parent's full set of genes."
+      ],
+      "answers": [
+        "Offspring combine genes from two parents.",
+        "A changing environment is easier to meet because the offspring differ genetically.",
+        "A disease that defeats one individual may spare others, because their genes differ."
+      ],
+      "explanation": "Sexual reproduction has three benefits. Offspring combine genes from two parents, so a population holds more genetic variety than a set of clones. A changing environment is easier to meet because the offspring differ. Some may suit the new conditions. A disease that defeats one individual may spare others, because their defenses are not all the same. Asexual reproduction needs no mate and can produce many offspring quickly. Apart from mutation, those offspring match one parent's genes. Those are benefits of asexual reproduction, not of sexual reproduction."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every drawback of sexual reproduction."
+      },
+      "bank": [
+        "A mate is required before offspring are produced.",
+        "The population usually grows more slowly than an asexual population.",
+        "In a stable environment, a successful set of genes is broken up.",
+        "Offspring combine genes from two parents.",
+        "A changing environment is easier to meet because the offspring differ genetically.",
+        "A disease that defeats one individual may spare others, because their genes differ."
+      ],
+      "answers": [
+        "A mate is required before offspring are produced.",
+        "The population usually grows more slowly than an asexual population.",
+        "In a stable environment, a successful set of genes is broken up."
+      ],
+      "explanation": "Sexual reproduction has three drawbacks. A mate is required before offspring are produced. In many animals only females produce offspring, and each offspring receives half of each parent's genes. An asexual population, in which every individual can reproduce, usually grows faster. This slower growth is the twofold cost of sex. In a stable environment, a successful set of genes is broken up, so the offspring may be less suited to that environment than the parent was. Combining genes, meeting a changing environment, and differing defenses against disease are benefits, not drawbacks."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is fission?"
+      },
+      "options": [
+        "The parent separates into two individuals of about the same size.",
+        "A new individual grows as an outgrowth of the parent and then detaches.",
+        "The body breaks into pieces, and a piece grows into a new individual.",
+        "An egg develops into an offspring without being fertilized."
+      ],
+      "answer": "The parent separates into two individuals of about the same size.",
+      "explanation": "Fission is asexual reproduction in which the parent separates into two individuals of about the same size. A sea anemone can split this way. A planarian can pinch across the middle, and each half regenerates into a whole flatworm. A new individual that grows as an outgrowth and then detaches is a bud. A hydra buds, and a sponge can bud too. A body that breaks into pieces, with a piece growing into a new animal, is fragmentation. An egg that develops without fertilization is parthenogenesis."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is budding?"
+      },
+      "options": [
+        "A new individual grows as an outgrowth of the parent and then detaches.",
+        "The parent separates into two individuals of about the same size.",
+        "The body breaks into pieces, and a piece grows into a new individual.",
+        "An egg develops into an offspring without being fertilized."
+      ],
+      "answer": "A new individual grows as an outgrowth of the parent and then detaches.",
+      "explanation": "Budding is asexual reproduction in which a new individual grows as an outgrowth of the parent and then detaches. A hydra forms a bud on its side. The bud develops a mouth and tentacles, then separates and lives on its own. A sponge can bud too. Fission separates the parent into two individuals of about the same size, as a planarian does. Fragmentation breaks the body into pieces, and a piece grows into a new animal. Parthenogenesis is an unfertilized egg developing into an offspring."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is fragmentation?"
+      },
+      "options": [
+        "The body breaks into pieces, and a piece grows into a new individual.",
+        "The parent separates into two individuals of about the same size.",
+        "A new individual grows as an outgrowth of the parent and then detaches.",
+        "An egg develops into an offspring without being fertilized."
+      ],
+      "answer": "The body breaks into pieces, and a piece grows into a new individual.",
+      "explanation": "Fragmentation is asexual reproduction in which the body breaks into pieces, and regeneration makes a new individual from a piece. A sponge fragment can grow into a new sponge. A sea star can grow a new body from an arm only if part of the central disc is attached to that arm. An arm alone does not become a sea star. Fission is a split into two individuals of about the same size. A planarian pinches across the middle that way. Budding is an outgrowth that detaches, as in a hydra. Parthenogenesis is an unfertilized egg developing into an offspring."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is gametogenesis?"
+      },
+      "options": [
+        "The production of gametes. Meiosis makes haploid eggs and sperm.",
+        "The fusion of an egg and a sperm, which forms a zygote.",
+        "Development of an egg into an offspring without fertilization.",
+        "Division of a fertilized egg into an embryo."
+      ],
+      "answer": "The production of gametes. Meiosis makes haploid eggs and sperm.",
+      "explanation": "Gametogenesis is the production of gametes, the eggs and sperm. Meiosis halves the chromosome number, so each gamete is haploid. It has one set of chromosomes. Spermatogenesis is gametogenesis in the testes, and it produces sperm. Oogenesis is gametogenesis in the ovaries, and it produces eggs. Fertilization is the fusion of an egg and a sperm. It forms a zygote and restores the full chromosome number. An egg that develops without fertilization is parthenogenesis. Division of a fertilized egg into an embryo comes after fertilization. It is not the making of the gametes."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is hermaphroditism?"
+      },
+      "options": [
+        "One individual produces both eggs and sperm.",
+        "Offspring come from one parent, without fusion of egg and sperm. Apart from mutation, they match that parent's genes.",
+        "An egg develops into an offspring without being fertilized.",
+        "Each individual is either male or female, and only those two sexes can mate."
+      ],
+      "answer": "One individual produces both eggs and sperm.",
+      "explanation": "Hermaphroditism means one individual produces both eggs and sperm. An earthworm is a hermaphrodite. Two earthworms mate, and each donates and receives sperm, so the reproduction is sexual. A tapeworm can fertilize its own eggs. Most sponges are hermaphrodites too. One sponge makes both eggs and sperm, often acting as one sex and then the other. Making both gametes is not asexual reproduction. Asexual reproduction uses no fusion of egg and sperm. Parthenogenesis is an unfertilized egg developing into an offspring. An animal with separate sexes is either male or female."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every benefit of hermaphroditism."
+      },
+      "bank": [
+        "Any other individual of the species can be a mate.",
+        "A sessile animal or a parasite can still reproduce when mates are rarely encountered.",
+        "Some can fertilize their own eggs if no partner is present.",
+        "Offspring are produced with no fusion of egg and sperm.",
+        "The individual maintains only one reproductive system.",
+        "Apart from mutation, every offspring matches the parent, and a mate is never involved."
+      ],
+      "answers": [
+        "Any other individual of the species can be a mate.",
+        "A sessile animal or a parasite can still reproduce when mates are rarely encountered.",
+        "Some can fertilize their own eggs if no partner is present."
+      ],
+      "explanation": "Hermaphroditism has three benefits. Each individual makes both eggs and sperm, so any other individual of the species can be a mate. There is no need to find one particular sex. That helps a sessile animal, such as a barnacle, which cannot go searching for a mate. It also helps a parasite, such as a tapeworm, which may rarely meet another of its species. Some hermaphrodites can fertilize their own eggs if no partner is present. A tapeworm can do this. Offspring produced with no fusion of gametes are asexual, not hermaphroditic. A hermaphrodite maintains two reproductive systems, not one. Asexual offspring match the parent. A hermaphrodite's offspring come from egg and sperm."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every drawback of hermaphroditism."
+      },
+      "bank": [
+        "Both reproductive systems must be built and maintained.",
+        "Self-fertilization gives offspring less genetic variety than mating with another individual.",
+        "Hermaphrodites that do not self-fertilize still need a mate.",
+        "Any other individual of the species can be a mate.",
+        "A sessile animal or a parasite can still reproduce when mates are rarely encountered.",
+        "Some can fertilize their own eggs if no partner is present."
+      ],
+      "answers": [
+        "Both reproductive systems must be built and maintained.",
+        "Self-fertilization gives offspring less genetic variety than mating with another individual.",
+        "Hermaphrodites that do not self-fertilize still need a mate."
+      ],
+      "explanation": "Hermaphroditism has three drawbacks. Both reproductive systems must be built and maintained, which costs energy. Self-fertilization gives offspring less genetic variety than mating with another individual, because both gametes come from the same parent. An earthworm does not self-fertilize. It still needs a mate, even though any other earthworm can be that mate. Being able to mate with any other individual, reproducing when encounters are rare, and self-fertilizing when alone are benefits, not drawbacks."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "True or false: Animals with simple body plans must have simple reproductive systems."
+      },
+      "options": [
+        "False",
+        "True"
+      ],
+      "answer": "False",
+      "explanation": "A simple body plan does not require a simple reproductive system. A tapeworm has no digestive tract. Most of each body segment is instead a set of reproductive organs. The tapeworm is a hermaphrodite, and it can fertilize its own eggs. That reproductive system is complex even though the body plan is simple. A sponge has no true tissues, and it still makes eggs and sperm and can also bud. The complexity of reproduction does not have to match the complexity of the body."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every way gametogenesis differs in human males and human females."
+      },
+      "bank": [
+        "One meiosis in a male produces four sperm. One meiosis in a female produces one egg and polar bodies.",
+        "Sperm production continues from puberty onward. Egg cells begin meiosis before birth and then pause for years.",
+        "A sperm finishes meiosis before it is released. An egg cell finishes meiosis only if a sperm fertilizes it.",
+        "Divisions that make sperm share the cytoplasm about equally. The egg keeps nearly all of the cytoplasm.",
+        "One meiosis in a female produces four eggs. One meiosis in a male produces one sperm.",
+        "Egg production runs without pause from puberty until death. Sperm production begins before birth and then stops.",
+        "Both sexes finish meiosis before the gamete leaves the gonad, and each meiosis makes four equal gametes."
+      ],
+      "answers": [
+        "One meiosis in a male produces four sperm. One meiosis in a female produces one egg and polar bodies.",
+        "Sperm production continues from puberty onward. Egg cells begin meiosis before birth and then pause for years.",
+        "A sperm finishes meiosis before it is released. An egg cell finishes meiosis only if a sperm fertilizes it.",
+        "Divisions that make sperm share the cytoplasm about equally. The egg keeps nearly all of the cytoplasm."
+      ],
+      "explanation": "Human gametogenesis differs in four ways. In the testes, spermatogenesis turns one meiosis into four sperm, and those divisions share the cytoplasm about equally. Sperm production continues from puberty onward, and a sperm finishes meiosis before it is released. In the ovaries, oogenesis begins before birth. Primary oocytes start meiosis and then pause for years. From puberty to menopause, usually one oocyte continues each month. The divisions are unequal, so one cell keeps nearly all the cytoplasm and becomes the egg. The small cells are polar bodies, and they do not become offspring. The egg cell is ovulated before meiosis is finished. It completes meiosis only if a sperm fertilizes it. A female does not make four eggs from one meiosis, and sperm production does not begin before birth and then stop."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence distinguishing a primary oocyte and a secondary oocyte in a human female."
+      },
+      "sentence": [
+        "A primary oocyte ",
+        null,
+        ". A secondary oocyte ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "forms before birth and pauses in prophase I of meiosis until puberty",
+        "forms when that pause ends, is ovulated, and finishes meiosis only if a sperm fertilizes it"
+      ],
+      "bank": [
+        "forms before birth and pauses in prophase I of meiosis until puberty",
+        "forms when that pause ends, is ovulated, and finishes meiosis only if a sperm fertilizes it",
+        "forms before birth, is ovulated each month, and has already finished meiosis",
+        "forms only after a sperm arrives, and it is the first cell of the embryo"
+      ],
+      "explanation": "A primary oocyte forms before birth. It starts meiosis and pauses in prophase I. The cell is diploid, with two sets of chromosomes. From puberty to menopause, usually one primary oocyte each month finishes meiosis I. That division is unequal. The cell that keeps nearly all the cytoplasm is the secondary oocyte. The small cell is the first polar body, and it does not become an offspring. The secondary oocyte pauses in metaphase II, and it is the cell that is ovulated. It finishes meiosis only if a sperm fertilizes it. That last division produces an ovum and a second polar body. The secondary oocyte has not already finished meiosis at ovulation. It does not form only after the sperm arrives. The fertilized egg is the zygote."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about where sperm are produced in a human male, from the organs to the tubes inside them."
+      },
+      "sentence": [
+        "Sperm are produced in the ",
+        null,
+        ", which sit in the ",
+        null,
+        ". Inside each testis, sperm form in the ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "testes",
+        "scrotum",
+        "seminiferous tubules"
+      ],
+      "bank": [
+        "testes",
+        "scrotum",
+        "seminiferous tubules",
+        "epididymis",
+        "ductus deferens",
+        "seminal vesicles"
+      ],
+      "explanation": "Sperm are produced in the testes, the male gonads. The testes sit in the scrotum, a sac outside the abdominal cavity. That location keeps them cooler than the rest of the body, which human sperm production requires. The scrotum holds the testes. It does not make sperm. Inside each testis, sperm form in the seminiferous tubules, tightly coiled tubes. Spermatogenesis happens along the walls of those tubules. Sperm then leave the tubules and mature and are stored in the epididymis. The ductus deferens, also called the vas deferens, carries sperm from the epididymis to the ejaculatory duct. The seminal vesicles add fluid to semen. They do not produce sperm."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the ductus deferens in human male reproduction?"
+      },
+      "options": [
+        "It carries sperm from the epididymis to the ejaculatory duct.",
+        "It is the short duct formed where the ductus deferens meets the seminal vesicle duct, and it empties into the urethra.",
+        "It carries semen out of the body through the penis, and it also carries urine.",
+        "Sperm mature and are stored here after they leave the seminiferous tubules."
+      ],
+      "answer": "It carries sperm from the epididymis to the ejaculatory duct.",
+      "explanation": "The ductus deferens, also called the vas deferens, is a muscular tube. During ejaculation it propels sperm from the epididymis to the ejaculatory duct. It runs from the scrotum into the abdomen and loops behind the bladder. Sperm mature and are stored in the epididymis after they leave the seminiferous tubules. The ejaculatory duct is the short duct formed where the ductus deferens meets the duct of a seminal vesicle. That duct passes through the prostate and empties into the urethra. The urethra then carries semen out through the penis. The same urethra carries urine from the bladder at other times. The ductus deferens carries sperm. It does not store them, and it does not open at the tip of the penis."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the ejaculatory duct in human male reproduction?"
+      },
+      "options": [
+        "It is the short duct formed where the ductus deferens meets the seminal vesicle duct, and it empties into the urethra.",
+        "It carries sperm from the epididymis to the ejaculatory duct.",
+        "It carries semen out of the body through the penis, and it also carries urine.",
+        "Sperm mature and are stored here after they leave the seminiferous tubules."
+      ],
+      "answer": "It is the short duct formed where the ductus deferens meets the seminal vesicle duct, and it empties into the urethra.",
+      "explanation": "Each ejaculatory duct is short. It forms where a ductus deferens meets the duct of a seminal vesicle. It passes through the prostate and empties sperm and seminal-vesicle fluid into the urethra. The ductus deferens is the longer tube that brings sperm from the epididymis to that meeting. Sperm mature and are stored in the epididymis before they enter the ductus deferens. The urethra then carries the semen out through the penis, and it also carries urine. The ejaculatory duct does not run the length of the penis, and it is not the storage site for sperm."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the urethra in human male reproduction?"
+      },
+      "options": [
+        "It carries semen out of the body through the penis, and it also carries urine.",
+        "It carries sperm from the epididymis to the ejaculatory duct.",
+        "It is the short duct formed where the ductus deferens meets the seminal vesicle duct, and it empties into the urethra.",
+        "Sperm mature and are stored here after they leave the seminiferous tubules."
+      ],
+      "answer": "It carries semen out of the body through the penis, and it also carries urine.",
+      "explanation": "In a human male, the urethra carries semen out of the body through the penis during ejaculation. The same tube carries urine from the bladder at other times. Semen enters the urethra from the two ejaculatory ducts. Each ejaculatory duct is the short passage formed where a ductus deferens meets a seminal vesicle duct, and it passes through the prostate. The ductus deferens brings sperm from the epididymis to that duct. Sperm mature and are stored in the epididymis after they leave the seminiferous tubules. The urethra is the last tube. It is the outlet for semen, and it is also the outlet for urine."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the seminal vesicles in human male reproduction?"
+      },
+      "options": [
+        "Most of the semen volume comes from here, including fructose that supplies energy to sperm.",
+        "A thin, milky fluid is added to semen here. It contains citrate, a nutrient for sperm, and enzymes that later make the semen liquid again.",
+        "Clear mucus is released into the urethra from here before ejaculation. The mucus neutralizes acidic urine left in the urethra.",
+        "Erectile tissue here fills with blood so the organ can enter the vagina and deliver semen."
+      ],
+      "answer": "Most of the semen volume comes from here, including fructose that supplies energy to sperm.",
+      "explanation": "The seminal vesicles are a pair of glands. Each one has a duct that meets a ductus deferens, and that meeting forms an ejaculatory duct. Their fluid is most of the volume of semen. It contains fructose, which supplies energy to sperm, plus mucus, a coagulating enzyme, and prostaglandins. The coagulating enzyme makes semen clot shortly after ejaculation. The prostate adds a different fluid. That fluid is thin and milky, and it contains citrate and anticoagulant enzymes that later make the clot liquid again. The bulbourethral glands release only a small amount of clear mucus into the urethra before ejaculation. That mucus neutralizes acidic urine left in the tube. The penis does not make this fluid. Its erectile tissue fills with blood so it can enter the vagina and deliver semen. Sperm are made in the seminiferous tubules, not in the seminal vesicles."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the prostate gland in human male reproduction?"
+      },
+      "options": [
+        "A thin, milky fluid is added to semen here. It contains citrate, a nutrient for sperm, and enzymes that later make the semen liquid again.",
+        "Most of the semen volume comes from here, including fructose that supplies energy to sperm.",
+        "Clear mucus is released into the urethra from here before ejaculation. The mucus neutralizes acidic urine left in the urethra.",
+        "Erectile tissue here fills with blood so the organ can enter the vagina and deliver semen."
+      ],
+      "answer": "A thin, milky fluid is added to semen here. It contains citrate, a nutrient for sperm, and enzymes that later make the semen liquid again.",
+      "explanation": "The prostate gland surrounds the urethra just below the bladder. The ejaculatory ducts pass through it and empty into the urethra. The prostate secretes its own fluid through small ducts directly into the urethra. That fluid is thin and milky. It contains citrate, a nutrient for sperm, and anticoagulant enzymes. Seminal-vesicle fluid has a coagulating enzyme, so semen clots after ejaculation. The prostate enzymes later break that clot down, and the semen becomes liquid again. Most of the semen volume, including fructose, comes from the seminal vesicles. The bulbourethral glands add clear mucus before ejaculation. That mucus neutralizes acidic urine remaining in the urethra. The penis delivers semen. Its erectile tissue fills with blood. The prostate does not produce sperm."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the bulbourethral glands in human male reproduction?"
+      },
+      "options": [
+        "Clear mucus is released into the urethra from here before ejaculation. The mucus neutralizes acidic urine left in the urethra.",
+        "Most of the semen volume comes from here, including fructose that supplies energy to sperm.",
+        "A thin, milky fluid is added to semen here. It contains citrate, a nutrient for sperm, and enzymes that later make the semen liquid again.",
+        "Erectile tissue here fills with blood so the organ can enter the vagina and deliver semen."
+      ],
+      "answer": "Clear mucus is released into the urethra from here before ejaculation. The mucus neutralizes acidic urine left in the urethra.",
+      "explanation": "The bulbourethral glands are a pair of small glands along the urethra, below the prostate. Before ejaculation they release clear mucus into the urethra. The mucus neutralizes acidic urine left in the tube, so the path is less harmful to sperm. That mucus can already carry some sperm. Most of the semen volume comes from the seminal vesicles, including fructose that supplies energy to sperm. The prostate adds the thin, milky fluid that contains citrate and the enzymes that later liquefy semen. The penis is the organ that enters the vagina. Its erectile tissue fills with blood so semen can be delivered. The bulbourethral glands do not make that erectile tissue, and they do not produce sperm."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the penis in human male reproduction?"
+      },
+      "options": [
+        "Erectile tissue here fills with blood so the organ can enter the vagina and deliver semen.",
+        "Most of the semen volume comes from here, including fructose that supplies energy to sperm.",
+        "A thin, milky fluid is added to semen here. It contains citrate, a nutrient for sperm, and enzymes that later make the semen liquid again.",
+        "Clear mucus is released into the urethra from here before ejaculation. The mucus neutralizes acidic urine left in the urethra."
+      ],
+      "answer": "Erectile tissue here fills with blood so the organ can enter the vagina and deliver semen.",
+      "explanation": "The penis contains the urethra and three cylinders of spongy erectile tissue. During arousal, arteries fill that tissue with blood. The swelling presses the veins shut, so the blood stays and the penis becomes erect. The erection lets the penis enter the vagina. Semen then leaves through the urethra. The seminal vesicles contribute most of the semen, including fructose. The prostate adds a thin, milky fluid with citrate and enzymes that later liquefy the semen. The bulbourethral glands release clear mucus into the urethra before ejaculation. That mucus neutralizes acidic urine left in the tube. The penis delivers semen. It does not produce sperm or the fluids of semen."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about the order of the human ovarian cycle."
+      },
+      "sentence": [
+        "In the follicular phase, the ",
+        null,
+        " matures inside the ",
+        null,
+        ". At ovulation the oocyte leaves the ovary and is drawn into the ",
+        null,
+        ". In the luteal phase the ruptured follicle stays in the ovary and becomes the ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "follicle",
+        "ovary",
+        "oviduct",
+        "corpus luteum"
+      ],
+      "bank": [
+        "follicle",
+        "ovary",
+        "oviduct",
+        "corpus luteum",
+        "uterus",
+        "vagina"
+      ],
+      "explanation": "The ovarian cycle proceeds in three steps, and the oocyte moves with it. In the follicular phase, a follicle matures inside an ovary. The ovary is the female gonad. A follicle is a cluster of cells in the ovary that holds and nourishes one oocyte. Several follicles may begin to grow, and usually one matures. The oocyte in that follicle is a primary oocyte that has been paused since before birth. As the follicle matures, the oocyte finishes meiosis I and becomes a secondary oocyte. At ovulation the follicle ruptures. The secondary oocyte leaves the ovary, and cilia sweep it into an oviduct. Fertilization, if it happens, usually takes place in the oviduct. The secondary oocyte finishes meiosis only if a sperm fertilizes it. In the luteal phase the ruptured follicle stays in the ovary and becomes the corpus luteum. The corpus luteum secretes estrogen and progesterone, which maintain the uterine lining. If no pregnancy begins, the corpus luteum breaks down, and another cycle can start. The uterus is the organ an embryo reaches later, for implantation. The follicle does not mature in the uterus, and the oocyte does not enter the uterus first. The vagina receives the penis and is the birth canal. It is not a step of the ovarian cycle."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens to the follicle after it releases the egg?"
+      },
+      "options": [
+        "It stays in the ovary and becomes the corpus luteum, which secretes estrogen and progesterone.",
+        "It follows the oocyte into the oviduct and becomes the site of fertilization.",
+        "It leaves the ovary and becomes the lining of the uterus.",
+        "It breaks down at once, and the ovary secretes testosterone until the next cycle."
+      ],
+      "answer": "It stays in the ovary and becomes the corpus luteum, which secretes estrogen and progesterone.",
+      "explanation": "After the follicle releases the egg, the oocyte is a secondary oocyte in the oviduct. The ruptured follicle stays in the ovary. During the luteal phase its remaining cells become the corpus luteum. The corpus luteum secretes estrogen and progesterone. Those hormones keep the uterine lining in place so it can receive an embryo. If no pregnancy begins, the corpus luteum breaks down, estrogen and progesterone fall, and the lining is shed. The follicle does not follow the oocyte. Fertilization, if it happens, usually occurs in the oviduct. The follicle does not become the uterus. The uterus is where an embryo implants later. Testosterone is produced by the testes and drives sperm production. The corpus luteum secretes estrogen and progesterone."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the uterus in human female reproduction?"
+      },
+      "options": [
+        "The embryo implants in the lining here and develops here.",
+        "The penis and sperm are received here, and the baby later passes out through this birth canal.",
+        "The oocyte is drawn here after ovulation, and fertilization usually occurs here.",
+        "A follicle matures here, and after ovulation the corpus luteum secretes estrogen and progesterone."
+      ],
+      "answer": "The embryo implants in the lining here and develops here.",
+      "explanation": "The uterus is a thick, muscular organ. Its inner lining is the endometrium. Estrogen and progesterone from the corpus luteum thicken that lining. If an embryo forms, it implants in the endometrium and develops in the uterus. The muscular wall contracts during labor and pushes the baby out. If no pregnancy begins, the corpus luteum breaks down and the lining is shed. The vagina is the canal that receives the penis and sperm. The baby then passes out through the vagina, so the vagina is the birth canal. The oocyte is drawn into the oviduct after ovulation, and fertilization usually occurs there. A follicle matures in the ovary. After ovulation the ruptured follicle stays in the ovary and becomes the corpus luteum, which secretes estrogen and progesterone."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the vagina in human female reproduction?"
+      },
+      "options": [
+        "The penis and sperm are received here, and the baby later passes out through this birth canal.",
+        "The embryo implants in the lining here and develops here.",
+        "The oocyte is drawn here after ovulation, and fertilization usually occurs here.",
+        "A follicle matures here, and after ovulation the corpus luteum secretes estrogen and progesterone."
+      ],
+      "answer": "The penis and sperm are received here, and the baby later passes out through this birth canal.",
+      "explanation": "The vagina is an elastic muscular canal. During copulation it receives the penis, and semen is deposited here. Sperm then pass through the cervix into the uterus and on toward the oviduct. The vagina is also the birth canal. During labor the uterus contracts and pushes the baby out through the vagina. Menstrual flow leaves through the vagina as well. The embryo implants in the endometrium, the lining of the uterus, and develops in the uterus. The oocyte is drawn into the oviduct after ovulation, and fertilization usually occurs in the oviduct. A follicle matures in the ovary. The corpus luteum that forms there secretes estrogen and progesterone. The vagina does not produce those hormones, and it is not the site of implantation."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the cost and the benefit of shedding the endometrium?"
+      },
+      "options": [
+        "Shedding blood and tissue is expensive, but reproduction can continue year-round instead of only during heat.",
+        "Shedding is cheap, and mating is limited to a heat period, as in an estrous cycle.",
+        "The endometrium is reabsorbed, which avoids blood loss and restricts mating to estrus.",
+        "The lining stays thick all year, so there is no cost and reproduction occurs only during heat."
+      ],
+      "answer": "Shedding blood and tissue is expensive, but reproduction can continue year-round instead of only during heat.",
+      "explanation": "If no embryo implants, the corpus luteum breaks down. Estrogen and progesterone fall, and the endometrium is shed. That blood and tissue leave through the vagina, and the lining must be rebuilt. Losing tissue and rebuilding it is expensive. The benefit of this menstrual cycle is that reproduction is not confined to a heat period. Cycles continue through the year, so reproductive potential is year-round. A human female can be sexually receptive across the cycle, not only around ovulation. Many other mammals have an estrous cycle instead. If no pregnancy begins, the uterus reabsorbs the endometrium, and there is no menstrual flow. The female is receptive mainly during estrus, called heat. A dog comes into heat and mates then. Reabsorbing the lining, restricting mating to heat, and keeping the lining thick all year are not the human pattern. In a human, the lining thickens under estrogen and progesterone and is shed when those hormones fall."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every main event of animal embryonic development."
+      },
+      "bank": [
+        "Fertilization",
+        "Cleavage",
+        "Gastrulation",
+        "Organogenesis",
+        "Gametogenesis",
+        "Ovulation",
+        "Menstruation"
+      ],
+      "answers": [
+        "Fertilization",
+        "Cleavage",
+        "Gastrulation",
+        "Organogenesis"
+      ],
+      "explanation": "Animal embryonic development has four main events, in this order. Fertilization is the fusion of a sperm and an egg. It forms a diploid zygote and starts development. In a human this usually happens in the oviduct. The secondary oocyte finishes meiosis only if that sperm fertilizes it. Cleavage is the series of rapid cell divisions that follows. The embryo divides without growing much, and the cells form a blastula, a hollow ball. Gastrulation rearranges the blastula into a gastrula. Cell movements produce the germ layers that will build the body. In a frog and a human those layers are the ectoderm, the mesoderm, and the endoderm. Organogenesis is the formation of organs from those layers. A neural tube, a heart, and the other organs take shape during this event. Gametogenesis is the making of eggs and sperm, and it comes before fertilization. Ovulation releases the secondary oocyte from the ovary. Menstruation sheds the endometrium when no pregnancy continues. Those three events do not build the embryo."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during fertilization?"
+      },
+      "options": [
+        "A sperm and an egg fuse, forming a diploid zygote and starting development.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula.",
+        "The blastula folds inward, germ layers form, and the opening of the gastrula is the blastopore.",
+        "The germ layers form organs, including the nervous system from the ectoderm and the gut lining from the endoderm."
+      ],
+      "answer": "A sperm and an egg fuse, forming a diploid zygote and starting development.",
+      "explanation": "During fertilization a sperm fuses with an egg. The zygote is diploid. It has one set of chromosomes from the egg and one set from the sperm. Each gamete was haploid. In a human this usually happens in the oviduct, and the secondary oocyte finishes meiosis only if that sperm fertilizes it. After the membranes fuse, the cortical reaction at the egg surface keeps additional sperm from contributing chromosomes. Cleavage comes next. The zygote divides repeatedly without growing much, and the cells form a blastula, a hollow ball with a fluid-filled cavity, the blastocoel. Gastrulation folds that ball inward. The embryo is then a gastrula, germ layers form, and the opening is the blastopore. Organogenesis builds organs from those layers. The ectoderm forms the epidermis and the nervous system. The endoderm forms the lining of the digestive tract."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during cleavage?"
+      },
+      "options": [
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula.",
+        "A sperm and an egg fuse, forming a diploid zygote and starting development.",
+        "The blastula folds inward, germ layers form, and the opening of the gastrula is the blastopore.",
+        "The germ layers form organs, including the nervous system from the ectoderm and the gut lining from the endoderm."
+      ],
+      "answer": "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula.",
+      "explanation": "Cleavage follows fertilization. The zygote divides by mitosis again and again. The embryo does not grow much between divisions, so the cells get smaller. Those cells form a blastula, a hollow ball. The fluid-filled cavity inside is the blastocoel. A solid ball of cells, a morula, can come before the blastula. The germ layers have not formed yet. Fertilization is the earlier fusion of sperm and egg that produced the diploid zygote. Gastrulation comes after cleavage. The blastula folds inward, the gastrula forms germ layers, and the opening is the blastopore. Organogenesis is later still. The ectoderm forms the epidermis and the nervous system, and the endoderm forms the lining of the digestive tract."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during gastrulation?"
+      },
+      "options": [
+        "The blastula folds inward, germ layers form, and the opening of the gastrula is the blastopore.",
+        "A sperm and an egg fuse, forming a diploid zygote and starting development.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula.",
+        "The germ layers form organs, including the nervous system from the ectoderm and the gut lining from the endoderm."
+      ],
+      "answer": "The blastula folds inward, germ layers form, and the opening of the gastrula is the blastopore.",
+      "explanation": "Gastrulation follows cleavage. The blastula, a hollow ball with a blastocoel, folds inward and becomes a gastrula. Cell movements produce the germ layers. In a frog and a human there are three. The ectoderm is outer, the mesoderm is in the middle, and the endoderm is inner. A cnidarian forms only the ectoderm and the endoderm. The opening of the gastrula is the blastopore. A frog and a human are deuterostomes, so the anus develops from the blastopore. An earthworm is a protostome, so the mouth develops from the blastopore. Fertilization is the fusion that made the zygote. Cleavage is the divisions that made the blastula. Organogenesis comes after gastrulation. The layers then form organs. The ectoderm forms the epidermis and the nervous system, and the endoderm forms the lining of the digestive tract."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during organogenesis?"
+      },
+      "options": [
+        "The germ layers form organs, including the nervous system from the ectoderm and the gut lining from the endoderm.",
+        "A sperm and an egg fuse, forming a diploid zygote and starting development.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula.",
+        "The blastula folds inward, germ layers form, and the opening of the gastrula is the blastopore."
+      ],
+      "answer": "The germ layers form organs, including the nervous system from the ectoderm and the gut lining from the endoderm.",
+      "explanation": "Organogenesis follows gastrulation. Regions of the germ layers become organs. The ectoderm forms the epidermis and the nervous system. In a frog and a human, the neural tube folds up from the ectoderm and becomes the brain and spinal cord. The mesoderm forms the muscles and most of the organs between the gut and the epidermis, including the heart. The endoderm forms the lining of the digestive tract and organs that develop from that lining, such as the liver. Fertilization is the fusion of sperm and egg that made the diploid zygote. Cleavage divides that zygote into a blastula, a hollow ball with a blastocoel. Gastrulation folds the blastula inward, forms the germ layers, and leaves the blastopore as the opening of the gastrula. Organogenesis uses those layers. It does not create them."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence ordering the steps of fertilization."
+      },
+      "sentence": [
+        "First, the ",
+        null,
+        " releases enzymes from the sperm tip. Next, ",
+        null,
+        " joins the sperm and egg plasma membranes. Then the ",
+        null,
+        " releases granules from the egg cortex and helps keep other sperm out."
+      ],
+      "blanks": [
+        "acrosomal reaction",
+        "membrane fusion",
+        "cortical reaction"
+      ],
+      "bank": [
+        "acrosomal reaction",
+        "membrane fusion",
+        "cortical reaction",
+        "cleavage",
+        "ovulation"
+      ],
+      "explanation": "Fertilization follows this order. The acrosomal reaction comes first. The acrosome is a vesicle in the sperm head. When the sperm meets the egg coat, that vesicle releases hydrolytic enzymes. In a sea urchin the coat is a jelly layer. The enzymes digest a path through it, and proteins on the sperm bind receptors on the egg. In a human the outer coat is the zona pellucida, and the acrosomal enzymes help the sperm cross it. Membrane fusion comes next. The sperm plasma membrane joins the egg plasma membrane, and the sperm nucleus enters the egg. The egg and sperm nuclei then combine, forming the diploid zygote. The cortical reaction follows membrane fusion. Vesicles in the egg cortex, the cortical granules, release their contents outside the egg. In a sea urchin this hardens the vitelline layer into a fertilization envelope and removes sperm-binding receptors. In a human it hardens the zona pellucida. This slow block helps keep more sperm from entering. A fast change in the egg membrane can also block extra sperm just after fusion, before that envelope is finished. Cleavage is the cell division that begins after fertilization. Ovulation released the secondary oocyte earlier. Neither one is a step of sperm entry."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during the acrosomal reaction?"
+      },
+      "options": [
+        "Enzymes from a vesicle in the sperm head digest a path through the egg coat, and the sperm binds receptors on the egg.",
+        "The sperm and egg plasma membranes join, and the sperm nucleus enters the egg.",
+        "Granules in the egg cortex release their contents, which hardens the egg coat and helps keep other sperm out.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula."
+      ],
+      "answer": "Enzymes from a vesicle in the sperm head digest a path through the egg coat, and the sperm binds receptors on the egg.",
+      "explanation": "The acrosomal reaction is the first step of fertilization. The acrosome is a vesicle in the sperm head. When the sperm meets the egg coat, that vesicle releases hydrolytic enzymes. In a sea urchin the coat is a jelly layer. The enzymes digest a path through it, and proteins on the sperm bind receptors on the egg. In a human the outer coat is the zona pellucida, and these enzymes help the sperm cross it. Membrane fusion comes next. The sperm plasma membrane joins the egg plasma membrane, and the sperm nucleus enters the egg. The cortical reaction follows fusion. Cortical granules in the egg release their contents, harden the egg coat, and help keep other sperm out. Cleavage comes after fertilization. The zygote then divides into a blastula, a hollow ball of cells. The acrosomal reaction is the sperm's enzymes opening a path. It is not the joining of the membranes or the egg's granule release."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during membrane fusion?"
+      },
+      "options": [
+        "The sperm and egg plasma membranes join, and the sperm nucleus enters the egg.",
+        "Enzymes from a vesicle in the sperm head digest a path through the egg coat, and the sperm binds receptors on the egg.",
+        "Granules in the egg cortex release their contents, which hardens the egg coat and helps keep other sperm out.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula."
+      ],
+      "answer": "The sperm and egg plasma membranes join, and the sperm nucleus enters the egg.",
+      "explanation": "Membrane fusion follows the acrosomal reaction. The sperm plasma membrane joins the egg plasma membrane, and the sperm nucleus enters the egg. The egg and sperm nuclei then combine, forming the diploid zygote. In a human this usually happens in the oviduct, and the secondary oocyte finishes meiosis only if that sperm enters. The acrosomal reaction was the earlier step. Enzymes from the acrosome, a vesicle in the sperm head, digested a path through the egg coat. The cortical reaction comes after the membranes join. Cortical granules release their contents and harden the coat so more sperm are kept out. Cleavage is later. The zygote divides into a blastula. Membrane fusion is the joining of the two plasma membranes. It is not the enzyme release, and it is not the granule release."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens during the cortical reaction?"
+      },
+      "options": [
+        "Granules in the egg cortex release their contents, which hardens the egg coat and helps keep other sperm out.",
+        "Enzymes from a vesicle in the sperm head digest a path through the egg coat, and the sperm binds receptors on the egg.",
+        "The sperm and egg plasma membranes join, and the sperm nucleus enters the egg.",
+        "The zygote divides repeatedly without growing much, forming a hollow ball of cells called a blastula."
+      ],
+      "answer": "Granules in the egg cortex release their contents, which hardens the egg coat and helps keep other sperm out.",
+      "explanation": "The cortical reaction follows membrane fusion. Vesicles in the egg cortex, the cortical granules, release their contents outside the egg. In a sea urchin this hardens the vitelline layer into a fertilization envelope and removes sperm-binding receptors. In a human it hardens the zona pellucida. This slow block helps keep more sperm from entering, so the zygote receives chromosomes from one sperm. In a sea urchin a fast change in the egg membrane can also block extra sperm just after fusion, before that envelope is finished. That fast change is not the release of cortical granules. The acrosomal reaction was first. Enzymes from the sperm head digested a path through the egg coat. Membrane fusion then joined the plasma membranes and let the sperm nucleus enter. Cleavage comes after fertilization. The zygote divides into a blastula. The cortical reaction is the egg's granule release. It does not digest the coat, and it does not join the two membranes."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence distinguishing a morula and a blastula."
+      },
+      "sentence": [
+        "A morula is ",
+        null,
+        ". A blastula is ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "a solid ball of cells with no cavity, formed during cleavage before a cavity appears",
+        "a hollow ball of cells with a fluid-filled blastocoel, formed by cleavage before gastrulation"
+      ],
+      "bank": [
+        "a solid ball of cells with no cavity, formed during cleavage before a cavity appears",
+        "a hollow ball of cells with a fluid-filled blastocoel, formed by cleavage before gastrulation",
+        "an embryo that has folded inward, with germ layers forming and a blastopore as the opening",
+        "a single diploid cell formed when a sperm nucleus and an egg nucleus combine"
+      ],
+      "explanation": "Cleavage divides the zygote into many smaller cells. Early on, those cells form a morula, a solid ball with no cavity. Fluid then collects inside the ball. The embryo is now a blastula, a hollow ball. The cavity is the blastocoel. In a human this hollow stage is called a blastocyst. Gastrulation comes after the blastula. The ball folds inward, germ layers form, and the opening is the blastopore. That embryo is a gastrula. The zygote is the single diploid cell formed when the sperm and egg nuclei combine. It comes before cleavage, so it is neither the solid ball nor the hollow ball. A frog and a human both pass through a solid stage and then a hollow stage during cleavage. The morula has no blastocoel. The blastula does."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence distinguishing the animal pole and the vegetal pole of a frog egg."
+      },
+      "sentence": [
+        "The animal pole is ",
+        null,
+        ". The vegetal pole is ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "the end with little yolk, where cleavage is faster and the cells stay smaller",
+        "the yolk-rich end, where yolk slows cleavage and the cells are larger"
+      ],
+      "bank": [
+        "the end with little yolk, where cleavage is faster and the cells stay smaller",
+        "the yolk-rich end, where yolk slows cleavage and the cells are larger",
+        "the fluid-filled cavity inside the blastula",
+        "the solid ball of cells that forms before a cavity appears"
+      ],
+      "explanation": "A frog egg has yolk packed toward one end. That end is the vegetal pole. The yolk slows cleavage there, so the cells stay larger. The opposite end is the animal pole. It has little yolk, and in a frog it is the dark, pigmented end. Cleavage furrows pass through it more easily, so those cells divide faster and stay smaller. The blastocoel, the fluid-filled cavity of the blastula, forms toward the animal pole. During gastrulation, cells from the animal pole spread over the yolk-rich vegetal cells. The blastocoel is a cavity, not a pole. The morula is the solid ball of cells that forms before that cavity appears. A human egg has very little yolk, so these two poles are much less obvious than in a frog."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence distinguishing holoblastic and meroblastic cleavage."
+      },
+      "sentence": [
+        "Holoblastic cleavage is ",
+        null,
+        ". Meroblastic cleavage is ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "complete division of the egg, and it occurs when yolk is little or moderate, as in a human or a frog",
+        "incomplete division of a yolk-rich egg, as in a bird, where only a disc of cells at the animal pole divides"
+      ],
+      "bank": [
+        "complete division of the egg, and it occurs when yolk is little or moderate, as in a human or a frog",
+        "incomplete division of a yolk-rich egg, as in a bird, where only a disc of cells at the animal pole divides",
+        "complete division of a bird egg, so the whole mass of yolk splits into cells",
+        "incomplete division of a frog egg, so the vegetal half never becomes cells"
+      ],
+      "explanation": "Holoblastic cleavage divides the whole egg. It happens when yolk is little or moderate. A human egg has very little yolk, and the cleavage furrow passes all the way through. A frog egg has moderate yolk packed at the vegetal pole. The furrow is slower there, and those cells are larger, but it still cuts through the whole egg. That complete but unequal division is holoblastic. A sea urchin egg also divides completely. Meroblastic cleavage is incomplete. It happens when yolk is so plentiful that the furrow cannot cut through it. A bird egg, and a bird is a reptile, has a huge yolk. Cleavage is limited to a disc of cytoplasm at the animal pole, and the yolk itself stays undivided. The whole yolk of a bird egg does not split into cells. The vegetal half of a frog egg does become cells. Those cells are simply larger because the yolk slows the furrow."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about how human cleavage differs once the embryo becomes hollow."
+      },
+      "sentence": [
+        "The hollow stage is a blastocyst. The ",
+        null,
+        " becomes the embryo. The ",
+        null,
+        " is the outer layer that implants in the endometrium and helps form the placenta."
+      ],
+      "blanks": [
+        "inner cell mass",
+        "trophoblast"
+      ],
+      "bank": [
+        "inner cell mass",
+        "trophoblast",
+        "blastocoel",
+        "morula"
+      ],
+      "explanation": "Human cleavage is holoblastic, because the egg has very little yolk, but it is slower than cleavage in a frog or a sea urchin. The solid ball is still a morula. The hollow stage is a blastocyst, the mammalian form of the blastula. Its cells are sorted into two groups. The inner cell mass is the cluster inside the cavity, and it becomes the embryo. The trophoblast is the outer cell layer. It releases enzymes that let the blastocyst implant in the endometrium, the lining of the uterus. It also helps form the chorion, the outer membrane that becomes part of the placenta. The blastocoel is the fluid-filled cavity. It does not become the embryo or the placenta. The morula is the earlier solid ball, before these two groups separate. A frog blastula is a hollow ball, and its cells are not split into an inner cell mass and a trophoblast."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every structure that develops from the endoderm."
+      },
+      "bank": [
+        "Lining of the digestive tract",
+        "Lining of the respiratory tract",
+        "Liver",
+        "Pancreas",
+        "Thymus",
+        "Thyroid",
+        "Skeleton",
+        "Dermis",
+        "Epidermis",
+        "Nervous system"
+      ],
+      "answers": [
+        "Lining of the digestive tract",
+        "Lining of the respiratory tract",
+        "Liver",
+        "Pancreas",
+        "Thymus",
+        "Thyroid"
+      ],
+      "explanation": "The endoderm is the inner germ layer. It forms the lining of the digestive tract. The muscles of the gut wall are mesoderm, so the whole wall is not endoderm. It also forms the lining of the respiratory tract. The liver, pancreas, thymus, and thyroid develop from pockets of that lining. In a frog and a human, the liver is an endoderm organ. The skeleton and the dermis come from the mesoderm. The epidermis and the nervous system come from the ectoderm. A cnidarian has an endoderm and an ectoderm, and it has no mesoderm."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every structure that develops from the mesoderm."
+      },
+      "bank": [
+        "Skeleton",
+        "Muscles",
+        "Circulatory system",
+        "Gonads",
+        "Kidneys",
+        "Dermis",
+        "Epidermis",
+        "Lining of the digestive tract",
+        "Nervous system",
+        "Thyroid"
+      ],
+      "answers": [
+        "Skeleton",
+        "Muscles",
+        "Circulatory system",
+        "Gonads",
+        "Kidneys",
+        "Dermis"
+      ],
+      "explanation": "The mesoderm is the middle germ layer. It forms the skeleton, the muscles, and the circulatory system. The heart is part of that circulatory system. It also forms the gonads and the kidneys. The dermis, the deeper layer of the skin, is mesoderm. The epidermis, the surface of the skin, is ectoderm. The nervous system is ectoderm too. The lining of the digestive tract and the thyroid are endoderm. A cnidarian never forms a mesoderm, so it does not build a skeleton or a circulatory system from that layer."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every structure that develops from the ectoderm."
+      },
+      "bank": [
+        "Epidermis",
+        "Nervous system",
+        "Sense organs",
+        "Dermis",
+        "Skeleton",
+        "Lining of the digestive tract",
+        "Liver"
+      ],
+      "answers": [
+        "Epidermis",
+        "Nervous system",
+        "Sense organs"
+      ],
+      "explanation": "The ectoderm is the outer germ layer. It forms the epidermis, the outer layer of the skin. It also forms the nervous system and the sense organs. In a frog and a human, the neural tube folds up from the ectoderm and becomes the brain and spinal cord. The eye and the inner ear develop from ectoderm as well. The dermis under the epidermis is mesoderm. The skeleton and the muscles are mesoderm too. The lining of the digestive tract and the liver are endoderm. The ectoderm does not make the deeper skin layer or the gut lining."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is neurulation?"
+      },
+      "options": [
+        "Ectoderm folds into a neural tube, which becomes the brain and spinal cord.",
+        "Paired blocks of mesoderm beside the neural tube form vertebrae, associated muscles, and dermis.",
+        "The blastula folds inward, germ layers form, and the opening is the blastopore.",
+        "The outer cell layer of the blastocyst implants in the endometrium and helps form the placenta."
+      ],
+      "answer": "Ectoderm folds into a neural tube, which becomes the brain and spinal cord.",
+      "explanation": "Neurulation happens during organogenesis in a frog and a human. A region of ectoderm thickens into a neural plate and then folds into a neural tube. That tube becomes the brain and spinal cord. The notochord, a rod of mesoderm under the tube, helps signal the ectoderm to fold. Cells at the edges of the folds, the neural crest, migrate and contribute to the peripheral nervous system. Somites are a different structure. They are paired blocks of mesoderm beside the neural tube, and they form vertebrae, the muscles associated with the backbone, and dermis along the back. Gastrulation was earlier. The blastula folded inward, germ layers formed, and the opening was the blastopore. The trophoblast is the outer layer of a human blastocyst. It implants in the endometrium and helps form the placenta. Neurulation is the folding of ectoderm into the neural tube."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What are somites?"
+      },
+      "options": [
+        "Paired blocks of mesoderm beside the neural tube form vertebrae, associated muscles, and dermis.",
+        "Ectoderm folds into a neural tube, which becomes the brain and spinal cord.",
+        "The blastula folds inward, germ layers form, and the opening is the blastopore.",
+        "The outer cell layer of the blastocyst implants in the endometrium and helps form the placenta."
+      ],
+      "answer": "Paired blocks of mesoderm beside the neural tube form vertebrae, associated muscles, and dermis.",
+      "explanation": "Somites form during organogenesis. They are paired blocks of mesoderm lined up on both sides of the neural tube. They give rise to the vertebrae, the muscles associated with the backbone, and the dermis along the back. Other mesoderm builds other organs. The kidneys and the gonads come from mesoderm next to the somites, and the heart comes from mesoderm as well. Those organs are not somites. Neurulation is the folding of ectoderm into the neural tube, which becomes the brain and spinal cord. Gastrulation came earlier, when the blastula folded inward and the germ layers formed. The trophoblast is the outer layer of a human blastocyst. It implants in the endometrium and helps form the placenta. Somites are mesoderm blocks. They are not the neural tube."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the chorion?"
+      },
+      "options": [
+        "It is the outer membrane. In a shelled egg it exchanges gases, and in a human it becomes part of the placenta.",
+        "It holds the embryo in fluid and cushions it.",
+        "In a shelled egg it stores wastes and helps exchange gases. In a human its blood vessels help form the umbilical cord.",
+        "It carries stored food to the embryo inside a shelled egg."
+      ],
+      "answer": "It is the outer membrane. In a shelled egg it exchanges gases, and in a human it becomes part of the placenta.",
+      "explanation": "The chorion is the outer membrane around the embryo. In a lizard or a bird, oxygen crosses the shell and then this membrane. The allantois joins that gas exchange and also stores wastes. In a human, the trophoblast helps form the chorion, and the chorion becomes part of the placenta. Gases, nutrients, and wastes pass there between the embryo and the mother's blood. The amnion is the sac inside the chorion. It holds the embryo in fluid and cushions it. The yolk sac carries stored food in a shelled egg. A frog has none of these membranes. Its egg is laid in water."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the amnion?"
+      },
+      "options": [
+        "It holds the embryo in fluid and cushions it.",
+        "It is the outer membrane. In a shelled egg it exchanges gases, and in a human it becomes part of the placenta.",
+        "In a shelled egg it stores wastes and helps exchange gases. In a human its blood vessels help form the umbilical cord.",
+        "It carries stored food to the embryo inside a shelled egg."
+      ],
+      "answer": "It holds the embryo in fluid and cushions it.",
+      "explanation": "The amnion holds the embryo in a fluid-filled cavity. The fluid cushions the embryo and keeps it from drying out. A bird embryo has this sac inside the shell. A human embryo has it inside the uterus. The chorion lies outside the amnion. In a shelled egg the chorion exchanges gases, and in a human it becomes part of the placenta. The allantois stores wastes in a shelled egg. In a human its blood vessels help form the umbilical cord. The yolk sac carries stored food in a bird egg. The amnion is the cushion of fluid. It does not store the yolk or the wastes."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the role of the allantois?"
+      },
+      "options": [
+        "In a shelled egg it stores wastes and helps exchange gases. In a human its blood vessels help form the umbilical cord.",
+        "It is the outer membrane. In a shelled egg it exchanges gases, and in a human it becomes part of the placenta.",
+        "It holds the embryo in fluid and cushions it.",
+        "It carries stored food to the embryo inside a shelled egg."
+      ],
+      "answer": "In a shelled egg it stores wastes and helps exchange gases. In a human its blood vessels help form the umbilical cord.",
+      "explanation": "In a lizard or a bird, the allantois is a sac that collects metabolic wastes. With the chorion, it also exchanges gases through the shell. In a human the placenta handles that exchange with the mother's blood. The allantois is small, and its blood vessels become vessels of the umbilical cord, which links the embryo to the placenta. The amnion holds the embryo in fluid and cushions it. The chorion is the outer membrane. In a human it becomes part of the placenta. The yolk sac carries stored food in a shelled egg. A frog egg has no allantois. It has no shell and no placenta."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is determination?"
+      },
+      "options": [
+        "A cell is committed to a fate before it looks specialized. Moved to a new place, it still follows that fate.",
+        "A committed cell specializes in structure and function by making the proteins of that cell type.",
+        "A signal from one group of cells changes the fate of a neighboring group.",
+        "Cell movements and rearrangements shape the embryo's body."
+      ],
+      "answer": "A cell is committed to a fate before it looks specialized. Moved to a new place, it still follows that fate.",
+      "explanation": "Determination is the commitment step. An embryonic cell becomes fixed to a particular fate before it looks specialized. If that cell is moved to a new place in the embryo, it still follows the fate it was given. Differentiation comes later. The committed cell then specializes in structure and function by making the proteins of that cell type. A muscle cell produces contractile proteins only after it has been determined. Induction is different. A signal from one group of cells changes the fate of a neighboring group. The notochord signals nearby ectoderm to fold into the neural tube, and that signal is induction. Morphogenesis is the cell movements and rearrangements that shape the body. Determination is the commitment. It is not the visible specialization, and it is not the shaping of the body."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is differentiation?"
+      },
+      "options": [
+        "A committed cell specializes in structure and function by making the proteins of that cell type.",
+        "A cell is committed to a fate before it looks specialized. Moved to a new place, it still follows that fate.",
+        "A signal from one group of cells changes the fate of a neighboring group.",
+        "Cell movements and rearrangements shape the embryo's body."
+      ],
+      "answer": "A committed cell specializes in structure and function by making the proteins of that cell type.",
+      "explanation": "Differentiation is the specialization step. A cell that is already committed changes its structure and function. It does this by expressing the genes of that cell type and making those proteins. A determined muscle cell looks unspecialized until it produces contractile proteins and becomes a fiber that can shorten. Determination was the earlier commitment. A determined cell keeps its fate even if it is moved. Induction is a signal from neighbors that can set a fate, as when the notochord signals ectoderm to form the neural tube. Morphogenesis is the movements that shape the embryo, such as the folding of the neural tube. Differentiation is the cell becoming visibly specialized. It comes after determination."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "In a late frog gastrula, a patch of cells is moved to a new place. The cells still become the tissue they were originally going to become. Which process does this show?"
+      },
+      "options": [
+        "Determination. Their fate was already fixed, so they kept it in the new place.",
+        "Differentiation. They already had the specialized structure and proteins of that tissue.",
+        "An uncommitted response. They took the fate of the cells around them.",
+        "Induction. Signals from the new neighbors assigned them a new fate."
+      ],
+      "answer": "Determination. Their fate was already fixed, so they kept it in the new place.",
+      "explanation": "This transplant shows determination. By the late gastrula stage, those frog cells are committed. They still become the tissue they were assigned, even in a new place, and they may not yet have the specialized structure of that tissue. An earlier patch, from an early gastrula, is not yet determined. Moved to a new place, it would take the fate of its new neighbors. Differentiation would mean the cells already have the proteins and structure of the finished tissue. That visible specialization comes after the commitment. Induction would mean signals from the new neighbors changed their fate. The notochord can induce ectoderm to form the neural tube, but that is a signal setting a fate, not a committed cell keeping its old one. These late-gastrula cells kept the fate they already had."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A human cell is already committed to become muscle. It then produces contractile proteins and becomes a long fiber that can shorten. Which process is this second step?"
+      },
+      "options": [
+        "Differentiation. The committed cell is now specializing in structure and function.",
+        "Determination. The cell is only now becoming committed, and it still looks unspecialized.",
+        "Induction. A neighbor has just assigned this cell the muscle fate.",
+        "Morphogenesis. The cell is moving to a new place and reshaping the body."
+      ],
+      "answer": "Differentiation. The committed cell is now specializing in structure and function.",
+      "explanation": "The second step is differentiation. The cell was already committed to muscle, which is determination. It still looked unspecialized at that point. When it produces contractile proteins and becomes a fiber that can shorten, it is specializing in structure and function. That is differentiation. Induction would be a signal from a neighbor assigning the muscle fate in the first place. The notochord's signal to the ectoderm is an example of induction, and it leads toward the neural tube rather than toward this muscle fiber. Morphogenesis is the movements that shape the embryo, such as neurulation, when ectoderm folds into the neural tube. Making contractile proteins is not that folding. Differentiation is the committed cell becoming a working muscle cell."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does heterochronous mean in development?"
+      },
+      "options": [
+        "The timing or rate of a developmental event has changed compared with another species or with the rest of the body.",
+        "The number of repeated parts has changed, such as adding extra vertebrae.",
+        "A cell is committed to a fate before it looks specialized.",
+        "Development runs on the same schedule and at the same rate in every related species."
+      ],
+      "answer": "The timing or rate of a developmental event has changed compared with another species or with the rest of the body.",
+      "explanation": "Heterochrony is a change in the timing or the rate of development. A body part may grow faster, or for longer, than it does in a related species or than the rest of that animal's body. The timing of reproduction can shift as well. In paedomorphosis, an animal becomes able to reproduce while keeping a juvenile body. Some salamanders, such as an axolotl, reproduce while still having the gills of a larva. That shift in the schedule of reproductive maturity is heterochronous. Adding extra repeated parts, such as extra vertebrae, is a change in number, not in timing. Determination is a cell becoming committed to a fate before it looks specialized. Species that develop on the same schedule are not heterochronous. Heterochrony is the changed schedule."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A human and a giraffe each have seven neck vertebrae, but a giraffe's neck is much longer. How does a heterochronous difference explain that?"
+      },
+      "options": [
+        "The same seven vertebrae grow faster or for longer in the giraffe, so each bone becomes longer.",
+        "The giraffe adds many more neck vertebrae. A heterochronous difference is a change in the number of parts.",
+        "Giraffe vertebrae come from endoderm and human vertebrae come from mesoderm, so the bones grow to different lengths.",
+        "Only giraffe cells are committed to forming neck vertebrae. Human neck cells stay unspecialized."
+      ],
+      "answer": "The same seven vertebrae grow faster or for longer in the giraffe, so each bone becomes longer.",
+      "explanation": "A heterochronous difference is a difference in the timing or rate of development. A human and a giraffe each build seven cervical vertebrae from mesoderm, including somites. In the giraffe those same bones grow faster or keep growing for longer than in a human. The changed schedule makes each vertebra longer, and the neck is longer, without adding vertebrae. A change in the number of bones is not heterochrony. The germ layer is not different. Both necks are mesoderm. Determination commits cells to becoming vertebrae in both animals, and those cells then differentiate. The human neck is not an unspecialized tissue. The feature that differs is the schedule of growth of the seven vertebrae."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is sequential hermaphroditism?"
+      },
+      "options": [
+        "An individual is one sex and later switches to the other.",
+        "An individual produces eggs and sperm at the same time, as an earthworm does.",
+        "An individual reproduces without a mate, by budding or fission.",
+        "An individual is female for its whole life, and a male is never involved."
+      ],
+      "answer": "An individual is one sex and later switches to the other.",
+      "explanation": "Sequential hermaphroditism means one animal changes sex during its life. It is female and later male, or male and later female. A sponge often functions as one sex and then the other. Some reef fishes change from female to male, and some oysters change from male to female. The advantage is that the animal can be the sex that produces more offspring at that stage of its life, and it does not have to maintain both systems at the same time. An earthworm is a hermaphrodite of the other kind. It produces eggs and sperm at the same time, and two earthworms exchange sperm. Budding and fission are asexual. They do not switch sex. An animal that is female for life, with no male, is not a sequential hermaphrodite."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence ordering the steps of human spermatogenesis."
+      },
+      "sentence": [
+        "In the seminiferous tubules, a ",
+        null,
+        " divides by mitosis. A daughter cell becomes a ",
+        null,
+        " and completes meiosis, producing ",
+        null,
+        ". Those cells mature into ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "spermatogonium",
+        "primary spermatocyte",
+        "spermatids",
+        "sperm"
+      ],
+      "bank": [
+        "spermatogonium",
+        "primary spermatocyte",
+        "spermatids",
+        "sperm",
+        "oogonium",
+        "ovum"
+      ],
+      "explanation": "Spermatogenesis occurs in the seminiferous tubules and continues from puberty onward. A spermatogonium is a diploid stem cell. It divides by mitosis. One daughter stays a stem cell, and one becomes a primary spermatocyte. That cell goes through meiosis. Meiosis I produces two secondary spermatocytes, and meiosis II produces four spermatids. The cytoplasm is shared about equally. Spermatids then mature into sperm. An oogonium is the female stem cell, and an ovum is the egg after fertilization finishes meiosis. Those cells are not steps in sperm production."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence ordering the steps of human oogenesis."
+      },
+      "sentence": [
+        "Before birth, an ",
+        null,
+        " produces a ",
+        null,
+        ", which pauses in prophase I. Later, that cell finishes meiosis I and becomes a ",
+        null,
+        ". If a sperm fertilizes it, it finishes meiosis II and becomes an ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "oogonium",
+        "primary oocyte",
+        "secondary oocyte",
+        "ovum"
+      ],
+      "bank": [
+        "oogonium",
+        "primary oocyte",
+        "secondary oocyte",
+        "ovum",
+        "spermatogonium",
+        "sperm"
+      ],
+      "explanation": "Oogenesis begins before birth. An oogonium, a diploid stem cell in the ovary, produces a primary oocyte. That cell starts meiosis and pauses in prophase I for years. From puberty to menopause, usually one primary oocyte each month finishes meiosis I. The division is unequal. The secondary oocyte keeps nearly all the cytoplasm, and the small cell is the first polar body. The secondary oocyte pauses in metaphase II and is ovulated. It finishes meiosis II only if a sperm fertilizes it, producing an ovum and a second polar body. A spermatogonium and a sperm are male cells. A female does not make four eggs from one meiosis."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Where does fertilization usually occur in a human?"
+      },
+      "options": [
+        "In an oviduct.",
+        "In the uterus, where the embryo later implants.",
+        "In the ovary, before the follicle ruptures.",
+        "In the vagina, where sperm are deposited."
+      ],
+      "answer": "In an oviduct.",
+      "explanation": "Fertilization in a human usually occurs in an oviduct. Ovulation releases a secondary oocyte from the ovary, and cilia draw it into the oviduct. Sperm deposited in the vagina swim through the uterus and into the oviduct. If a sperm fertilizes the oocyte there, the oocyte finishes meiosis and a zygote forms. The embryo then travels to the uterus and implants in the endometrium. Fertilization does not happen in the ovary, and it does not happen in the vagina. The uterus is where the embryo implants and develops. It is not the usual site of fertilization."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How is a human embryo protected and nourished after it implants?"
+      },
+      "options": [
+        "The amnion cushions it in fluid inside the uterus, and the placenta exchanges nutrients and gases with the mother's blood.",
+        "A shell and a large yolk are its only protection and food for the whole pregnancy.",
+        "It remains in the oviduct, and the corpus luteum becomes a shell around it.",
+        "The trophoblast becomes the embryo, and the inner cell mass forms the placenta."
+      ],
+      "answer": "The amnion cushions it in fluid inside the uterus, and the placenta exchanges nutrients and gases with the mother's blood.",
+      "explanation": "After fertilization in the oviduct, the embryo reaches the uterus and implants in the endometrium. The amnion holds it in fluid and cushions it. The trophoblast helps form the chorion, and the chorion plus the endometrium form the placenta. Nutrients, gases, and wastes pass between the embryo's blood and the mother's blood at the placenta. A bird or a lizard feeds the embryo from a large yolk inside a shell. A human embryo does not live inside a shell. It does not stay in the oviduct for the pregnancy. The inner cell mass becomes the embryo. The trophoblast is the outer layer that helps form the placenta. Those two roles are not reversed."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about hormones of the human female reproductive cycle."
+      },
+      "sentence": [
+        "The hypothalamus releases ",
+        null,
+        ". That hormone causes the anterior pituitary to release FSH and LH. FSH helps a follicle grow, and the follicle secretes ",
+        null,
+        ", which thickens the endometrium. A high level of that hormone causes a surge of ",
+        null,
+        ", and the surge triggers ovulation. The corpus luteum then secretes ",
+        null,
+        ", which keeps the endometrium ready for an embryo."
+      ],
+      "blanks": [
+        "GnRH",
+        "estrogen",
+        "LH",
+        "progesterone"
+      ],
+      "bank": [
+        "GnRH",
+        "estrogen",
+        "LH",
+        "progesterone",
+        "testosterone",
+        "oxytocin"
+      ],
+      "explanation": "The hypothalamus and the pituitary run the ovarian cycle, and the ovary's hormones run the uterus. The hypothalamus releases GnRH. GnRH makes the anterior pituitary release FSH and LH. FSH stimulates a follicle in the ovary to grow. The growing follicle secretes estrogen. Estrogen thickens the endometrium, the lining of the uterus. When estrogen is high, it causes a surge of LH. The LH surge makes the follicle rupture, which is ovulation, and the remaining follicle becomes the corpus luteum. The corpus luteum secretes progesterone and estrogen. Progesterone keeps the endometrium ready for an embryo. Together those hormones also slow GnRH, so another ovulation waits. If no embryo implants, the corpus luteum breaks down. Estrogen and progesterone fall, and the endometrium is shed. Testosterone drives sperm production. Oxytocin stimulates contractions of childbirth. Neither one runs this monthly cycle."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every hormone action that helps drive childbirth."
+      },
+      "bank": [
+        "Estrogen increases the number of oxytocin receptors on the uterus.",
+        "Oxytocin stimulates uterine contractions, and those contractions cause more oxytocin to be released.",
+        "Prostaglandins from the placenta stimulate uterine contractions.",
+        "FSH stimulates the contractions that push the baby out.",
+        "A surge of LH is what expels the baby.",
+        "Progesterone rises sharply and starts labor."
+      ],
+      "answers": [
+        "Estrogen increases the number of oxytocin receptors on the uterus.",
+        "Oxytocin stimulates uterine contractions, and those contractions cause more oxytocin to be released.",
+        "Prostaglandins from the placenta stimulate uterine contractions."
+      ],
+      "explanation": "Three hormone actions drive childbirth. Near the end of pregnancy, estrogen is high and increases the number of oxytocin receptors on the uterus, so the muscle can respond. Oxytocin, from the posterior pituitary, stimulates uterine contractions. The contractions cause more oxytocin to be released, which is positive feedback, and they push the baby out through the vagina. Oxytocin also stimulates the placenta to release prostaglandins, and prostaglandins strengthen the contractions. FSH grows an ovarian follicle. An LH surge triggers ovulation. Neither one expels the baby. Progesterone keeps the endometrium ready during pregnancy. A sharp rise in progesterone is not what starts labor."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What defines polarity in a frog egg and the zygote that forms from it?"
+      },
+      "options": [
+        "Uneven yolk sets the animal pole and the vegetal pole before fertilization. Sperm entry then sets the dorsal side opposite the entry point.",
+        "The animal pole is the yolk-rich end, and sperm entry sets the ventral side at the point where the sperm entered.",
+        "Polarity appears only at gastrulation, when the blastopore marks the head.",
+        "A frog egg has no yolk gradient, so polarity is the same weak axis seen in a human egg."
+      ],
+      "answer": "Uneven yolk sets the animal pole and the vegetal pole before fertilization. Sperm entry then sets the dorsal side opposite the entry point.",
+      "explanation": "Polarity is the set of axes of the egg. In a frog, yolk is packed at the vegetal pole before fertilization. The opposite end, the animal pole, has little yolk and is dark with pigment. That animal-vegetal axis is already present in the egg. Sperm entry then sets a second axis. The dorsal side forms opposite the entry point, and the ventral side is toward the entry point. The blastopore forms later, during gastrulation. It is an opening of the gastrula, and in a frog it becomes the anus. It does not define the egg's original polarity, and it does not mark the head. A human egg has very little yolk, so this strong yolk polarity is a frog pattern. The two poles are not reversed. The vegetal pole is the yolk-rich end."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What leads different cells of an embryo to transcribe different genes?"
+      },
+      "options": [
+        "Cytoplasmic determinants are parceled out unevenly, and signals from neighboring cells induce different gene activity.",
+        "Every cell receives the same determinants and the same signals, so each transcribes every gene.",
+        "Fertilization erases the egg's cytoplasm, and only the sperm nucleus chooses the genes.",
+        "Hox genes are the only genes in the embryo, and every cell transcribes all of them."
+      ],
+      "answer": "Cytoplasmic determinants are parceled out unevenly, and signals from neighboring cells induce different gene activity.",
+      "explanation": "Two processes lead cells to transcribe different genes. The egg's cytoplasm is not uniform. Cytoplasmic determinants, which are RNAs and proteins, are concentrated in different regions. Cleavage parcels them into different cells, so those cells start different gene activities. Induction is the other process. A signal from one group of cells changes which genes a neighboring group transcribes. The notochord signals nearby ectoderm, and that ectoderm folds into the neural tube. Cells do not all receive the same information, and they do not transcribe every gene. The sperm does not erase the egg's cytoplasm. The egg's own determinants matter. Hox genes are regulatory genes used later, along the head-to-tail axis. They are not the only genes, and not every cell transcribes all of them."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How does a gene cascade lead to pattern formation?"
+      },
+      "options": [
+        "One regulatory gene turns on the next. The series that runs depends on a cell's position, so each region builds the structure that belongs there.",
+        "Every cell runs the same cascade at the same time, so the body has no regions.",
+        "A cascade changes the number of chromosomes, and that number decides where the head forms.",
+        "Pattern formation is the fusion of sperm and egg. The cascade begins only after the organs already exist."
+      ],
+      "answer": "One regulatory gene turns on the next. The series that runs depends on a cell's position, so each region builds the structure that belongs there.",
+      "explanation": "A gene cascade is a series in which one regulatory gene turns on the next. Early genes respond to where a cell sits, using cytoplasmic determinants and signals from neighbors. Later genes in the series, including Hox genes, give that region its identity. Pattern formation is the organized layout of tissues and organs that results. Positional information is the set of cues that tell a cell where it is along the body axes. If every cell ran the identical cascade, the body would not have different regions. A cascade does not change the chromosome number. Fertilization starts development. Pattern formation is the later layout of the body, and it is underway before the organs are finished."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What do Hox genes determine?"
+      },
+      "options": [
+        "Which body part forms at each position along the head-to-tail axis.",
+        "Which body part forms at each position along the back-to-belly axis.",
+        "Whether the embryo is male or female.",
+        "The digestive enzymes that make an animal a heterotroph."
+      ],
+      "answer": "Which body part forms at each position along the head-to-tail axis.",
+      "explanation": "Hox genes are regulatory genes. Each encodes a transcription factor, and the genes sit in a cluster in the same order as the body regions they control. They tell cells along the head-to-tail axis which structure to build, so each position gets the part that belongs there. A change in where a Hox gene is used can give one region the identity of another. The back-to-belly axis uses other positional cues. Hox genes do not decide whether the embryo is male or female. They do not code for digestive enzymes. They act in the gene cascade that builds pattern formation. A frog and a human both use them."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do cells that start out similar give rise to a complex animal?"
+      },
+      "options": [
+        "Different cells transcribe different genes, become committed, and specialize into the tissues and organs of an organized body.",
+        "Every cell transcribes every gene, and the body becomes complex because each cell builds every organ.",
+        "Complexity comes only from adding more identical cells. Gene activity stays the same in all of them.",
+        "The sperm nucleus builds every structure. The egg's cells remain unspecialized."
+      ],
+      "answer": "Different cells transcribe different genes, become committed, and specialize into the tissues and organs of an organized body.",
+      "explanation": "An early embryo is a group of cells from one zygote. Cytoplasmic determinants and inductive signals make different cells transcribe different genes. Determination commits each cell to a fate. Differentiation then specializes its structure and function. Gene cascades and Hox genes turn position into pattern, so tissues and organs form in an organized body. Cleavage, gastrulation, and organogenesis are the stages in which that happens. Cells do not each build every organ. Adding identical cells, with no change in gene activity, does not produce different tissues. The egg's cytoplasm and the embryo's own signals shape development. The sperm does not build the body by itself."
+    }
+  ]
+}

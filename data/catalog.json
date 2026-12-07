@@ -315,7 +315,7 @@
             "id": "invertebrates",
             "title": "Invertebrates",
             "icon": "🪼",
-            "description": "The major invertebrate groups and how their body plans differ.",
+            "description": "How invertebrates feed and are built, from sponge cells and cnidarian life cycles through protostome body plans to echinoderms and the invertebrate chordates.",
             "course": "bio100b",
             "questionCount": 77,
             "types": {
@@ -323,6 +323,58 @@
               "select_all": 28,
               "drag_sentence": 1,
               "drag_table": 1
+            }
+          },
+          {
+            "id": "vertebrates",
+            "title": "Vertebrates",
+            "icon": "🐟",
+            "description": "How living vertebrates are built, from jaws and bony skeletons through the move onto land to amniotic eggs, birds, mammals, and hominins.",
+            "course": "bio100b",
+            "questionCount": 35,
+            "types": {
+              "select_all": 11,
+              "multiple_choice": 23,
+              "drag_sentence": 1
+            }
+          },
+          {
+            "id": "reproduction_and_development",
+            "title": "Reproduction and Development",
+            "icon": "🥚",
+            "description": "How animals make offspring and build an embryo, from asexual and sexual reproduction through human gametes, cycles, and fertilization to germ layers and the genes that lay out the body.",
+            "course": "bio100b",
+            "questionCount": 69,
+            "types": {
+              "multiple_choice": 46,
+              "select_all": 12,
+              "drag_sentence": 11
+            }
+          },
+          {
+            "id": "animal_behavior",
+            "title": "Animal Behavior",
+            "icon": "🐝",
+            "description": "How and why animals behave, from innate responses and learning through communication and foraging to mating, parental care, and altruism.",
+            "course": "bio100b",
+            "questionCount": 31,
+            "types": {
+              "multiple_choice": 26,
+              "drag_sentence": 1,
+              "select_all": 4
+            }
+          },
+          {
+            "id": "population_ecology",
+            "title": "Population Ecology",
+            "icon": "🦌",
+            "description": "How populations change in size and space, from births, deaths, and spacing through survivorship and growth to life history and metapopulations.",
+            "course": "bio100b",
+            "questionCount": 30,
+            "types": {
+              "multiple_choice": 20,
+              "drag_sentence": 6,
+              "select_all": 4
             }
           },
           {
