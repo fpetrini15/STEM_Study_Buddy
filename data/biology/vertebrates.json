@@ -1,0 +1,590 @@
+{
+  "title": "Vertebrates",
+  "questions": [
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every subphylum of Chordata."
+      },
+      "bank": [
+        "Urochordata",
+        "Cephalochordata",
+        "Vertebrata",
+        "Chondrichthyes",
+        "Amphibia",
+        "Mammalia"
+      ],
+      "answers": [
+        "Urochordata",
+        "Cephalochordata",
+        "Vertebrata"
+      ],
+      "explanation": "Chordata has three subphyla. Urochordata includes a tunicate. A sea squirt is the familiar animal. The adult is typically a sessile filter feeder. Cephalochordata includes a small fish-like invertebrate. A lancelet is the familiar animal. Vertebrata is the subphylum with a backbone of vertebrae. A shark, a frog, and a rat are vertebrates. Chondrichthyes, Amphibia, and Mammalia are classes inside Vertebrata. A shark is in Chondrichthyes. A frog is in Amphibia. A rat is in Mammalia. A class is a narrower rank than a subphylum. None of those three is a subphylum of Chordata."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every trait that sets Vertebrata apart from Urochordata and Cephalochordata."
+      },
+      "bank": [
+        "An anterior skull houses a large brain.",
+        "A rigid internal skeleton is supported by a vertebral column.",
+        "Internal organs are suspended in a coelom.",
+        "A well-developed circulatory system has a ventral heart.",
+        "Complex organ systems include the skeletal, muscular, nervous, digestive, and excretory systems.",
+        "Adults are typically sessile filter feeders.",
+        "A hard cellulose sac called a tunic covers the body.",
+        "All four chordate traits are present in the larva and in the adult.",
+        "The notochord remains the main support throughout life."
+      ],
+      "answers": [
+        "An anterior skull houses a large brain.",
+        "A rigid internal skeleton is supported by a vertebral column.",
+        "Internal organs are suspended in a coelom.",
+        "A well-developed circulatory system has a ventral heart.",
+        "Complex organ systems include the skeletal, muscular, nervous, digestive, and excretory systems."
+      ],
+      "explanation": "Five traits set Vertebrata apart from Urochordata and Cephalochordata. A vertebrate has an anterior skull that houses a large brain. Anterior means toward the head. A rigid internal skeleton is supported by a vertebral column. That column is a backbone of vertebrae. Internal organs are suspended in a coelom, a fluid-filled body cavity lined on all sides by mesoderm. A well-developed circulatory system has a ventral heart. Ventral means along the belly. Vertebrates also have complex organ systems. Those systems include the skeletal, muscular, nervous, digestive, and excretory systems. A tunicate is in Urochordata. The adult is typically a sessile filter feeder. Sessile means attached to a surface. A hard cellulose sac called a tunic covers the body. A lancelet is in Cephalochordata. The larva and the adult both keep all four chordate traits, and the notochord remains the main support throughout life. A lancelet has no skull and no vertebral column. Those last four traits belong to the other two subphyla. They do not set Vertebrata apart."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is a cyclostome?"
+      },
+      "options": [
+        "A jawless vertebrate. A hagfish and a lamprey are cyclostomes.",
+        "A vertebrate with jaws. A shark and a trout are cyclostomes.",
+        "An invertebrate chordate. A lancelet and a sea squirt are cyclostomes.",
+        "A vertebrate with four limbs. A frog and a rat are cyclostomes."
+      ],
+      "answer": "A jawless vertebrate. A hagfish and a lamprey are cyclostomes.",
+      "explanation": "A cyclostome is a jawless vertebrate. The name means round mouth. The mouth is a circular opening, and there are no jaws. A hagfish and a lamprey are the living cyclostomes. The two subclasses are Myxini, the hagfishes, and Petromyzontida, the lampreys. A vertebrate with jaws is a gnathostome. A shark and a trout have jaws, so they are gnathostomes. A lancelet is in Cephalochordata. A sea squirt is in Urochordata. Both are invertebrate chordates. A frog and a rat are vertebrates with four limbs, and they have jaws. None of those animals is a cyclostome."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which cyclostome subclass includes a hagfish?"
+      },
+      "options": [
+        "Myxini",
+        "Petromyzontida",
+        "Chondrichthyes",
+        "Cephalochordata"
+      ],
+      "answer": "Myxini",
+      "explanation": "A hagfish is in Myxini, a subclass of cyclostomes. Hagfishes are jawless marine scavengers. A lamprey is in Petromyzontida, the other cyclostome subclass. A shark is in Chondrichthyes. That class has jaws and a skeleton of cartilage. A lancelet is in Cephalochordata. That subphylum is an invertebrate chordate, and a lancelet is not a vertebrate."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which cyclostome subclass includes a lamprey?"
+      },
+      "options": [
+        "Petromyzontida",
+        "Myxini",
+        "Chondrichthyes",
+        "Cephalochordata"
+      ],
+      "answer": "Petromyzontida",
+      "explanation": "A lamprey is in Petromyzontida, a subclass of cyclostomes. Lampreys are jawless. A hagfish is in Myxini, the other cyclostome subclass. A shark is in Chondrichthyes and has jaws. A lancelet is in Cephalochordata and is not a vertebrate."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every characteristic of a gnathostome."
+      },
+      "bank": [
+        "They have jaws.",
+        "Jaws likely evolved from the skeletal supports of the gill slits.",
+        "They have a mineralized endoskeleton.",
+        "They have paired appendages.",
+        "They have an enhanced sensory system.",
+        "The mouth is a circular opening, and there are no jaws.",
+        "A hagfish and a lamprey are members of this group.",
+        "They have no paired appendages.",
+        "The skeleton is not mineralized."
+      ],
+      "answers": [
+        "They have jaws.",
+        "Jaws likely evolved from the skeletal supports of the gill slits.",
+        "They have a mineralized endoskeleton.",
+        "They have paired appendages.",
+        "They have an enhanced sensory system."
+      ],
+      "explanation": "A gnathostome is a vertebrate with jaws. A shark and a trout are jawed fishes, and both are gnathostomes. Jaws likely evolved from the skeletal supports of the gill slits. Those supports are the bars that braced the slits in the pharynx. A gnathostome has a mineralized endoskeleton. Minerals harden that internal skeleton. A shark's skeleton is cartilage, and minerals harden that cartilage. A trout's skeleton is bone. Paired appendages in these fishes are paired fins. An enhanced sensory system gives a gnathostome sharper senses than a cyclostome. A cyclostome is jawless. A hagfish and a lamprey are cyclostomes. The mouth is a circular opening, and there are no jaws. A hagfish and a lamprey have no paired fins, and their skeleton is not a mineralized endoskeleton. Those traits belong to cyclostomes. They are not characteristics of a gnathostome."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "True or false: Sharks can detect electromagnetic signals."
+      },
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanation": "Sharks can detect electromagnetic signals. Muscle contractions in a nearby animal produce a weak electric field, and a shark can sense that field. Pores on the head hold receptors called the ampullae of Lorenzini. Those receptors pick up the field. This sense is part of the enhanced sensory system of a gnathostome. A shark is in Chondrichthyes. It has jaws, and its skeleton is cartilage hardened by minerals."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every fish in Chondrichthyes."
+      },
+      "bank": [
+        "A shark",
+        "A ray",
+        "A skate",
+        "A trout",
+        "A hagfish",
+        "A lamprey"
+      ],
+      "answers": [
+        "A shark",
+        "A ray",
+        "A skate"
+      ],
+      "explanation": "Chondrichthyes includes the sharks, the rays, and the skates. These fishes have jaws and a skeleton of cartilage. Minerals harden that cartilage. A trout has a skeleton of bone, so a trout is not in Chondrichthyes. A hagfish is in Myxini. A lamprey is in Petromyzontida. Both are jawless cyclostomes, so neither is in Chondrichthyes."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes an osteichthyan unique?"
+      },
+      "options": [
+        "They have a skeleton of bone, a bony operculum over the gills, and a swim bladder.",
+        "They have a skeleton of cartilage, and the gill slits open separately along the side of the body.",
+        "They have jaws and paired appendages, and the skeleton is mineralized cartilage.",
+        "The mouth is circular, and there are no jaws."
+      ],
+      "answer": "They have a skeleton of bone, a bony operculum over the gills, and a swim bladder.",
+      "explanation": "An osteichthyan has a skeleton of bone. A trout is an osteichthyan. A bony flap called an operculum covers the gills and helps pump water across them. A swim bladder is an air sac that lets the fish control its buoyancy. The two classes are Actinopterygii, the ray-finned fishes, and Sarcopterygii, the lobe-finned fishes. A shark, a ray, and a skate are in Chondrichthyes. Their skeleton is cartilage, their gill slits open separately, and they have no swim bladder. An oily liver helps a shark stay afloat. Jaws and paired appendages are gnathostome traits. A shark has both, and its skeleton is mineralized cartilage, so those traits do not set an osteichthyan apart. A hagfish and a lamprey are cyclostomes. The mouth is circular, and there are no jaws."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every class of osteichthyans."
+      },
+      "bank": [
+        "Actinopterygii",
+        "Sarcopterygii",
+        "Chondrichthyes",
+        "Myxini",
+        "Amphibia"
+      ],
+      "answers": [
+        "Actinopterygii",
+        "Sarcopterygii"
+      ],
+      "explanation": "Osteichthyans have two classes. Actinopterygii is the ray-finned fishes. A trout is in this class. Thin bony rays support the fins. Sarcopterygii is the lobe-finned fishes. A coelacanth and a lungfish are in this class. The fin is a muscular lobe with bones inside. Chondrichthyes is the sharks, rays, and skates. Their skeleton is cartilage. Myxini is the hagfishes, a cyclostome subclass. Amphibia is a class of four-limbed vertebrates. A frog is an amphibian. None of those three is a class of osteichthyans."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes Actinopterygii unique?"
+      },
+      "options": [
+        "Thin bony rays support the fins.",
+        "Each paired fin is a muscular lobe with rod-shaped bones inside.",
+        "They have a skeleton of bone, a bony operculum over the gills, and a swim bladder.",
+        "They have a skeleton of cartilage, and the gill slits open separately along the side of the body."
+      ],
+      "answer": "Thin bony rays support the fins.",
+      "explanation": "Actinopterygii is the ray-finned fishes. Thin bony rays support the fins. A trout is in this class. Sarcopterygii is the lobe-finned fishes. A coelacanth and a lungfish are in that class, and each paired fin is a muscular lobe with rod-shaped bones inside. A skeleton of bone, an operculum, and a swim bladder are osteichthyan traits. Both classes have them, so they do not set Actinopterygii apart. A shark, a ray, and a skate are in Chondrichthyes. Their skeleton is cartilage, and their gill slits open separately."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes Sarcopterygii unique?"
+      },
+      "options": [
+        "Each paired fin is a muscular lobe with rod-shaped bones inside.",
+        "Thin bony rays support the fins.",
+        "They have a skeleton of bone, a bony operculum over the gills, and a swim bladder.",
+        "They have a skeleton of cartilage, and the gill slits open separately along the side of the body."
+      ],
+      "answer": "Each paired fin is a muscular lobe with rod-shaped bones inside.",
+      "explanation": "Sarcopterygii is the lobe-finned fishes. Each paired fin is a muscular lobe with rod-shaped bones inside. Muscle surrounds those bones. A coelacanth is in Actinistia, and a lungfish is in Dipnoi. Those are the two classes of Sarcopterygii. Actinopterygii is the ray-finned fishes. Thin bony rays support the fins of a trout. A skeleton of bone, an operculum, and a swim bladder are osteichthyan traits shared by both classes. A shark, a ray, and a skate have a skeleton of cartilage and separate gill slits."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every class of Sarcopterygii."
+      },
+      "bank": [
+        "Actinistia",
+        "Dipnoi",
+        "Actinopterygii",
+        "Chondrichthyes",
+        "Myxini"
+      ],
+      "answers": [
+        "Actinistia",
+        "Dipnoi"
+      ],
+      "explanation": "Sarcopterygii has two classes. Actinistia includes the coelacanth. Dipnoi includes the lungfish. Both have paired fins that are muscular lobes with rod-shaped bones inside. A lungfish can also gulp air into lungs. Actinopterygii is the ray-finned fishes. Thin bony rays support the fins of a trout. Chondrichthyes is the sharks, rays, and skates. Their skeleton is cartilage. Myxini is the hagfishes, a cyclostome subclass. None of those three is a class of Sarcopterygii."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes Actinistia unique?"
+      },
+      "options": [
+        "The swim bladder is filled with fat and does not work as a lung.",
+        "Lungs let the fish gulp air.",
+        "Thin bony rays support the fins.",
+        "The skeleton is cartilage, and the gill slits open separately along the side of the body."
+      ],
+      "answer": "The swim bladder is filled with fat and does not work as a lung.",
+      "explanation": "Actinistia includes the coelacanth. The swim bladder is filled with fat and does not work as a lung. Coelacanths live in the deep ocean. The group was thought to be extinct until a living coelacanth was caught in 1938. Each paired fin is still a muscular lobe with rod-shaped bones inside. Dipnoi includes the lungfish. Lungs let a lungfish gulp air. Thin bony rays support the fins of a trout, in Actinopterygii. A shark, a ray, and a skate have a skeleton of cartilage and separate gill slits."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes Dipnoi unique?"
+      },
+      "options": [
+        "Lungs let the fish gulp air.",
+        "The swim bladder is filled with fat and does not work as a lung.",
+        "Thin bony rays support the fins.",
+        "The skeleton is cartilage, and the gill slits open separately along the side of the body."
+      ],
+      "answer": "Lungs let the fish gulp air.",
+      "explanation": "Dipnoi includes the lungfish. Lungs let the fish gulp air. Some lungfishes survive a drought by burrowing into mud and breathing air there. Actinistia includes the coelacanth. Its swim bladder is filled with fat and does not work as a lung. Both classes have muscular lobed fins, so the fin does not set Dipnoi apart. Thin bony rays support the fins of a trout, in Actinopterygii. A shark, a ray, and a skate have a skeleton of cartilage and separate gill slits."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a tetrapod unique?"
+      },
+      "options": [
+        "Four limbs have digits, a neck moves the head separately, and the pelvic girdle is fused to the backbone.",
+        "Each paired fin is a muscular lobe with rod-shaped bones inside.",
+        "Lungs let the fish gulp air.",
+        "Thin bony rays support the fins."
+      ],
+      "answer": "Four limbs have digits, a neck moves the head separately, and the pelvic girdle is fused to the backbone.",
+      "explanation": "A tetrapod has four limbs with digits. Digits are fingers or toes. The name means four feet. A neck lets the head move separately from the body. The pelvic girdle is fused to the backbone, so the hind limbs can support the body on land. A frog and a rat are tetrapods. A coelacanth and a lungfish are sarcopterygians. Each paired fin is a muscular lobe with rod-shaped bones inside, and those fins have no digits. A lungfish can gulp air, but it is in Dipnoi and is not a tetrapod. Thin bony rays support the fins of a trout, in Actinopterygii."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How did tetrapods likely evolve?"
+      },
+      "options": [
+        "From lobe-finned fishes. Rod-shaped bones in the fins became limb bones, and digits formed at the ends.",
+        "From ray-finned fishes. The bony rays of the fins became fingers and toes.",
+        "From cartilaginous fishes. The paired fins of a shark became legs.",
+        "From amphibians that returned to the water and only later grew limbs."
+      ],
+      "answer": "From lobe-finned fishes. Rod-shaped bones in the fins became limb bones, and digits formed at the ends.",
+      "explanation": "Tetrapods likely evolved from lobe-finned fishes, the sarcopterygians. A lungfish is the closest living relative. A coelacanth is the other living lobe-fin. Tiktaalik, a fossil lobe-fin, had a neck and wrist-like bones and could prop itself in shallow water. It still had fins, not digits. Later the pelvic girdle fused to the backbone, so the hind limbs could bear weight on land. A trout's fins are supported by bony rays, not by those limb bones. A shark's paired fins are not the source of legs. Amphibians are tetrapods. Limbs did not appear after amphibians."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every adaptation tetrapods evolved for life on land."
+      },
+      "bank": [
+        "Legs with digits support the body on land.",
+        "Lungs take oxygen from the air.",
+        "A redesigned heart and blood vessels move blood between the lungs and the rest of the body.",
+        "A redesigned reproductive system keeps gametes and embryos from drying out.",
+        "Coverings and other systems slow the loss of water to the air.",
+        "A swim bladder controls buoyancy in water.",
+        "Gills take oxygen from water.",
+        "Thin bony rays support the fins."
+      ],
+      "answers": [
+        "Legs with digits support the body on land.",
+        "Lungs take oxygen from the air.",
+        "A redesigned heart and blood vessels move blood between the lungs and the rest of the body.",
+        "A redesigned reproductive system keeps gametes and embryos from drying out.",
+        "Coverings and other systems slow the loss of water to the air."
+      ],
+      "explanation": "Five adaptations let tetrapods live on land. Legs with digits support the body against gravity. The pelvic girdle is fused to the backbone, so the hind legs can bear weight. Lungs take oxygen from the air. A lungfish can gulp air too, but it remains a fish in Dipnoi. The heart and blood vessels were redesigned into two routes. One route carries blood to the lungs. The other carries blood to the rest of the body. Gametes and embryos dry out in open air. The reproductive system was redesigned to protect them. A frog often still lays its eggs in water. An amniote encloses the embryo in fluid-filled membranes. Air also dries the body. Coverings and other systems slow that water loss. A frog's skin is thin and must stay moist. Scales and a thicker skin slow water loss in other tetrapods. A swim bladder keeps a fish afloat. Gills take oxygen from water. Thin bony rays support the fins of a trout. Those three are adaptations for life in water."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What were the first tetrapods?"
+      },
+      "options": [
+        "Amphibians",
+        "Reptiles",
+        "Birds",
+        "Mammals"
+      ],
+      "answer": "Amphibians",
+      "explanation": "Amphibians were the first tetrapods. A frog and a salamander are amphibians, in the class Amphibia. They have four limbs with digits and can leave the water. The skin is thin and must stay moist, and the eggs are often laid in water. Reptiles, birds, and mammals are tetrapods that came later. A lizard and a turtle are reptiles. They have scales and typically lay shelled eggs on land. A bird has feathers and also lays a shelled egg on land. A rat is a mammal. It has hair and mammary glands. Those three groups live on land, but they were not the first tetrapods."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the key feature of amniotes?"
+      },
+      "options": [
+        "An egg with membranes that hold fluid around the embryo, so it can develop on land.",
+        "Four limbs with digits.",
+        "Lungs that take oxygen from the air.",
+        "A thin skin that must stay moist, and eggs laid in water."
+      ],
+      "answer": "An egg with membranes that hold fluid around the embryo, so it can develop on land.",
+      "explanation": "The key feature of amniotes is the amniotic egg. Membranes enclose the embryo, and one of them, the amnion, holds it in fluid. The egg can develop on land instead of in water. A lizard, a turtle, and a bird lay a shelled egg on land. A rat is a mammal, and the same membranes form inside the mother. Four limbs with digits and lungs that breathe air belong to tetrapods. A frog has both, and a frog is not an amniote. Its skin must stay moist, and it often lays its eggs in water."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every main benefit of an amniotic egg."
+      },
+      "bank": [
+        "A shell protects the embryo and slows water loss.",
+        "Stored food nourishes the embryo until it hatches.",
+        "Membranes and sacs cushion the embryo, hold wastes, and exchange gases.",
+        "The egg must be laid in water, or the embryo dries out.",
+        "The mother nurses the embryo through the shell.",
+        "Gills inside the egg take oxygen from the water."
+      ],
+      "answers": [
+        "A shell protects the embryo and slows water loss.",
+        "Stored food nourishes the embryo until it hatches.",
+        "Membranes and sacs cushion the embryo, hold wastes, and exchange gases."
+      ],
+      "explanation": "An amniotic egg has three main benefits. A shell protects the embryo and slows water loss. The shell may be leathery or rigid, and pores in it let gases through. A lizard, a turtle, and a bird lay this shelled egg on land. Stored food, the yolk, nourishes the embryo until it hatches. The yolk sac carries that food to the embryo. Membranes and sacs do the rest of the work inside the shell. The amnion holds the embryo in fluid and cushions it. The allantois holds wastes and helps exchange gases. The chorion is the outer membrane and also exchanges gases. A frog's egg has no shell. It must be laid in water, or the embryo dries out. The mother does not nurse the embryo through the shell. A mammal nurses its young with milk after birth. The embryo does not use gills to take oxygen from pond water. Oxygen crosses the shell and the membranes."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about derived characters added within the living vertebrates."
+      },
+      "sentence": [
+        "Jaws came with the ",
+        null,
+        ". A bony skeleton, and lungs or a swim bladder, came with the ",
+        null,
+        ". Limbs with digits came with the ",
+        null,
+        ". The amniotic egg came with the ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "gnathostomes",
+        "osteichthyans",
+        "tetrapods",
+        "amniotes"
+      ],
+      "bank": [
+        "gnathostomes",
+        "osteichthyans",
+        "tetrapods",
+        "amniotes",
+        "cyclostomes",
+        "chondrichthyans"
+      ],
+      "explanation": "Living vertebrates added derived characters in this order. Jaws came with the gnathostomes. A shark and a trout have jaws. A bony skeleton, and lungs or a swim bladder, came with the osteichthyans. A trout has bone, an operculum, and a swim bladder. Limbs with digits came with the tetrapods. A frog and a rat have them. The amniotic egg came with the amniotes. A lizard, a bird, and a human are amniotes. Cyclostomes are jawless. A hagfish and a lamprey have no jaws. Chondrichthyans have jaws, but they are gnathostomes with a skeleton of cartilage. Jaws belong to the gnathostomes, the larger group. A shark has no bony skeleton, no swim bladder, and no amniotic egg."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every class of tetrapods."
+      },
+      "bank": [
+        "Amphibia",
+        "Reptilia",
+        "Mammalia",
+        "Chondrichthyes",
+        "Actinopterygii",
+        "Myxini"
+      ],
+      "answers": [
+        "Amphibia",
+        "Reptilia",
+        "Mammalia"
+      ],
+      "explanation": "Tetrapods are in the phylum Chordata. Their three living classes are Amphibia, Reptilia, and Mammalia. A frog is an amphibian. It has moist skin and often lays eggs in water. A lizard, a turtle, a crocodile, and a bird are reptiles. Birds are in Reptilia. A rat and a human are mammals. They have hair and mammary glands. Chondrichthyes is the sharks, rays, and skates. Actinopterygii is the ray-finned fishes. A trout is in that class. Myxini is the hagfishes. None of those three has limbs with digits."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes the skin of Reptilia unique?"
+      },
+      "options": [
+        "Scales of keratin waterproof the skin.",
+        "The skin is thin and must stay moist.",
+        "Hair covers the body.",
+        "Lungs take oxygen from the air."
+      ],
+      "answer": "Scales of keratin waterproof the skin.",
+      "explanation": "Reptilia has scales of keratin. Keratin is a tough protein, and the scales waterproof the skin. A lizard and a turtle have these scales. A bird is a reptile too. A feather is a modified scale. A frog's skin is thin and must stay moist, and a frog is an amphibian. A rat has hair, and a rat is a mammal. Lungs that breathe air belong to tetrapods, including a frog, so lungs do not set Reptilia apart."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes reproduction in Reptilia unique?"
+      },
+      "options": [
+        "Most lay a shelled amniotic egg on land.",
+        "Eggs are laid in water, and those eggs have no shell.",
+        "The embryo develops inside the mother, and the newborn drinks milk.",
+        "Four limbs with digits support the body on land."
+      ],
+      "answer": "Most lay a shelled amniotic egg on land.",
+      "explanation": "Most reptiles lay a shelled amniotic egg on land. Fertilization is internal, and then the shell is added. The shell slows water loss, and the membranes protect the embryo. A lizard, a turtle, and a bird lay this egg. A bird is a reptile. A frog often lays eggs in water, and those eggs have no shell. A rat is a mammal. The embryo develops inside the mother, and the newborn drinks milk. Four limbs with digits belong to tetrapods, including a frog, so limbs do not set reptile reproduction apart."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "True or false: Birds are reptiles."
+      },
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanation": "Birds are reptiles. Reptilia includes the birds. A feather is a modified scale, and a bird lays a shelled amniotic egg on land. A lizard and a turtle are reptiles too. Leaving birds out of Reptilia would keep the reptile ancestor but leave out some of its descendants. A frog is an amphibian, not a reptile. A rat is a mammal, not a reptile."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every adaptation of birds for flight."
+      },
+      "bank": [
+        "Feathers form the wing surface and provide lift.",
+        "Air-filled bones keep the skeleton light.",
+        "A keeled sternum anchors the large flight muscles.",
+        "Air sacs keep air flowing through the lungs during both inhalation and exhalation.",
+        "Heavy teeth in the jaws grind food during flight.",
+        "Scales of keratin cover the wings in place of feathers.",
+        "The body is ectothermic, so flight costs little energy."
+      ],
+      "answers": [
+        "Feathers form the wing surface and provide lift.",
+        "Air-filled bones keep the skeleton light.",
+        "A keeled sternum anchors the large flight muscles.",
+        "Air sacs keep air flowing through the lungs during both inhalation and exhalation."
+      ],
+      "explanation": "Four features adapt birds for flight. Feathers form the wing surface and provide lift. A feather is a modified scale. Many bones are air-filled, so the skeleton stays light. Birds have no heavy teeth. A keeled sternum is the raised breastbone. The large flight muscles anchor to that keel. Air sacs move air through the lungs during inhalation and again during exhalation, so oxygen keeps flowing in flight. Birds are endothermic. Their metabolism produces body heat and supplies the energy flight requires. An ectothermic animal takes its heat from the environment. Scales on a lizard do not form a flight surface."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why do many biologists classify birds as reptiles?"
+      },
+      "options": [
+        "Birds and crocodiles share a more recent common ancestor than crocodiles share with lizards.",
+        "Crocodiles are amphibians, and birds evolved from a different amphibian than lizards did.",
+        "Birds evolved from mammals, and crocodiles are the mammals that returned to the water.",
+        "Crocodiles are birds that lost their feathers."
+      ],
+      "answer": "Birds and crocodiles share a more recent common ancestor than crocodiles share with lizards.",
+      "explanation": "Birds and crocodiles are archosaurs. Their most recent common ancestor is more recent than the ancestor a crocodile shares with a lizard. A lizard is a reptile, but a bird is a closer relative of a crocodile than a lizard is. Leaving birds out of Reptilia would keep that ancestor and drop some of its descendants, while still calling a crocodile a reptile. A crocodile has keratin scales and lays a shelled egg, as a bird does. A feather is a modified scale. A crocodile is not an amphibian, a mammal, or a bird that lost its feathers."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "True or false: Humans are amniotes."
+      },
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True",
+      "explanation": "Humans are amniotes. A human is a mammal, and mammals are amniotes. The embryo develops inside the mother, and the amnion still holds it in fluid. A human does not lay a shelled egg. A rat is an amniote too. The newborn drinks milk. A lizard, a turtle, and a bird are amniotes that lay a shelled egg on land. A frog is not an amniote. It often lays eggs in water, and those eggs have no shell."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every trait of Mammalia."
+      },
+      "bank": [
+        "Mammary glands produce milk.",
+        "They are endothermic. Their metabolism produces their body heat.",
+        "Sweat glands help cool the body.",
+        "Hair covers the body.",
+        "The embryo develops inside the mother.",
+        "Scales of keratin waterproof the skin.",
+        "Most lay a shelled amniotic egg on land.",
+        "The skin is thin and must stay moist.",
+        "Feathers cover the body."
+      ],
+      "answers": [
+        "Mammary glands produce milk.",
+        "They are endothermic. Their metabolism produces their body heat.",
+        "Sweat glands help cool the body.",
+        "Hair covers the body.",
+        "The embryo develops inside the mother."
+      ],
+      "explanation": "Mammalia has five traits in this set. Mammary glands produce milk, and the newborn drinks it. A rat and a human nurse their young. Mammals are endothermic. Their metabolism produces their body heat. A lizard is an ectotherm, so its body heat comes from the environment. A bird is endothermic too, but a bird has feathers, no hair, and no mammary glands. Sweat glands release fluid onto the skin, and evaporation cools the body. Hair covers a mammal and helps hold in heat. The embryo of a rat and of a human develops inside the mother. A platypus lays eggs. It is still a mammal, with hair and milk. A lizard and a turtle have scales of keratin and lay a shelled egg on land. A frog's skin is thin and must stay moist. Those traits belong to other tetrapods."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a monotreme unique?"
+      },
+      "options": [
+        "They lay eggs, and the young lap milk from the skin because there are no nipples.",
+        "The newborn is tiny and finishes developing while nursing in a pouch.",
+        "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus.",
+        "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward."
+      ],
+      "answer": "They lay eggs, and the young lap milk from the skin because there are no nipples.",
+      "explanation": "A monotreme is a mammal that lays eggs. A platypus and an echidna are monotremes. They have hair and mammary glands, but they have no nipples. Milk oozes onto the belly, and the young lap it from the skin. A kangaroo is a marsupial. The newborn is tiny and finishes developing in a pouch. A rat is a eutherian. A complex placenta nourishes a longer pregnancy inside the uterus. A human is a eutherian and a primate. Hands and feet can grasp, and the eyes face forward."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a marsupial unique?"
+      },
+      "options": [
+        "The newborn is tiny and finishes developing while nursing in a pouch.",
+        "They lay eggs, and the young lap milk from the skin because there are no nipples.",
+        "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus.",
+        "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward."
+      ],
+      "answer": "The newborn is tiny and finishes developing while nursing in a pouch.",
+      "explanation": "A marsupial gives birth very early. The newborn is tiny and crawls to a pouch, the marsupium, and finishes developing while nursing. A kangaroo, a koala, and an opossum are marsupials. A marsupial has a placenta, but the pregnancy is short. A platypus is a monotreme and lays eggs. It has no nipples. A rat is a eutherian. Its placenta supports a longer pregnancy, and the newborn is more developed. Grasping hands and forward-facing eyes are primate traits. A kangaroo is not a primate."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a eutherian unique?"
+      },
+      "options": [
+        "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus.",
+        "They lay eggs, and the young lap milk from the skin because there are no nipples.",
+        "The newborn is tiny and finishes developing while nursing in a pouch.",
+        "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward."
+      ],
+      "answer": "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus.",
+      "explanation": "A eutherian has a complex placenta. The placenta joins the embryo to the mother and nourishes it through a longer pregnancy inside the uterus. The newborn is more developed than a marsupial newborn. A rat and a human are eutherians. A kangaroo is a marsupial. Its pregnancy is short, and the tiny newborn finishes developing in a pouch. A platypus lays eggs and has no nipples. A human is also a primate, but a rat is not. Grasping hands and forward-facing eyes do not belong to every eutherian."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a primate unique?"
+      },
+      "options": [
+        "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward.",
+        "They lay eggs, and the young lap milk from the skin because there are no nipples.",
+        "The newborn is tiny and finishes developing while nursing in a pouch.",
+        "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus."
+      ],
+      "answer": "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward.",
+      "explanation": "A primate has hands and feet that can grasp. Flat nails, not claws, cover the digits. The eyes face forward and give depth perception. The brain is large for the body. Lemurs, monkeys, apes, and humans are primates. A human is a primate and a eutherian, so a human also has a complex placenta. That placenta does not set primates apart from other eutherians. A rat is a eutherian and is not a primate. A kangaroo nurses in a pouch. A platypus lays eggs and has no nipples."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What makes a hominin different from other primates?"
+      },
+      "options": [
+        "They walk upright on two legs.",
+        "Hands and feet can grasp, the digits have nails instead of claws, and the eyes face forward.",
+        "They walk on their knuckles.",
+        "A complex placenta nourishes the embryo through a longer pregnancy inside the uterus."
+      ],
+      "answer": "They walk upright on two legs.",
+      "explanation": "Hominins are primates. The group includes humans and the extinct species more closely related to humans than to chimpanzees. What sets them apart from other primates is bipedalism. They walk upright on two legs, and the hands are free. Early hominins already walked upright while the brain was still about the size of a chimpanzee's brain. A much larger brain came later. Grasping hands, nails, and forward-facing eyes belong to primates in general, including a monkey and a human, so those traits do not set hominins apart. Chimpanzees and gorillas walk on their knuckles. A complex placenta belongs to eutherians. A rat has one, and a rat is not a primate."
+    }
+  ]
+}

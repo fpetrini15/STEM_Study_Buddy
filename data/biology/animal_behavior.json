@@ -1,0 +1,474 @@
+{
+  "title": "Animal Behavior",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is behavior?"
+      },
+      "options": [
+        "What an animal does and how it does it. A modern view also asks why it does it.",
+        "Only the bones and muscles an animal is born with, not what the animal does.",
+        "Only a behavior that was learned. Instinct is not behavior.",
+        "The study of climate and the biomes where animals live."
+      ],
+      "answer": "What an animal does and how it does it. A modern view also asks why it does it.",
+      "explanation": "Behavior is what an animal does and how it does it. A modern view, behavioral ecology, also asks why the animal does it. Instinct counts as behavior. Bones and muscles can carry out a behavior, but they are not the behavior itself. Climate and biomes are parts of ecology. They are not the definition of behavior."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is behavioral ecology?"
+      },
+      "options": [
+        "The study of behavior together with evolutionary biology and population ecology.",
+        "The study of only the muscles that move an animal, with no question about why.",
+        "The study of climate, rain, and the major biomes.",
+        "The study of innate behavior only. Learned behavior is left out."
+      ],
+      "answer": "The study of behavior together with evolutionary biology and population ecology.",
+      "explanation": "Behavioral ecology studies behavior by joining it with evolutionary biology and population ecology. It asks both how a behavior works and why it exists. Innate and learned behaviors both belong in that study. Climate and biomes are a different part of ecology. The muscles that move an animal can carry out a behavior, but behavioral ecology is the study of the behavior itself in an evolutionary and ecological setting."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting proximate and ultimate causes of behavior."
+      },
+      "sentence": [
+        "A proximate question asks ",
+        null,
+        ". An ultimate question asks ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "how a behavior works",
+        "why a behavior exists, in terms of survival, reproduction, or evolutionary history"
+      ],
+      "bank": [
+        "how a behavior works",
+        "why a behavior exists, in terms of survival, reproduction, or evolutionary history",
+        "which biome the animal lives in",
+        "how many neck vertebrae the animal has"
+      ],
+      "explanation": "A proximate cause is a how question. It asks about the mechanism and the development of the behavior, such as the stimulus, the nervous system, the hormones, and the experience that produce it. An ultimate cause is a why question. It asks how the behavior affects survival and reproduction, and what its evolutionary history is. The biome and the number of neck vertebrae are not the contrast between these two kinds of questions. Tinbergen's mechanism and ontogeny questions are proximate. His function and phylogeny questions are ultimate."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every one of Tinbergen's four questions about behavior."
+      },
+      "bank": [
+        "What is the mechanistic cause of the behavior, in chemical, physical, and anatomical terms?",
+        "How does development from zygote to adult influence the behavior?",
+        "How does the behavior contribute to survival and reproductive fitness?",
+        "What is the evolutionary history of the behavior?",
+        "Which biome does the animal inhabit?",
+        "How many cervical vertebrae does the animal have?"
+      ],
+      "answers": [
+        "What is the mechanistic cause of the behavior, in chemical, physical, and anatomical terms?",
+        "How does development from zygote to adult influence the behavior?",
+        "How does the behavior contribute to survival and reproductive fitness?",
+        "What is the evolutionary history of the behavior?"
+      ],
+      "explanation": "Tinbergen asked four questions. Causation asks for the mechanistic basis, chemical, physical, and anatomical. That is physiology. Ontogeny asks how development from zygote to adult shapes the behavior. Function asks how the behavior contributes to survival and reproductive fitness. That is its adaptive value. Evolution asks for the phylogenetic history of the behavior. Mechanism and ontogeny are proximate questions. Function and phylogeny are ultimate questions. The biome and the number of neck vertebrae are not Tinbergen's questions."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is ethology?"
+      },
+      "options": [
+        "The study of the natural history of behavior, by observation or experiment, in the field or the lab.",
+        "The study of only laboratory hormones, with no observation of animals.",
+        "The study of climate and rainfall.",
+        "A behavior that is learned during a critical period and then never studied."
+      ],
+      "answer": "The study of the natural history of behavior, by observation or experiment, in the field or the lab.",
+      "explanation": "Ethology is the study of the natural history of behavior. It can be done in the field or in the lab, and it can be observational or experimental. It is not limited to hormones. Neuroethology is the newer field that focuses on hormones and neurotransmitters and how they affect behavior. Climate is not ethology. Imprinting is a kind of behavior, not the name of the field that studies behavior."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is innate behavior?"
+      },
+      "options": [
+        "Instinctive behavior that does not require learning. The neural pathways are already in place and are genetically determined.",
+        "A change in behavior that comes only from experience.",
+        "A behavior that appears only after a critical period of practice.",
+        "A signal sent by one animal and answered by another."
+      ],
+      "answer": "Instinctive behavior that does not require learning. The neural pathways are already in place and are genetically determined.",
+      "explanation": "Innate behavior is instinctive. It does not have to be learned. The neural pathways are already present, and they are genetically determined. A fixed action pattern is an example. Learning, by contrast, is a modification of behavior based on experience. A critical period is part of imprinting, which is learned. Communication is the reception of a signal and the response to it. Innate behavior can be triggered by a signal, but the definition is that the response itself does not require learning."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How are a sign stimulus, an innate releasing mechanism, and a fixed action pattern related?"
+      },
+      "options": [
+        "A sign stimulus triggers the behavior through an innate releasing mechanism, and the fixed action pattern then runs.",
+        "The fixed action pattern is learned by trial and error, and the sign stimulus is a reward.",
+        "The innate releasing mechanism is a change in the environment that erases an instinct.",
+        "A sign stimulus is an ultimate cause, and the fixed action pattern is a biome."
+      ],
+      "answer": "A sign stimulus triggers the behavior through an innate releasing mechanism, and the fixed action pattern then runs.",
+      "explanation": "A sign stimulus is the cue that sets off an innate behavior. It acts through an innate releasing mechanism, and the result is a fixed action pattern. That pattern is instinctive. It does not have to be learned. A reward used in trial and error is associative learning, not this pathway. The releasing mechanism does not erase instinct. It releases the instinctive pattern. A fixed action pattern is a behavior, not a biome. The sign stimulus is a proximate trigger. Whether the pattern aids survival is a separate, ultimate question."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does neuroethology study?"
+      },
+      "options": [
+        "How hormones and neurotransmitters affect behavior.",
+        "How rainfall and temperature sort animals into biomes.",
+        "Only behaviors that have no neural or hormonal basis.",
+        "The coefficient of relatedness in a flock, with no reference to the nervous system."
+      ],
+      "answer": "How hormones and neurotransmitters affect behavior.",
+      "explanation": "Neuroethology is a newer field within the study of behavior. It focuses on hormones and neurotransmitters and how they affect what an animal does. Ethology is the broader study of the natural history of behavior and can be observational or experimental. Climate does not define neuroethology. Innate and learned behaviors both depend on the nervous system, so neuroethology is not the study of behavior that lacks a neural basis. Relatedness matters for altruism. It is not the subject of neuroethology."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do genes and the environment shape behavior?"
+      },
+      "options": [
+        "Both genes and the environment affect development, and both affect behavior.",
+        "Genes determine every behavior, and experience never changes it.",
+        "The environment determines every behavior, and genes play no role.",
+        "Behavior is fixed at fertilization, so later experience cannot matter."
+      ],
+      "answer": "Both genes and the environment affect development, and both affect behavior.",
+      "explanation": "Nature and nurture both matter. Genes and the environment affect how an animal develops, and they affect its behavior. A single gene can have a large effect. In mice, the fosB gene affects whether a parent nurtures its young. Experience also matters. A bird can have a template for a song and still must hear and learn the local dialect during a critical time. Behavior is not sealed at fertilization, and it is not produced by the environment alone."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every example of a behavioral rhythm."
+      },
+      "bank": [
+        "Migration",
+        "Hibernation",
+        "Mating",
+        "Imprinting during a critical period",
+        "Habituation to a harmless stimulus",
+        "Solving a problem with a tool"
+      ],
+      "answers": [
+        "Migration",
+        "Hibernation",
+        "Mating"
+      ],
+      "explanation": "Behavioral rhythms are repeated patterns in time. Migration, hibernation, and mating are the rhythms named in this material. Imprinting is a long-lasting learned response tied to a critical period. Habituation is the loss of a response to a stimulus that no longer matters. Problem solving is cognition. Those three are learned behaviors, not the rhythms listed with migration, hibernation, and mating."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does the fosB gene illustrate about behavior?"
+      },
+      "options": [
+        "A difference at a single gene can strongly affect behavior. In mice, fosB affects whether a parent nurtures its young.",
+        "Behavior requires many genes, so one gene cannot change how a parent treats its young.",
+        "fosB is an environmental cue, not a gene, and it teaches mice a song dialect.",
+        "fosB causes a fixed action pattern in a wasp when landmarks are moved."
+      ],
+      "answer": "A difference at a single gene can strongly affect behavior. In mice, fosB affects whether a parent nurtures its young.",
+      "explanation": "A difference at a single locus can have a large effect on behavior. In mice, the fosB gene affects whether a parent nurtures its young. That is a genetic influence on parental behavior. The environment still matters for other behaviors, such as a bird learning a song dialect. fosB is a gene, not an outside cue. Moving landmarks around a wasp nest is a test of spatial learning, not an effect of fosB."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is animal communication?"
+      },
+      "options": [
+        "The reception of a signal and the response to that signal.",
+        "Any movement an animal makes, whether or not another animal receives it.",
+        "A change in behavior that happens with no signal and no response.",
+        "The genetic sequence that builds the nervous system."
+      ],
+      "answer": "The reception of a signal and the response to that signal.",
+      "explanation": "Communication is the reception of a signal and the response to it. A signal that no other animal receives is not communication. A behavior with no signal and no response is not communication either. Genes help build the nervous system that can send and receive signals. The gene sequence itself is not the act of communication."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "When are animal communication systems often more complex?"
+      },
+      "options": [
+        "When the animal has less chance to reproduce.",
+        "When the animal is certain to reproduce, so signals are unnecessary.",
+        "Only in animals that never send or receive signals.",
+        "Only when a single gene has deleted the nervous system."
+      ],
+      "answer": "When the animal has less chance to reproduce.",
+      "explanation": "Animals that have less chance to reproduce often have more complex communication systems. The signals and the responses to them carry more weight when mating opportunities are scarce. An animal that is certain to reproduce has less of that pressure for elaborate signaling. Communication still requires a signal and a response. A gene does not make communication more complex by removing the nervous system."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is learning?"
+      },
+      "options": [
+        "A modification of behavior based on experience.",
+        "An instinct that is complete at birth and cannot change.",
+        "A sign stimulus that forces a fixed action pattern.",
+        "A behavioral rhythm such as hibernation."
+      ],
+      "answer": "A modification of behavior based on experience.",
+      "explanation": "Learning is a modification of behavior based on experience. Imprinting, spatial learning, habituation, associative learning, and problem solving are forms of learning. Innate behavior does not require that experience. A fixed action pattern set off by a sign stimulus is instinctive. Hibernation is a behavioral rhythm, not the definition of learning."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is imprinting?"
+      },
+      "options": [
+        "A long-lasting behavioral response that takes place during a specific critical period.",
+        "A response that fades as soon as a stimulus is no longer relevant.",
+        "A one-time vomit response to a bitter butterfly, with no critical period.",
+        "Movement of landmarks so that a wasp cannot find its nest."
+      ],
+      "answer": "A long-lasting behavioral response that takes place during a specific critical period.",
+      "explanation": "Imprinting is a long-lasting behavioral response that occurs during a specific critical period. A young animal can lock onto a parent, or a bird can learn the details of its song, during that window. Habituation is the loss of a response when a stimulus no longer matters. A jay that later avoids a bitter butterfly has formed an association. A wasp confused by moved landmarks is using spatial learning. Those are learned, but they are not imprinting."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A wasp's nest is surrounded by objects. The objects are then moved. The wasp is confused. What kind of learning is this?"
+      },
+      "options": [
+        "Spatial learning. The wasp had learned the layout of landmarks around the nest.",
+        "Habituation. The wasp stopped responding because the nest was no longer relevant.",
+        "Imprinting. The wasp can learn the landmarks only during one critical period and then never again.",
+        "A fixed action pattern. The moved objects are a sign stimulus that forces egg rolling."
+      ],
+      "answer": "Spatial learning. The wasp had learned the layout of landmarks around the nest.",
+      "explanation": "This is spatial learning. The wasp learned the arrangement of objects around its nest. When those landmarks move, the wasp searches in the wrong place. Habituation would be a loss of response to a stimulus that no longer matters, such as an alarm about a harmless predator. Imprinting is a long-lasting response tied to a critical period. A fixed action pattern is an innate sequence set off by a sign stimulus. Moving the landmarks tests memory of a place."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is habituation?"
+      },
+      "options": [
+        "A response stops when the stimulus is no longer biologically relevant. An alarm about a harmless predator eventually stops.",
+        "An animal memorizes landmarks and becomes lost when they are moved.",
+        "An animal vomits a bitter butterfly and then avoids that butterfly.",
+        "An animal invents a new solution with a tool."
+      ],
+      "answer": "A response stops when the stimulus is no longer biologically relevant. An alarm about a harmless predator eventually stops.",
+      "explanation": "Habituation is when a response system stops responding to a stimulus that is no longer biologically relevant. A warning call about a supposed predator that turns out to be harmless is eventually ignored. Spatial learning is the wasp and its landmarks. Associative learning is the scrub jay that rejects a bitter butterfly after throwing it up. Problem solving is cognition, using a strategy or a tool. Habituation is the loss of a response that no longer pays."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A scrub jay throws up a bitter butterfly that is not its normal prey, and afterward it avoids that butterfly. What kind of learning is this?"
+      },
+      "options": [
+        "Associative learning. The jay connects that butterfly with a bad experience.",
+        "Habituation. The jay stops responding because butterflies are no longer relevant.",
+        "Spatial learning. The jay has memorized landmarks around a nest.",
+        "Imprinting. The jay can learn this only during a critical period just after hatching."
+      ],
+      "answer": "Associative learning. The jay connects that butterfly with a bad experience.",
+      "explanation": "This is associative learning. The scrub jay links the bitter butterfly, which was not its normal prey, with the illness of throwing it up, and then avoids that butterfly. Habituation is dropping a response to a stimulus that no longer matters, such as a false predator alarm. Spatial learning is remembering a place, as when a wasp uses landmarks. Imprinting is a long-lasting response formed during a critical period. The jay's avoidance is an association between a cue and a consequence."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is problem solving in animal behavior?"
+      },
+      "options": [
+        "Cognition that uses strategies, tools, or other new approaches. Primates are especially good at it.",
+        "A loss of response to a stimulus that no longer matters.",
+        "An innate pattern that runs to completion once a sign stimulus appears.",
+        "A seasonal rhythm such as migration or hibernation."
+      ],
+      "answer": "Cognition that uses strategies, tools, or other new approaches. Primates are especially good at it.",
+      "explanation": "In these notes, cognition is problem solving. The animal uses strategies, tools, or other approaches that are not a simple reflex. Primates are especially good at this. Habituation is the fading of a response. A fixed action pattern is innate. Migration and hibernation are behavioral rhythms. Problem solving is learned cognition, not a seasonal cycle and not an instinct that runs automatically."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How does a bird develop its song?"
+      },
+      "options": [
+        "It has a template for a song, but it must learn the specific dialect during a critical time.",
+        "The song is copied from any species at any age, and there is no template.",
+        "The song is a fixed action pattern with no learning and no critical time.",
+        "The song is learned by moving landmarks around a nest."
+      ],
+      "answer": "It has a template for a song, but it must learn the specific dialect during a critical time.",
+      "explanation": "A bird can have an inherited template for its song and still must learn the local dialect. That learning has to happen during a critical time. Genes and experience both shape the behavior. The song is not copied from any species at any age. It is not a fixed action pattern with no learning. Landmark learning is the wasp's spatial memory, not song development."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Can a behavior evolve by natural selection?"
+      },
+      "options": [
+        "Yes. A behavior can evolve over time if it is beneficial.",
+        "No. Only body structures evolve. Behavior cannot be inherited.",
+        "Yes, but only learned behaviors evolve. Innate behaviors stay the same forever.",
+        "No. Natural selection removes behaviors that help survival and reproduction."
+      ],
+      "answer": "Yes. A behavior can evolve over time if it is beneficial.",
+      "explanation": "Behavior can evolve over time when it is beneficial. If a heritable behavior helps survival or reproduction, natural selection can increase it. Innate behavior has a genetic basis, so it can be selected. Learned behavior can also evolve when the ability to learn, or the timing of learning, is heritable. Natural selection does not favor behaviors that harm survival and reproduction. It favors those that help."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the rule for foraging behavior in these notes?"
+      },
+      "options": [
+        "Balance the food gained against the risks of obtaining it.",
+        "Take every food item, no matter the danger or the energy spent.",
+        "Avoid all risk, even when that means obtaining no food.",
+        "Forage only by imprinting on the first food seen during a critical period."
+      ],
+      "answer": "Balance the food gained against the risks of obtaining it.",
+      "explanation": "Foraging behavior balances food with the risks of obtaining it. An animal that takes every item, regardless of danger or cost, is not using that balance. An animal that avoids every risk and gets no food is not using it either. Imprinting is a long-lasting response during a critical period. It is not the foraging rule. The balance of gain against cost and risk is what these notes mean by foraging behavior."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the difference between monogamy and polygamy?"
+      },
+      "options": [
+        "Monogamy is one mate. Polygamy is more than one mate.",
+        "Monogamy is more than one mate. Polygamy is one mate.",
+        "Both are asexual. Neither involves a mate.",
+        "Monogamy is flocking to avoid predators. Polygamy is a fixed action pattern."
+      ],
+      "answer": "Monogamy is one mate. Polygamy is more than one mate.",
+      "explanation": "Mating behavior includes monogamy and polygamy. A monogamous animal has one mate. A polygamous animal has more than one. The two terms are not reversed. Mating systems are sexual. They are not asexual reproduction. Flocking is group living that can reduce predation. A fixed action pattern is an innate behavior. Neither of those is the definition of these mating systems."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why can animals in a society flock together?"
+      },
+      "options": [
+        "To avoid predators.",
+        "To stop all communication between members of the group.",
+        "To prevent any altruistic behavior.",
+        "To erase the coefficient of relatedness."
+      ],
+      "answer": "To avoid predators.",
+      "explanation": "Animals in a society can flock together to avoid predators. Being in a group can make it harder for a predator to single one animal out. The notes connect that group living with altruism. Altruism itself depends on the benefit to the recipient, the cost to the altruist's fitness, and the coefficient of relatedness. Flocking does not exist to stop communication or to erase relatedness. Communication is still the reception of signals and the response to them."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every factor that altruism depends on."
+      },
+      "bank": [
+        "The benefit to the recipient",
+        "The cost to the altruist's fitness",
+        "The coefficient of relatedness",
+        "The number of neck vertebrae",
+        "Whether the egg is holoblastic or meroblastic",
+        "The biome in which the animal forages"
+      ],
+      "answers": [
+        "The benefit to the recipient",
+        "The cost to the altruist's fitness",
+        "The coefficient of relatedness"
+      ],
+      "explanation": "Altruism depends on three factors. The benefit to the recipient matters. The cost to the altruist's own fitness matters. The coefficient of relatedness matters, because a costly act is easier to favor when the recipient shares genes with the actor. Neck vertebrae, the type of cleavage, and the biome are not the factors listed for altruism. Flocking can help a group avoid predators. The decision that a behavior is altruistic still comes back to benefit, cost, and relatedness."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A goose retrieves an egg that has rolled from the nest by a fixed action pattern. Which pair is a proximate cause and an ultimate cause of that behavior?"
+      },
+      "options": [
+        "Proximate: the sight of the egg outside the nest triggers an innate motor pattern. Ultimate: retrieving the egg improves the survival of the offspring.",
+        "Proximate: retrieving the egg improves offspring survival. Ultimate: the sight of the egg triggers an innate motor pattern.",
+        "Proximate: the goose learned the pattern by solving a puzzle with a tool. Ultimate: the goose is habituated to the egg.",
+        "Proximate: the behavior is a rain shadow. Ultimate: the behavior is a biome."
+      ],
+      "answer": "Proximate: the sight of the egg outside the nest triggers an innate motor pattern. Ultimate: retrieving the egg improves the survival of the offspring.",
+      "explanation": "The proximate cause is how the behavior happens. The egg outside the nest is a sign stimulus. It triggers a fixed action pattern through an innate pathway. The goose does not have to learn the retrieval. The ultimate cause is why the behavior exists. Bringing the egg back improves the chance that the offspring survives. Those two answers are not reversed. Tool use would be problem solving, and habituation would be the loss of a response. Climate terms such as a rain shadow or a biome do not explain this behavior."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A young bird learns the features of a parent during a short early window and then follows that parent. Which pair is a proximate cause and an ultimate cause of imprinting?"
+      },
+      "options": [
+        "Proximate: during a critical period the nervous system locks onto the parent's features. Ultimate: staying with the parent improves survival and later recognition of the bird's own species.",
+        "Proximate: staying with the parent improves survival. Ultimate: a critical period locks the nervous system onto the parent.",
+        "Proximate: the bird solves a new problem with a tool. Ultimate: the bird stops responding to a harmless predator.",
+        "Proximate: landmarks around a wasp nest are moved. Ultimate: a single gene deletes the song template."
+      ],
+      "answer": "Proximate: during a critical period the nervous system locks onto the parent's features. Ultimate: staying with the parent improves survival and later recognition of the bird's own species.",
+      "explanation": "Imprinting is a long-lasting response formed during a critical period. The proximate cause is that developmental window and the sensory experience that locks the response in. The ultimate cause is the benefit: the young bird stays with a parent and is more likely to survive and later treat its own species correctly. The how and the why are not reversed. Tool use is problem solving. Ignoring a harmless predator is habituation. A wasp and its landmarks show spatial learning. A bird's song can involve a template plus a learned dialect, which is a related critical-period example, not a gene that deletes the template."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is optimal foraging theory?"
+      },
+      "options": [
+        "Animals forage in a way that balances the food gained against the costs and risks of getting it.",
+        "Animals eat every item they meet, and costs and risks do not matter.",
+        "Animals never forage. Food is obtained only by imprinting.",
+        "Foraging is optimal when a group flocks together to avoid a predator."
+      ],
+      "answer": "Animals forage in a way that balances the food gained against the costs and risks of getting it.",
+      "explanation": "Optimal foraging theory says that foraging should balance the food obtained against the costs and risks of obtaining it. That is the foraging rule in these notes. Eating every item, with no regard for danger or energy spent, is not the prediction. Imprinting is a critical-period attachment, not a feeding rule. Flocking can reduce predation. It is not the definition of optimal foraging."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every influence on parental behavior."
+      },
+      "bank": [
+        "A gene such as fosB, which affects whether a mouse nurtures its young.",
+        "How certain a parent is that the young are its own.",
+        "The cost of care to the parent's survival and future reproduction.",
+        "The number of cervical vertebrae in the parent.",
+        "Whether the parent's eggs divide by meroblastic cleavage.",
+        "The name of the biome where the parent was born."
+      ],
+      "answers": [
+        "A gene such as fosB, which affects whether a mouse nurtures its young.",
+        "How certain a parent is that the young are its own.",
+        "The cost of care to the parent's survival and future reproduction."
+      ],
+      "explanation": "Parental behavior has more than one influence. A single gene can matter. In mice, fosB affects whether a parent nurtures its young. A parent that is more certain the young are its own is more likely to give care. Care also has a cost. Energy and risk spent on these young can reduce the parent's own survival and later reproduction, so that cost limits care. Neck vertebrae, the cleavage pattern of the egg, and the name of a biome do not decide parental care."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How is male polymorphism in side-blotched lizards related to game theory?"
+      },
+      "options": [
+        "Orange, blue, and yellow males use different mating strategies. Each beats one of the others and loses to the remaining one, so the rarer strategy can increase.",
+        "All males use the same strategy, so game theory predicts that polymorphism cannot last.",
+        "The three colors are learned landmarks, and game theory is spatial learning.",
+        "Yellow males are altruists, blue males are fixed action patterns, and orange males are biomes."
+      ],
+      "answer": "Orange, blue, and yellow males use different mating strategies. Each beats one of the others and loses to the remaining one, so the rarer strategy can increase.",
+      "explanation": "Male side-blotched lizards are polymorphic. Orange males are aggressive and hold large territories with many females. Blue males guard a mate more closely. Yellow males sneak matings, often by resembling females. Orange beats blue, blue beats yellow, and yellow beats orange. That rock-paper-scissors relationship is what game theory describes. The success of each strategy depends on how common the others are, so a rare strategy can increase. The males are not all using one strategy. The colors are inherited mating tactics, not landmarks, and they are not biomes or fixed action patterns."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the difference between intersexual selection and intrasexual selection?"
+      },
+      "options": [
+        "Intersexual selection is mate choice between the sexes. Intrasexual selection is competition within one sex for mates.",
+        "Intersexual selection is competition within one sex. Intrasexual selection is mate choice between the sexes.",
+        "Both are competition between different species for a nesting site.",
+        "Intersexual selection is altruism. Intrasexual selection is habituation."
+      ],
+      "answer": "Intersexual selection is mate choice between the sexes. Intrasexual selection is competition within one sex for mates.",
+      "explanation": "Intersexual selection happens between the sexes. One sex chooses a mate, as when a peahen chooses among peacock trains. Intrasexual selection happens within one sex. Members of that sex compete for mates, as when male deer lock antlers. The two terms are not reversed. Competition between different species for space is not sexual selection. Altruism is a costly act that benefits another animal. Habituation is the loss of a response. Neither is a form of sexual selection."
+    }
+  ]
+}
