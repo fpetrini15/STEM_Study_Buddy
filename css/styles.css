@@ -811,6 +811,32 @@ FEEDBACK GUIDE
   border-color: #7c5cbf;
 }
 
+.course-filter-note {
+  margin: 10px 0 0;
+
+  padding: 0;
+
+  list-style: none;
+
+  font-family: var(--font-ui);
+
+  font-size: 13px;
+
+  line-height: 1.45;
+
+  color: var(--text-light);
+}
+
+.course-filter-note li + li {
+  margin-top: 8px;
+}
+
+.course-filter-note-name {
+  font-weight: 600;
+
+  color: var(--text);
+}
+
 .quiz-search-wrap {
   text-align: left;
 }

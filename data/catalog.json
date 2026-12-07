@@ -23,11 +23,13 @@
     "courses": [
       {
         "id": "bio100a",
-        "label": "BIO 100A"
+        "label": "BIO 100A",
+        "covers": "chemistry, the cell, cell division, metabolism and cellular respiration, genetics, gene expression, cell signaling, and animal physiology (nutrition, circulation, immunity, hormones, and the nervous system)"
       },
       {
         "id": "bio100b",
-        "label": "BIO 100B"
+        "label": "BIO 100B",
+        "covers": "evolution, prokaryotes, protists, fungi, plants (including photosynthesis), animals (diversity, reproduction, and behavior), and ecology"
       }
     ],
     "units": [
@@ -43,71 +45,6 @@
             "questionCount": 6,
             "types": {
               "multiple_choice": 6
-            }
-          },
-          {
-            "id": "study_of_biology",
-            "title": "The Study of Biology",
-            "icon": "🔍",
-            "description": "Hypotheses and theories, the properties of life, the hierarchy of life, and how species are named.",
-            "course": "bio100b",
-            "questionCount": 14,
-            "types": {
-              "multiple_choice": 5,
-              "drag_sentence": 7,
-              "select_all": 2
-            }
-          },
-          {
-            "id": "evidence_of_evolution",
-            "title": "Evidence of Evolution",
-            "icon": "🦴",
-            "description": "Fossils, biogeography, homologous and analogous traits, and vestigial structures.",
-            "course": "bio100b",
-            "questionCount": 16,
-            "types": {
-              "select_all": 2,
-              "drag_sentence": 2,
-              "multiple_choice": 12
-            }
-          },
-          {
-            "id": "evolution_of_populations",
-            "title": "Evolution of Populations",
-            "icon": "🐇",
-            "description": "Mutation, drift, gene flow, natural selection, and Hardy-Weinberg equilibrium.",
-            "course": "bio100b",
-            "questionCount": 34,
-            "types": {
-              "multiple_choice": 26,
-              "select_all": 7,
-              "drag_sentence": 1
-            }
-          },
-          {
-            "id": "speciation_and_history_of_life",
-            "title": "Speciation and History of Life",
-            "icon": "🦕",
-            "description": "Reproductive barriers, allopatric and sympatric speciation, extinctions, and the history of life.",
-            "course": "bio100b",
-            "questionCount": 31,
-            "types": {
-              "multiple_choice": 21,
-              "drag_sentence": 8,
-              "select_all": 2
-            }
-          },
-          {
-            "id": "systematics",
-            "title": "Systematics",
-            "icon": "🌳",
-            "description": "Clades, monophyletic groups, parsimony, shared characters, and how to read a phylogeny.",
-            "course": "bio100b",
-            "questionCount": 17,
-            "types": {
-              "drag_sentence": 7,
-              "select_all": 1,
-              "multiple_choice": 9
             }
           }
         ]
@@ -295,88 +232,9 @@
         ]
       },
       {
-        "name": "Animal Systems",
+        "name": "Animal Physiology",
         "course": "bio100a",
         "quizzes": [
-          {
-            "id": "animal_origin_and_diversity",
-            "title": "Animal Origin and Diversity",
-            "icon": "🐾",
-            "description": "Choanoflagellates, the Cambrian explosion, germ layers, body plans, and protostomes versus deuterostomes.",
-            "course": "bio100b",
-            "questionCount": 32,
-            "types": {
-              "multiple_choice": 24,
-              "select_all": 5,
-              "drag_sentence": 3
-            }
-          },
-          {
-            "id": "invertebrates",
-            "title": "Invertebrates",
-            "icon": "🪼",
-            "description": "How invertebrates feed and are built, from sponge cells and cnidarian life cycles through protostome body plans to echinoderms and the invertebrate chordates.",
-            "course": "bio100b",
-            "questionCount": 77,
-            "types": {
-              "multiple_choice": 47,
-              "select_all": 28,
-              "drag_sentence": 1,
-              "drag_table": 1
-            }
-          },
-          {
-            "id": "vertebrates",
-            "title": "Vertebrates",
-            "icon": "🐟",
-            "description": "How living vertebrates are built, from jaws and bony skeletons through the move onto land to amniotic eggs, birds, mammals, and hominins.",
-            "course": "bio100b",
-            "questionCount": 35,
-            "types": {
-              "select_all": 11,
-              "multiple_choice": 23,
-              "drag_sentence": 1
-            }
-          },
-          {
-            "id": "reproduction_and_development",
-            "title": "Reproduction and Development",
-            "icon": "🥚",
-            "description": "How animals make offspring and build an embryo, from asexual and sexual reproduction through human gametes, cycles, and fertilization to germ layers and the genes that lay out the body.",
-            "course": "bio100b",
-            "questionCount": 69,
-            "types": {
-              "multiple_choice": 46,
-              "select_all": 12,
-              "drag_sentence": 11
-            }
-          },
-          {
-            "id": "animal_behavior",
-            "title": "Animal Behavior",
-            "icon": "🐝",
-            "description": "How and why animals behave, from innate responses and learning through communication and foraging to mating, parental care, and altruism.",
-            "course": "bio100b",
-            "questionCount": 31,
-            "types": {
-              "multiple_choice": 26,
-              "drag_sentence": 1,
-              "select_all": 4
-            }
-          },
-          {
-            "id": "population_ecology",
-            "title": "Population Ecology",
-            "icon": "🦌",
-            "description": "How populations change in size and space, from births, deaths, and spacing through survivorship and growth to life history and metapopulations.",
-            "course": "bio100b",
-            "questionCount": 30,
-            "types": {
-              "multiple_choice": 20,
-              "drag_sentence": 6,
-              "select_all": 4
-            }
-          },
           {
             "id": "animal_form_and_function",
             "title": "Animal Form and Function",
@@ -461,6 +319,77 @@
             "types": {
               "multiple_choice": 18,
               "drag_and_drop": 11
+            }
+          }
+        ]
+      },
+      {
+        "name": "Evolution",
+        "course": "bio100b",
+        "quizzes": [
+          {
+            "id": "study_of_biology",
+            "title": "The Study of Biology",
+            "icon": "🔍",
+            "description": "Hypotheses and theories, the properties of life, the hierarchy of life, and how species are named.",
+            "course": "bio100b",
+            "questionCount": 14,
+            "types": {
+              "multiple_choice": 5,
+              "drag_sentence": 7,
+              "select_all": 2
+            }
+          },
+          {
+            "id": "evidence_of_evolution",
+            "title": "Evidence of Evolution",
+            "icon": "🦴",
+            "description": "Fossils, biogeography, homologous and analogous traits, and vestigial structures.",
+            "course": "bio100b",
+            "questionCount": 16,
+            "types": {
+              "select_all": 2,
+              "drag_sentence": 2,
+              "multiple_choice": 12
+            }
+          },
+          {
+            "id": "evolution_of_populations",
+            "title": "Evolution of Populations",
+            "icon": "🐇",
+            "description": "Mutation, drift, gene flow, natural selection, and Hardy-Weinberg equilibrium.",
+            "course": "bio100b",
+            "questionCount": 34,
+            "types": {
+              "multiple_choice": 26,
+              "select_all": 7,
+              "drag_sentence": 1
+            }
+          },
+          {
+            "id": "speciation_and_history_of_life",
+            "title": "Speciation and History of Life",
+            "icon": "🦕",
+            "description": "Reproductive barriers, allopatric and sympatric speciation, extinctions, and the history of life.",
+            "course": "bio100b",
+            "questionCount": 31,
+            "types": {
+              "multiple_choice": 21,
+              "drag_sentence": 8,
+              "select_all": 2
+            }
+          },
+          {
+            "id": "systematics",
+            "title": "Systematics",
+            "icon": "🌳",
+            "description": "Clades, monophyletic groups, parsimony, shared characters, and how to read a phylogeny.",
+            "course": "bio100b",
+            "questionCount": 17,
+            "types": {
+              "drag_sentence": 7,
+              "select_all": 1,
+              "multiple_choice": 9
             }
           }
         ]
@@ -615,6 +544,136 @@
             "types": {
               "multiple_choice": 24,
               "drag_sentence": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Animals",
+        "course": "bio100b",
+        "quizzes": [
+          {
+            "id": "animal_origin_and_diversity",
+            "title": "Animal Origin and Diversity",
+            "icon": "🐾",
+            "description": "Choanoflagellates, the Cambrian explosion, germ layers, body plans, and protostomes versus deuterostomes.",
+            "course": "bio100b",
+            "questionCount": 32,
+            "types": {
+              "multiple_choice": 24,
+              "select_all": 5,
+              "drag_sentence": 3
+            }
+          },
+          {
+            "id": "invertebrates",
+            "title": "Invertebrates",
+            "icon": "🪼",
+            "description": "How invertebrates feed and are built, from sponge cells and cnidarian life cycles through protostome body plans to echinoderms and the invertebrate chordates.",
+            "course": "bio100b",
+            "questionCount": 77,
+            "types": {
+              "multiple_choice": 47,
+              "select_all": 28,
+              "drag_sentence": 1,
+              "drag_table": 1
+            }
+          },
+          {
+            "id": "vertebrates",
+            "title": "Vertebrates",
+            "icon": "🐟",
+            "description": "How living vertebrates are built, from jaws and bony skeletons through the move onto land to amniotic eggs, birds, mammals, and hominins.",
+            "course": "bio100b",
+            "questionCount": 35,
+            "types": {
+              "select_all": 11,
+              "multiple_choice": 23,
+              "drag_sentence": 1
+            }
+          },
+          {
+            "id": "reproduction_and_development",
+            "title": "Reproduction and Development",
+            "icon": "🥚",
+            "description": "How animals make offspring and build an embryo, from asexual and sexual reproduction through human gametes, cycles, and fertilization to germ layers and the genes that lay out the body.",
+            "course": "bio100b",
+            "questionCount": 69,
+            "types": {
+              "multiple_choice": 46,
+              "select_all": 12,
+              "drag_sentence": 11
+            }
+          },
+          {
+            "id": "animal_behavior",
+            "title": "Animal Behavior",
+            "icon": "🐝",
+            "description": "How and why animals behave, from innate responses and learning through communication and foraging to mating, parental care, and altruism.",
+            "course": "bio100b",
+            "questionCount": 31,
+            "types": {
+              "multiple_choice": 26,
+              "drag_sentence": 1,
+              "select_all": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "Ecology",
+        "course": "bio100b",
+        "quizzes": [
+          {
+            "id": "population_ecology",
+            "title": "Population Ecology",
+            "icon": "🦌",
+            "description": "How populations change in size and space, from births, deaths, and spacing through survivorship and growth to life history and metapopulations.",
+            "course": "bio100b",
+            "questionCount": 30,
+            "types": {
+              "multiple_choice": 20,
+              "drag_sentence": 6,
+              "select_all": 4
+            }
+          },
+          {
+            "id": "ecosystem_ecology",
+            "title": "Ecosystem Ecology",
+            "icon": "🌳",
+            "description": "How ecosystems move energy and recycle nutrients, from food webs and primary production through biogeochemical cycles to restoration.",
+            "course": "bio100b",
+            "questionCount": 34,
+            "types": {
+              "multiple_choice": 24,
+              "drag_sentence": 4,
+              "select_all": 6
+            }
+          },
+          {
+            "id": "community_ecology",
+            "title": "Community Ecology",
+            "icon": "🦉",
+            "description": "How species live together, from niches and interactions through disturbance and succession to the geography of diversity.",
+            "course": "bio100b",
+            "questionCount": 30,
+            "types": {
+              "multiple_choice": 20,
+              "drag_sentence": 4,
+              "select_all": 6
+            }
+          },
+          {
+            "id": "global_ecology",
+            "title": "Global Ecology",
+            "icon": "🌍",
+            "description": "Why biodiversity is conserved, from habitat loss, invaders, and hotspots through reserves and small populations to disrupted chemical cycles and climate.",
+            "course": "bio100b",
+            "questionCount": 25,
+            "types": {
+              "multiple_choice": 16,
+              "select_all": 6,
+              "drag_sentence": 3
             }
           }
         ]

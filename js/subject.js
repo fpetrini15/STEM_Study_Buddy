@@ -156,6 +156,38 @@ function setupCourseFilters(courses) {
 
     courseFiltersEl.appendChild(button);
   });
+
+  renderCourseNote(courses);
+}
+
+function renderCourseNote(courses) {
+  let note = document.getElementById("course-filter-note");
+  if (!note) {
+    note = document.createElement("ul");
+    note.id = "course-filter-note";
+    note.className = "course-filter-note";
+    courseFilterWrap.appendChild(note);
+  }
+
+  const described = courses.filter(
+    (course) => typeof course.covers === "string" && course.covers.trim().length > 0,
+  );
+
+  note.replaceChildren();
+  if (described.length === 0) {
+    note.hidden = true;
+    return;
+  }
+
+  note.hidden = false;
+  described.forEach((course) => {
+    const item = document.createElement("li");
+    const name = document.createElement("span");
+    name.className = "course-filter-note-name";
+    name.textContent = course.label;
+    item.append(name, ` covers ${course.covers.trim()}.`);
+    note.appendChild(item);
+  });
 }
 
 function setupSearch() {
