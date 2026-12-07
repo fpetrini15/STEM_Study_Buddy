@@ -1,0 +1,509 @@
+{
+  "title": "Community Ecology",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is community ecology?"
+      },
+      "options": [
+        "The study of interactions between different species in a habitat.",
+        "The study of energy flow and chemical recycling between organisms and the abiotic environment.",
+        "The study of births, deaths, and spacing inside one species.",
+        "The return of a damaged site to its condition before a disturbance."
+      ],
+      "answer": "The study of interactions between different species in a habitat.",
+      "explanation": "Community ecology is the study of interactions between different species in a habitat. A community is the set of species living in an area. Ecosystem ecology is the related study of interactions between organisms and the environment, with the emphasis on energy flow and chemical recycling. An ecosystem includes the abiotic surroundings as well as the community. Population ecology follows one species, through births, deaths, immigration, emigration, and spacing. Restoration is the attempt to return a damaged ecosystem toward an earlier condition. It is not the definition of community ecology."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How is an ecological community characterized?"
+      },
+      "options": [
+        "By the species that live in an area and by their abundance and dispersion. A single universal definition is hard to give, because many factors influence the community.",
+        "Only by the total light energy autotrophs convert into chemical energy.",
+        "Only by the niche of one species, with the other species left out.",
+        "By the requirement that every pair of species share exactly the same niche."
+      ],
+      "answer": "By the species that live in an area and by their abundance and dispersion. A single universal definition is hard to give, because many factors influence the community.",
+      "explanation": "An ecological community is hard to define in one way that fits every case, and it is influenced by many factors. We can still describe it by the species that live in an area and by their abundance and dispersion. Abundance is how many individuals of each species are present. Dispersion is how those individuals are spaced. Diversity is a further description, through richness, evenness, functional traits, and spatial scale. Primary production is an ecosystem measure, not the species list. One species' niche is its role. It does not by itself name the whole community. Species that occupy exactly the same niche cannot coexist, so a community is not defined by forcing every species into one identical role."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every way these notes describe the diversity of a community."
+      },
+      "bank": [
+        "Species richness, a count that can be made of genotypes, of species, or of ecosystems",
+        "Species evenness, the relative abundance of each species",
+        "Functional traits, which link a cause to its effect on the community",
+        "Spatial scale, from a local scale to a regional scale to a broader scale",
+        "Gross primary production minus the energy producers use for metabolism",
+        "The one-way loss of energy as heat"
+      ],
+      "answers": [
+        "Species richness, a count that can be made of genotypes, of species, or of ecosystems",
+        "Species evenness, the relative abundance of each species",
+        "Functional traits, which link a cause to its effect on the community",
+        "Spatial scale, from a local scale to a regional scale to a broader scale"
+      ],
+      "explanation": "Diversity in these notes is not a single number. Species richness is a count, and that count can be made at more than one biological scale: genotypes within a species, species within a community, or ecosystems across a landscape. Species evenness is the relative abundance of each species, not the count of kinds. Functional traits connect a cause to an effect. The cause is what an organism is or does. The effect is the change that produces, such as a shrub that alters the soil for other plants. Spatial scale runs from a local place to a region to a broader geographic extent, so the same diversity question can be asked at each extent. Net primary production and the loss of energy as heat belong to energy flow in an ecosystem. They are not these four descriptions of diversity."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How does evenness differ from richness?"
+      },
+      "options": [
+        "Richness is how many kinds are present. Evenness is how similar their abundances are. Two communities can have the same richness while one is dominated by a single species and the other has more equal numbers.",
+        "Richness is the relative abundance of each species, and evenness is the count of genotypes only.",
+        "Evenness is the physical conditions a species could tolerate if it had no competitors.",
+        "Richness and evenness are two names for the area of land needed to supply one person's resources."
+      ],
+      "answer": "Richness is how many kinds are present. Evenness is how similar their abundances are. Two communities can have the same richness while one is dominated by a single species and the other has more equal numbers.",
+      "explanation": "Species richness is a count of kinds. These notes allow that count at several scales, including genotypes, species, and ecosystems. Species evenness is the relative abundance of each species. A community of ten species in which each species has about the same number of individuals is more even than a community of the same ten species in which one species makes up almost every individual. The richness is the same. The evenness is not. The conditions a species could tolerate without competitors are its fundamental niche. The land and water needed to supply resources and absorb wastes are an ecological footprint. Neither of those is evenness or richness."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an ecological niche?"
+      },
+      "options": [
+        "The totality of a species' adaptations, use of resources, and interactions with other organisms, and the lifestyle by which it fits into a community.",
+        "Only the place on a map where the species has been collected.",
+        "The count of species in the community.",
+        "A discrete event, such as a fire, that changes resource availability."
+      ],
+      "answer": "The totality of a species' adaptations, use of resources, and interactions with other organisms, and the lifestyle by which it fits into a community.",
+      "explanation": "Each species has a role called an ecological niche. The niche is the totality of the organism's adaptations, its use of resources, its interactions with other organisms, and the overall lifestyle by which it is fitted into the community. A dot on a map is a location, not that whole role. Richness is how many kinds are present. A fire is a disturbance. It can change which species remain, but it is not itself a niche."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting the fundamental niche and the realized niche."
+      },
+      "sentence": [
+        "The fundamental niche, also called the potential niche, is ",
+        null,
+        ". The realized niche is ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "the physical conditions where a species might live if it had no competitors",
+        "the portion that species actually occupies once competition is included"
+      ],
+      "bank": [
+        "the physical conditions where a species might live if it had no competitors",
+        "the portion that species actually occupies once competition is included",
+        "the relative abundance of each species",
+        "the land area needed to absorb one city's wastes"
+      ],
+      "explanation": "The fundamental niche is the physical conditions under which a species might live if there were no competitive interactions with other species. These notes say that competitor-free case is not reality. The arrow from that case points to the realized niche: the portion the species actually occupies once other species compete with it. The fundamental niche is the potential niche. Competition usually makes the realized niche smaller. Evenness is the relative abundance of species in a community. An ecological footprint is the productive area needed to supply resources and absorb wastes. Neither one is a niche."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is competitive exclusion?"
+      },
+      "options": [
+        "When two species compete for the same limited resource and cannot coexist, one species is ultimately eliminated.",
+        "When two species overlap only partly, they divide the resource and both remain.",
+        "When a shrub improves the soil, other plants establish and the shrub is unaffected forever.",
+        "When an island is larger, it has more kinds of habitat, so more species arrive and none go extinct."
+      ],
+      "answer": "When two species compete for the same limited resource and cannot coexist, one species is ultimately eliminated.",
+      "explanation": "Competitive exclusion occurs when two species compete for the same limited resource and cannot coexist. Ultimately one species is eliminated. Two species that occupy exactly the same niche cannot coexist, which is the same idea. A lesser form of competition can lead to resource partitioning instead, and species whose niches overlap only partly can both remain. That outcome is coexistence, not exclusion. A lupine that improves the soil is facilitation, and that interaction can later become competition. It is not a guarantee that the shrub stays unaffected. Island size changes how many habitats and immigrants an island can hold. It is not the elimination of one competitor from a shared resource."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How can species coexist when their niches overlap?"
+      },
+      "options": [
+        "If the overlap is only partial, they can divide the shared resources by resource partitioning, and both can remain.",
+        "They can coexist only when their niches are exactly the same.",
+        "The species with the larger population always eliminates the other, so overlap never allows coexistence.",
+        "They coexist because energy returns from the consumer to the sun and the resource is never used up."
+      ],
+      "answer": "If the overlap is only partial, they can divide the shared resources by resource partitioning, and both can remain.",
+      "explanation": "Species whose niches overlap only in part can coexist through resource partitioning. Each species uses the shared resource in a different way, at a different time, or in a different place, so the competition is the lesser form rather than a fight over one identical niche. Two species that occupy the exact same niche cannot coexist. Competitive exclusion is the case in which they use the same limited resource and one is eliminated. A larger population does not by itself decide every contest, and partitioning is the route these notes give for staying together. Energy flows one way and is lost as heat. It does not return to the sun, and that fact does not divide a resource between two species."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about the effects of competition, predation, and facilitation."
+      },
+      "sentence": [
+        "Competition ",
+        null,
+        ". Predation ",
+        null,
+        ". Facilitation ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "harms both species",
+        "helps the predator and harms the prey",
+        "leaves the facilitating species unaffected and helps another species, as when a lupine bush makes the soil easier for other plants"
+      ],
+      "bank": [
+        "harms both species",
+        "helps the predator and harms the prey",
+        "leaves the facilitating species unaffected and helps another species, as when a lupine bush makes the soil easier for other plants",
+        "helps both partners in a close association",
+        "returns lost heat to sunlight"
+      ],
+      "explanation": "Competition is negative for both species. Each one reduces the other's success by using the same limited resource. Predation is positive for the predator and negative for the prey. A sea otter eating a sea urchin is this kind of feeding. Facilitation is a positive interaction that affects the survival and reproduction of other species. The table marks one species as unaffected and the other as helped. A lupine bush can move into an area and make the soil more amenable, so other plants establish. Helping both partners in a close association is mutualism, as when Rhizobium supplies a legume with usable nitrogen and receives carbohydrates, or when a mycorrhizal fungus supplies water and minerals and receives sugars. Energy does not return to sunlight."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about the three kinds of symbiosis."
+      },
+      "sentence": [
+        "Mutualism ",
+        null,
+        ". Parasitism ",
+        null,
+        ". Commensalism ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "helps both species",
+        "helps the parasite and harms the host",
+        "helps one partner and leaves the other unaffected, as when an orchid grows on a tree"
+      ],
+      "bank": [
+        "helps both species",
+        "helps the parasite and harms the host",
+        "helps one partner and leaves the other unaffected, as when an orchid grows on a tree",
+        "harms both species by use of one limited resource",
+        "eliminates one species because the niches are identical"
+      ],
+      "explanation": "Symbiosis in these notes includes three relationships. Mutualism helps both species. Rhizobium and a legume are one case: the bacteria gain carbohydrates, and the plant gains nitrogen the bacteria have fixed. A mycorrhiza is another: the fungus gains sugars, and the plant gains water and minerals. Parasitism helps the parasite and harms the host. A dodder has little chlorophyll and draws sugars from the host's phloem, and the host grows poorly. The signs match predation, positive for one and negative for the other, but parasitism is a close association with a living host rather than a predator's meal. Commensalism helps one partner and leaves the other unaffected. An orchid on a tree gains a place to grow, makes its own sugars, and does not take the tree's food or water, so the tree is neither helped nor harmed. Competition harms both species. Competitive exclusion eliminates one species when the niches are the same. Those are not the three symbioses."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What can happen after a lupine bush facilitates other plants?"
+      },
+      "options": [
+        "The interaction can change. Plants the bush helped establish may later outcompete the bush, so facilitation becomes competition.",
+        "The interaction is fixed, so the bush must keep benefiting and can never be harmed.",
+        "The other plants must become parasites and draw sugars from the bush.",
+        "Both species are eliminated, because any overlap in niches makes coexistence impossible."
+      ],
+      "answer": "The interaction can change. Plants the bush helped establish may later outcompete the bush, so facilitation becomes competition.",
+      "explanation": "An interaction can change. A lupine bush facilitates other plants by making the soil more amenable. Those plants may then outcompete the bush that helped them establish. Facilitation becomes competition. The table's neutral effect on the bush is not a permanent promise. The later plants are competitors for limited resources, not parasites drawing sugars the way a dodder does. Partial overlap can be handled by resource partitioning, and only an identical niche forces exclusion. Helping other plants establish does not by itself eliminate both species."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an ecological dominant?"
+      },
+      "options": [
+        "A species with an especially large impact on community structure.",
+        "A species that is not abundant, but whose removal collapses the community.",
+        "A species that changes the physical environment, such as a beaver building a dam.",
+        "A species that has just arrived on bare volcanic rock where there is no soil."
+      ],
+      "answer": "A species with an especially large impact on community structure.",
+      "explanation": "Some species have an especially large impact on community structure. These notes call that species an ecological dominant, or a dominant species. A keystone species is a different case. It is not abundant, but it exerts strong control, and removing it can collapse the community, as when loss of sea otters lets sea urchins destroy kelp. An ecosystem engineer, also called a foundation species in these notes, causes physical changes in the environment. Beavers are the example, because a dam changes the stream. A species arriving on bare volcanic rock is an early colonist in primary succession. It is not the definition of a dominant."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an ecosystem engineer?"
+      },
+      "options": [
+        "A foundation species that causes physical changes in the environment and thereby changes community structure. Beavers are an example.",
+        "Any species that is the most numerous, whether or not it changes the physical setting.",
+        "A predator that is rare, such as a sea otter, whose feeding keeps urchins from destroying kelp.",
+        "A species that lives on a tree, makes its own sugars, and neither helps nor harms the tree."
+      ],
+      "answer": "A foundation species that causes physical changes in the environment and thereby changes community structure. Beavers are an example.",
+      "explanation": "Ecosystem engineers, which these notes also call foundation species, cause physical changes in the environment that affect community structure. Beavers do this by damming streams, which changes water depth, flow, and the habitats other species can use. A dominant species has a large impact on community structure, but these notes describe the engineer by the physical change, not by being the most numerous. A sea otter is the keystone in the kelp example. It is not abundant, and its effect is through feeding on urchins rather than through rebuilding the physical habitat the way a dam does. An orchid on a tree is commensalism. The tree is unaffected, and the orchid is not engineering the forest."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What happens in the kelp-forest example when sea otters are removed?"
+      },
+      "options": [
+        "Sea urchins increase without the otters, and the urchins kill the kelp forest. The otter is a keystone species: it is not abundant, but its removal collapses the community.",
+        "The kelp becomes an ecological dominant and the urchins go extinct from competitive exclusion with the otter.",
+        "The forest undergoes primary succession because the rock has no soil.",
+        "The otter's removal makes the food web more complex, so the community becomes more stable."
+      ],
+      "answer": "Sea urchins increase without the otters, and the urchins kill the kelp forest. The otter is a keystone species: it is not abundant, but its removal collapses the community.",
+      "explanation": "Keystone species are not abundant, but they exert strong control on community structure. Removing a keystone causes ecological collapse. In this example, removing sea otters leaves sea urchins unchecked, and the urchins kill the kelp forests. The otter's feeding had been the control on the urchins. Kelp can be abundant without being the keystone. The keystone is the less abundant otter. Primary succession starts on ground with no soil, such as a volcanic flow or glacial till. Removing otters does not strip the seafloor of soil and start from bare rock. Removing a species from a short feeding chain simplifies that path. It does not make the web more complex. These notes say more complex food webs are more stable. The otter-urchin-kelp path shows the opposite risk: lose one strong link, and the community collapses."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why are food webs a better description of trophic relationships than food chains, and what does complexity do to stability?"
+      },
+      "options": [
+        "Feeding is often drawn as a straight food chain, but a food web is far more accurate. A more complex food web is more stable.",
+        "A food chain is always more accurate, because each species eats only one other species.",
+        "A more complex web is less stable, because each new link makes competitive exclusion certain.",
+        "A food web recycles energy back to sunlight, and a food chain cannot."
+      ],
+      "answer": "Feeding is often drawn as a straight food chain, but a food web is far more accurate. A more complex food web is more stable.",
+      "explanation": "Trophic relationships are often modeled as linear food chains, but food webs are far more accurate. A species commonly eats, and is eaten, along more than one path. These notes also say that more complex food webs are more ecologically stable. The otter, urchin, and kelp example is a short chain: remove the otter and the kelp forest collapses. Extra feeding links give the community other paths, so the loss of one species is less likely to unravel the whole web. A chain that allows only one prey per predator is the less accurate picture. Complexity is tied here to stability, not to certain competitive exclusion. Energy still flows one way and is lost as heat. A web does not return that energy to sunlight."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every kind of change a disturbance can cause."
+      },
+      "bank": [
+        "Ecosystem, community, and population structure",
+        "Resource availability",
+        "Substrate availability",
+        "The physical environment",
+        "A return of lost heat to incoming sunlight",
+        "A guarantee that the same species will keep the identical niche"
+      ],
+      "answers": [
+        "Ecosystem, community, and population structure",
+        "Resource availability",
+        "Substrate availability",
+        "The physical environment"
+      ],
+      "explanation": "A disturbance is a discrete event in time that causes change. It can change ecosystem, community, and population structure. It can change resource availability, substrate availability, and the physical environment. Examples include fire, wind, storms, earthquakes, floods, and human actions. After the event, species that were lost may be replaced as the community reestablishes, and the species composition can change. Energy does not return to sunlight. A disturbance also does not freeze every species in an identical niche. Species with the same niche cannot coexist, and succession can rearrange which species are present."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does the intermediate disturbance hypothesis say?"
+      },
+      "options": [
+        "Communities with intermediate levels of disturbance have the highest species richness.",
+        "Communities with no disturbance have the highest species richness, because competitive exclusion never occurs there.",
+        "Communities with constant, severe disturbance have the highest species richness, because only the dominant species survive.",
+        "Disturbance has no effect on richness. Only island size does."
+      ],
+      "answer": "Communities with intermediate levels of disturbance have the highest species richness.",
+      "explanation": "The intermediate disturbance hypothesis says that communities with intermediate levels of disturbance have the highest species richness. At very low disturbance, competitive exclusion has time to run, and the better competitor eliminates other species that use the same limited resource. At very high disturbance, few species can establish or persist. An intermediate frequency or intensity opens space and resources without constantly wiping the community out, so more species remain. Island size also affects richness, through heterogeneity, immigration, and extinction. It is a separate biogeographic pattern, not a claim that disturbance does nothing."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is ecological succession?"
+      },
+      "options": [
+        "The directional change in community composition over time as species lost to disturbance are replaced and the community reestablishes.",
+        "A single storm or fire, with no change in the community afterward.",
+        "The immediate elimination of one species that shares an identical niche with another.",
+        "The balance of immigration and extinction on an island."
+      ],
+      "answer": "The directional change in community composition over time as species lost to disturbance are replaced and the community reestablishes.",
+      "explanation": "Ecological succession is the directional change in community composition over time. Members lost during a disturbance are replaced as communities reestablish. That process can change species composition and community characteristics. The disturbance itself is the discrete event, such as a fire or a storm. Succession is the sequence of community change that follows. Competitive exclusion is the loss of one species that cannot share an identical niche. Island biogeography is the balance of immigration and extinction. Neither of those is the directional replacement of a whole community through time."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting primary and secondary succession."
+      },
+      "sentence": [
+        "Primary succession starts on ",
+        null,
+        ". Secondary succession starts on ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "an area with no vegetation and no soil, such as a volcanic flow or glacial till",
+        "an area that still has vegetation or soil, such as a burnt forest"
+      ],
+      "bank": [
+        "an area with no vegetation and no soil, such as a volcanic flow or glacial till",
+        "an area that still has vegetation or soil, such as a burnt forest",
+        "the fundamental niche of a species that has no competitors",
+        "the land area a city needs in order to absorb its wastes"
+      ],
+      "explanation": "There are two types of ecological succession. Primary succession starts on an area with no vegetation and no soil. A volcanic flow and glacial till are the examples. The first colonists must build soil as well as a community. Secondary succession starts on an area that still has vegetation or soil. A burnt forest is the example. The fire removed much of the living community, but the soil remains, so reestablishment does not begin from bare rock. The fundamental niche is where a species could live without competitors. An ecological footprint is the area needed to supply resources and absorb wastes. Neither one is a starting surface for succession."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every reason these notes give for greater diversity in the tropics."
+      },
+      "bank": [
+        "The tropics are more productive",
+        "The tropics escaped glaciation, which occurred at higher altitudes",
+        "The tropics have a longer evolutionary history, which allows more niche diversification",
+        "The tropics are small islands far from a mainland, so extinction is rare",
+        "The tropics have no disturbance, so competitive exclusion cannot occur"
+      ],
+      "answers": [
+        "The tropics are more productive",
+        "The tropics escaped glaciation, which occurred at higher altitudes",
+        "The tropics have a longer evolutionary history, which allows more niche diversification"
+      ],
+      "explanation": "Biogeography affects community diversity. One of the two factors these notes correlate with species diversity is the latitudinal gradient. In general, the tropics have greater diversity than temperate regions for three reasons given here. They are more productive, which matches the much higher gross primary production of a rainforest compared with a tundra. They escaped the disturbance of glaciation, which these notes place at higher altitudes. And they have a longer evolutionary history, which allows more niche diversification. The tropics are not described here as small, remote islands. A far, small island is the case these notes expect to receive fewer immigrants and to offer less heterogeneity. The tropics are also not free of disturbance. The intermediate disturbance hypothesis is about a level of disturbance that can raise richness. Escaping glaciation is a specific, long-term escape from ice, not a claim that no disturbance ever occurs."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How does the size of an area affect diversity in these notes?"
+      },
+      "options": [
+        "A larger area has more spatial heterogeneity and therefore more potential niches.",
+        "A larger area has fewer niches, because heterogeneity falls as area grows.",
+        "Size matters only for the fundamental niche of one species, not for the community.",
+        "A larger area always has lower richness, because extinction rises faster than immigration."
+      ],
+      "answer": "A larger area has more spatial heterogeneity and therefore more potential niches.",
+      "explanation": "Size is the second factor these notes correlate with species diversity. As size increases, spatial heterogeneity increases, and the number of potential niches increases. More varied ground, climate, and habitat within the larger area offer more ways for species to make a living. Those potential niches are possible roles in the community. They are not the same thing as one species' fundamental niche, which is the set of physical conditions that one species could tolerate if it had no competitors. A larger island, later in these notes, has greater heterogeneity as well. These notes do not say that a larger area lowers richness. The pattern they give is more heterogeneity and more potential niches as size grows, which fits the broader pattern that larger areas hold more biodiversity than smaller ones."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "According to island biogeography theory, what does an island's species richness depend on?"
+      },
+      "options": [
+        "Immigration of new species and extinction of species already there.",
+        "Only the number of sea otters, because a keystone sets richness by itself.",
+        "Only primary production, with immigration left out.",
+        "The requirement that every species occupy the identical niche."
+      ],
+      "answer": "Immigration of new species and extinction of species already there.",
+      "explanation": "Island biogeography theory says that island species richness depends on the immigration of new species and the extinction of species already there. New species arrive from elsewhere, often a mainland. Species already present can disappear. A keystone such as the sea otter can control the structure of a particular community, but the theory of island richness is about arrival and loss of species, not about one predator. Primary production affects how much energy is available. It is not the pair of processes this theory names. Species that occupy the identical niche cannot coexist, so richness is not built by forcing them into one niche."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do distance from the mainland and island size affect an island in these notes?"
+      },
+      "options": [
+        "An island farther from the mainland receives fewer immigrants. A larger island has greater heterogeneity.",
+        "A farther island receives more immigrants, because the trip selects the best dispersers.",
+        "A larger island has less heterogeneity, so it offers fewer potential niches.",
+        "Distance and size affect only the realized niche of one species, not immigration."
+      ],
+      "answer": "An island farther from the mainland receives fewer immigrants. A larger island has greater heterogeneity.",
+      "explanation": "The farther an island is from the mainland, the fewer immigrants it receives. A larger island has greater heterogeneity. That size effect matches the broader note that a larger area has more spatial heterogeneity and more potential niches. A longer trip does not, in these notes, increase immigration. It reduces it. The realized niche is the part of one species' fundamental niche that it actually occupies under competition. Distance and size in this theory are about how many species reach the island and how varied the island is, not about one species' niche alone."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every factor that influences which species make up a community."
+      },
+      "bank": [
+        "Interactions among species, such as competition, predation, and facilitation",
+        "Disturbance and the succession that follows it",
+        "Biogeography, including latitude and the size of the area",
+        "A requirement that energy cycle back to sunlight",
+        "A rule that two species with the identical niche always coexist"
+      ],
+      "answers": [
+        "Interactions among species, such as competition, predation, and facilitation",
+        "Disturbance and the succession that follows it",
+        "Biogeography, including latitude and the size of the area"
+      ],
+      "explanation": "A community is hard to define in one universal way because many factors influence it. The species list and their abundances are shaped by interactions. Competition can exclude a species or, if it is less complete, lead to resource partitioning. Predation, facilitation, and the symbioses change who survives and reproduces. Disturbance removes members and changes resources, substrate, and the physical environment, and succession is the directional change in composition that follows. Biogeography matters through the latitudinal gradient, including the higher diversity of the tropics, and through size, which brings more heterogeneity and more potential niches. Energy does not cycle back to sunlight, and that physical limit is not what picks the species list. Two species with the identical niche cannot coexist. Coexistence requires only partial overlap and resource partitioning."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why does a dominant species have an especially large impact, and how is that different from a keystone species?"
+      },
+      "options": [
+        "A dominant is abundant or holds a large share of the biomass, so it uses more resources and affects many other species. A keystone is not abundant, but removing it can still collapse the community.",
+        "A dominant is rare, and a keystone is the species with the highest biomass.",
+        "A dominant changes the physical environment by definition, and a keystone is any species that has no effect when removed.",
+        "Dominants and keystones are the same group: both must be the most numerous species in the food web."
+      ],
+      "answer": "A dominant is abundant or holds a large share of the biomass, so it uses more resources and affects many other species. A keystone is not abundant, but removing it can still collapse the community.",
+      "explanation": "These notes define an ecological dominant as a species with an especially large impact on community structure. That impact is large because the species is abundant or collectively holds a large share of the biomass. It takes up more of the resources and is encountered by more of the other species. A keystone species is the contrast. These notes say it is not abundant, yet it exerts strong control. Removing sea otters, which are not the abundant kelp or the abundant urchins, lets the urchins destroy the kelp forest. An ecosystem engineer is a third case. Beavers change the physical environment. Being a dominant does not require building a dam, and being a keystone does not require being the most numerous species. The two labels are not interchangeable."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does the island biogeography model predict about species number?"
+      },
+      "options": [
+        "Species number is higher on larger islands and on islands closer to the mainland. Richness tends toward a balance where immigration of new species equals extinction of species already there.",
+        "Species number is highest on the smallest, most distant islands, because extinction cannot occur there.",
+        "Species number depends only on which single keystone is present, not on immigration or extinction.",
+        "Every island reaches the same richness, because size and distance do not change immigration."
+      ],
+      "answer": "Species number is higher on larger islands and on islands closer to the mainland. Richness tends toward a balance where immigration of new species equals extinction of species already there.",
+      "explanation": "Island species richness depends on immigration of new species and extinction of species already there. The model predicts the result of those two rates. Immigration is higher on an island close to the mainland, because more species can reach it. These notes say a farther island receives fewer immigrants, so a near island is predicted to hold more species. A larger island has greater heterogeneity and more potential niches. Its populations are also larger, so extinction is slower. A small island loses species more readily. Richness tends toward the point where the immigration rate equals the extinction rate. A small, distant island is predicted to have the fewest species. A large, near island is predicted to have more. That fits the broader pattern that mainland communities have more overall biodiversity than island habitats, and that larger areas hold more biodiversity than smaller ones. A keystone can shape one community's structure. It is not a substitute for immigration and extinction. Size and distance do change how many species arrive and persist."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every adaptation that helps a predator catch prey."
+      },
+      "bank": [
+        "Keen senses that locate prey",
+        "Weapons such as claws, teeth, or venom",
+        "Speed or camouflage that lets the predator get close",
+        "Thorns that stop an animal from biting a stem",
+        "Bright warning colors on a prey animal that carries a toxin"
+      ],
+      "answers": [
+        "Keen senses that locate prey",
+        "Weapons such as claws, teeth, or venom",
+        "Speed or camouflage that lets the predator get close"
+      ],
+      "explanation": "Predation helps the predator and harms the prey, so predators have adaptations for finding and capturing. Keen senses, such as sharp vision or smell, locate prey. Claws, teeth, and venom seize or subdue it. Speed, stealth, and camouflage let the predator get close enough to strike. A sea otter's use of urchins as food is the feeding role. The otter's tools for that role sit on the predator side of the interaction. Thorns are a plant defense against herbivores, not a predator's weapon. Bright warning colors are a prey defense. They advertise a toxin so a predator learns to avoid that prey. They do not help the predator catch it."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every defensive adaptation of prey."
+      },
+      "bank": [
+        "Camouflage that hides the prey",
+        "Warning coloration that advertises a chemical defense",
+        "Mimicry, in which a species copies the appearance of a better-defended species",
+        "Spines, shells, or grouping that make capture harder",
+        "A lupine bush enriching the soil for later plants",
+        "Nitrogen fixation that helps both a bacterium and a legume"
+      ],
+      "answers": [
+        "Camouflage that hides the prey",
+        "Warning coloration that advertises a chemical defense",
+        "Mimicry, in which a species copies the appearance of a better-defended species",
+        "Spines, shells, or grouping that make capture harder"
+      ],
+      "explanation": "Prey are on the harmed side of predation, and their defenses reduce the chance of being eaten. Camouflage hides them. Warning coloration, also called aposematic coloration, advertises a sting or a toxin so predators learn to avoid that pattern. Mimicry copies a better-defended species. In Batesian mimicry a harmless species resembles a harmful one. In Mullerian mimicry two harmful species share a pattern, so a predator that learns either one avoids both. Spines, shells, and forming a group make capture harder. A lupine improving the soil is facilitation, and it can later turn into competition. It is not a defense against being eaten. Rhizobium and a legume are mutualism: both benefit. That partnership is not a prey defense."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What adaptations defend plants against herbivores?"
+      },
+      "options": [
+        "Thorns, spines, and chemical toxins. Some herbivores later evolve mouthparts or a tolerance that lets them feed despite those defenses.",
+        "Claws and venom used to chase and subdue a moving animal.",
+        "Warning colors on a poisonous frog, which teach predators to avoid that frog.",
+        "A dam that floods a valley and creates new ponds."
+      ],
+      "answer": "Thorns, spines, and chemical toxins. Some herbivores later evolve mouthparts or a tolerance that lets them feed despite those defenses.",
+      "explanation": "Herbivory is a feeding interaction in which an animal eats plant tissue. Plants defend themselves with thorns and spines, which make biting costly, and with chemical toxins or bitter compounds that make the tissue harmful or hard to digest. Herbivores are not stuck with those defenses forever. Some evolve specialized mouthparts, or a way to tolerate or break down the toxin, and can keep eating that plant. Claws and venom are predator adaptations for catching prey. Warning colors on a poisonous frog are a prey defense against predators, not a plant defense against herbivores. A beaver dam is the physical change made by an ecosystem engineer. It is not a chemical or mechanical defense of a leaf."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an ecological footprint?"
+      },
+      "options": [
+        "The area of productive land and water needed to produce the resources a person, city, or nation consumes and to absorb the wastes it generates.",
+        "The physical conditions where a species could live if it had no competitors.",
+        "The number of species on an island when immigration equals extinction.",
+        "The portion of a niche that remains after competitors have been included."
+      ],
+      "answer": "The area of productive land and water needed to produce the resources a person, city, or nation consumes and to absorb the wastes it generates.",
+      "explanation": "An ecological footprint is the area of productive land and water required to produce the resources a person, city, or nation consumes and to absorb the wastes it generates. A large footprint means that demand uses more productive area than a local ecosystem may be able to regenerate. The fundamental niche is the set of physical conditions where a species might live with no competitors. Island richness at the balance of immigration and extinction is a prediction of island biogeography. The realized niche is the portion of the fundamental niche actually occupied once competition is included. Those are descriptions of species and islands. The footprint is a measure of human resource demand, expressed as area."
+    }
+  ]
+}

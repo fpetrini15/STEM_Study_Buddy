@@ -1,0 +1,461 @@
+{
+  "title": "Global Ecology",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is the goal of conservation biology?"
+      },
+      "options": [
+        "To preserve biodiversity.",
+        "To harvest wild plants and animals faster than their populations can rebound.",
+        "To move species into new regions so they replace the natives there.",
+        "To hold every ecosystem at one fixed carrying capacity."
+      ],
+      "answer": "To preserve biodiversity.",
+      "explanation": "The goal of conservation biology is to preserve biodiversity. Biodiversity here includes the scales already used for a community: genotypes, species, and ecosystems, from a local place to a broader region. Harvesting faster than a population can rebound is overexploitation, one of the threats conservation tries to stop. Moving a species so that it gains a foothold at the expense of natives is an introduction of an invasive species. Carrying capacity is the size a population approaches when resources limit logistic growth. It is not the goal of this field."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every aim of conservation biology."
+      },
+      "bank": [
+        "Preserve the diversity of species and of biological communities",
+        "Prevent extinctions of populations and of species",
+        "Maintain ecological complexity and ecosystem function",
+        "Avoid the loss of genetic diversity",
+        "Allow evolution to continue",
+        "Consider the intrinsic value of biological diversity",
+        "Harvest wild populations faster than they can rebound",
+        "Make distant communities more alike by spreading the same invaders"
+      ],
+      "answers": [
+        "Preserve the diversity of species and of biological communities",
+        "Prevent extinctions of populations and of species",
+        "Maintain ecological complexity and ecosystem function",
+        "Avoid the loss of genetic diversity",
+        "Allow evolution to continue",
+        "Consider the intrinsic value of biological diversity"
+      ],
+      "explanation": "Conservation biology seeks to preserve the diversity of species and of biological communities, to prevent extinctions of populations and of species, and to maintain ecological complexity and ecosystem function. It also seeks to avoid the loss of genetic diversity and to allow evolution to continue. These notes add that biological diversity has intrinsic value: it matters in itself, not only because people use it. Higher biodiversity also supports ecosystem services, including productivity, and it is tied to structural complexity and to stability in both resistance and resilience. Those functions are reasons to conserve it, alongside the intrinsic value. Harvesting faster than populations can rebound is overexploitation. Spreading the same invaders until communities become alike is biotic homogenization. Neither one is an aim of conservation."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every one of the four major threats to biodiversity."
+      },
+      "bank": [
+        "Habitat loss",
+        "Overexploitation",
+        "Invasive species",
+        "Global change",
+        "Seed banks",
+        "Linking fragmented preserves"
+      ],
+      "answers": [
+        "Habitat loss",
+        "Overexploitation",
+        "Invasive species",
+        "Global change"
+      ],
+      "explanation": "These notes name four major threats to biodiversity: habitat loss, overexploitation, invasive species, and global change. Habitat loss is the greatest of the four. Global change includes planet-scale changes such as climate change and disrupted chemical cycles. Seed banks store seeds so genetic diversity is not lost. Linking fragmented land lets animals and seeds move between patches. Those are conservation tools, not threats."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is habitat loss, and how does it rank among the threats?"
+      },
+      "options": [
+        "It is the greatest threat. Natural habitats are changed so they can no longer support the species that occur there naturally.",
+        "It is a minor threat compared with seed banks, which remove more species.",
+        "It is the introduction of a species that thrives at the expense of natives.",
+        "It is harvest of wild organisms faster than they can rebound, while the habitat itself stays intact."
+      ],
+      "answer": "It is the greatest threat. Natural habitats are changed so they can no longer support the species that occur there naturally.",
+      "explanation": "Habitat loss is the greatest threat to biodiversity. Natural habitats are changed so they can no longer support naturally occurring species. A forest cut into farms, or a wetland drained, no longer offers the niche those species were fitted to. An invasive species is one that people move from its native range into a new place, where it gains a foothold at the expense of the natives. Overexploitation is harvest faster than the population can rebound. The habitat can still be standing while the population is taken too fast. Seed banks are a way to keep genetic diversity. They are not a threat and they do not outrank habitat loss."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is overexploitation?"
+      },
+      "options": [
+        "Humans harvest wild plants or animals faster than those populations can rebound.",
+        "Humans change a habitat so it can no longer support the species that live there naturally.",
+        "Humans move a species to a new region, where it spreads at the expense of natives.",
+        "Nutrient input to a lake rises above the critical load."
+      ],
+      "answer": "Humans harvest wild plants or animals faster than those populations can rebound.",
+      "explanation": "Overexploitation is when humans harvest wild plants or animals at rates exceeding their ability to rebound. Fishing, hunting, or collecting can shrink a population even when the habitat is still there. If the harvest continues, the population can become small enough for genetic drift and inbreeding to matter. Habitat loss changes the place itself so it no longer supports the native species. An invasive species is a human-moved species that succeeds at the natives' expense. Eutrophication is nutrient input above the critical load. It is a chemical disruption, not a harvest."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every impact these notes tie to habitat loss that leaves the remaining habitat broken into pieces."
+      },
+      "bank": [
+        "Limits on dispersal and colonization",
+        "Changes to ecosystem attributes",
+        "An increase in population decline",
+        "An increase in invasive species and disease",
+        "An increase in herbivory and competition",
+        "A return of lost heat to incoming sunlight",
+        "Coexistence of species that occupy exactly the same niche"
+      ],
+      "answers": [
+        "Limits on dispersal and colonization",
+        "Changes to ecosystem attributes",
+        "An increase in population decline",
+        "An increase in invasive species and disease",
+        "An increase in herbivory and competition"
+      ],
+      "explanation": "When habitat is lost, what remains is often broken into separated pieces. These notes list five impacts. Dispersal and colonization are limited, because individuals and seeds cannot cross the gaps. Ecosystem attributes change. Populations decline more. Invasive species and disease increase. Herbivory and competition increase. Linking fragmented land is the later conservation step that answers the dispersal limit. Energy does not return to sunlight. It flows one way and is lost as heat. Two species that occupy exactly the same niche cannot coexist. Fragmentation does not create that coexistence."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is a biodiversity hotspot, and why is the idea useful?"
+      },
+      "options": [
+        "A place with high endemism that is also at high risk from human impact. Focusing effort there protects species found nowhere else, while the threat is still high.",
+        "Any large island, because island biogeography says every island has more species than the mainland.",
+        "A place where invasive species have already made the community identical to distant communities.",
+        "A lake where nutrient input is still below the critical load."
+      ],
+      "answer": "A place with high endemism that is also at high risk from human impact. Focusing effort there protects species found nowhere else, while the threat is still high.",
+      "explanation": "One way to combat habitat loss is to focus conservation on biological hotspots. These notes give a place that designation when it has high endemism and is at high risk from human impact. An endemic species lives there and nowhere else. Losing that place can erase the species, not only a local population. The concept is useful because money and land are limited. Effort spent where uniqueness and threat overlap protects more irreplaceable diversity than the same effort spread evenly, including across places with few endemics. A mainland generally holds more species overall than an island. Island size and distance change richness, but a hotspot is not 'any large island.' Invaders that make distant communities more alike erase endemism. They do not define a hotspot. A lake below its critical load is not yet eutrophic. That is a nutrient condition, not this designation."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an invasive species?"
+      },
+      "options": [
+        "A species that humans have introduced from its native range to a new region, where it gains a foothold at the expense of the native species.",
+        "A native species that is abundant and therefore has a large impact on community structure.",
+        "A keystone species that is not abundant, but whose removal collapses the community.",
+        "A species stored in a seed bank so its genetic diversity is not lost."
+      ],
+      "answer": "A species that humans have introduced from its native range to a new region, where it gains a foothold at the expense of the native species.",
+      "explanation": "Invasive species are those that humans have introduced from their native locations to new geographic locations, where they gain a foothold at the expense of the native species. The move is human-caused, and the harm is to the species already there. An ecological dominant is a native or established species with a large impact because it is abundant or holds a large share of the biomass. A keystone, such as the sea otter in a kelp forest, is not abundant, but removing it can collapse the community. A seed bank keeps seeds so genetic diversity survives. It does not establish a species at the natives' expense."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every trait these notes associate with a successful invader."
+      },
+      "bank": [
+        "Broad physiological tolerance, so it can live under many conditions",
+        "Tolerance of disturbance",
+        "A high dispersal rate",
+        "Strong competitive ability",
+        "Short generations",
+        "A strong ability to reproduce asexually",
+        "A habitat-generalist lifestyle",
+        "A narrow niche that fits only one undisturbed habitat",
+        "Poor competitive ability against natives"
+      ],
+      "answers": [
+        "Broad physiological tolerance, so it can live under many conditions",
+        "Tolerance of disturbance",
+        "A high dispersal rate",
+        "Strong competitive ability",
+        "Short generations",
+        "A strong ability to reproduce asexually",
+        "A habitat-generalist lifestyle"
+      ],
+      "explanation": "Successful invaders in these notes generally have broad physiological tolerances, so they thrive under many conditions. They tolerate disturbance. They disperse readily, compete well, and have short generations. They are excellent at asexual reproduction, and they are habitat generalists rather than restricted to one kind of place. A species with a narrow niche that needs one undisturbed habitat is the opposite of this list. Poor competitive ability would leave it at a disadvantage against the natives, which is not the pattern these notes describe. Competition here is the interaction that harms both species when they use the same limited resource. A good competitor is more likely to exclude the native from that resource."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every impact these notes list for invasive species."
+      },
+      "bank": [
+        "Habitat alteration",
+        "Altered community dynamics",
+        "Outcompeting native species",
+        "Changed ecological processes",
+        "Introduction of diseases",
+        "Filtration of more ultraviolet light by a thicker ozone layer",
+        "A return of chemical elements to the sun"
+      ],
+      "answers": [
+        "Habitat alteration",
+        "Altered community dynamics",
+        "Outcompeting native species",
+        "Changed ecological processes",
+        "Introduction of diseases"
+      ],
+      "explanation": "The impact of invasive species may include habitat alteration, altered community dynamics, outcompeting native species, changed ecological processes, and introduced diseases. Outcompeting natives is competitive exclusion when the invader and a native use the same limited resource and the native is eliminated. A disease carried by the newcomer can harm natives that have no history with it. The ozone layer filters ultraviolet light. Invaders do not thicken it. Chemical elements cycle between organic and inorganic pools. They do not travel to the sun. Energy is what is lost as heat, and invaders do not reverse that."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why is eliminating a keystone species particularly damaging?"
+      },
+      "options": [
+        "A keystone is not abundant, but it exerts strong control. Removing it can collapse the community, as when loss of sea otters lets urchins destroy kelp.",
+        "A keystone is the most abundant species, so losing it only slightly changes the relative abundances.",
+        "A keystone is an endemic species in a seed bank, so eliminating it has no effect on the wild community.",
+        "Removing a keystone always increases species richness under the intermediate disturbance hypothesis."
+      ],
+      "answer": "A keystone is not abundant, but it exerts strong control. Removing it can collapse the community, as when loss of sea otters lets urchins destroy kelp.",
+      "explanation": "Elimination of a keystone species is particularly damaging. A keystone is not abundant, but it exerts strong control on community structure. Removing sea otters leaves sea urchins unchecked, and the urchins kill the kelp forest. An ecological dominant has a large impact for a different reason: it is abundant or holds a large share of the biomass. Losing a dominant matters too, but the keystone case is damaging even though few individuals are removed. A seed bank is a store of genetic diversity. It is not a keystone in the wild community. The intermediate disturbance hypothesis says intermediate disturbance can raise richness. It does not say that removing a keystone raises richness. In the kelp example, the community collapses."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do seed banks serve conservation?"
+      },
+      "options": [
+        "They store seeds so genetic diversity is kept even if wild populations shrink or disappear.",
+        "They introduce species to new regions so those species can replace natives.",
+        "They raise the nutrient input of a lake above its critical load.",
+        "They harvest wild plants faster than the populations can rebound."
+      ],
+      "answer": "They store seeds so genetic diversity is kept even if wild populations shrink or disappear.",
+      "explanation": "These notes list seed banks under the aim of conserving genetic diversity. Seeds are stored so alleles are not lost when a wild population becomes very small or is extirpated. That store can later support restoration. It is not an introduction of an invasive species, and it does not put a species into a new region at the natives' expense. Nutrient input above the critical load is eutrophication. Harvest faster than rebound is overexploitation. A seed bank works against the loss of genetic diversity. It does not cause those threats."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What danger do very small populations face?"
+      },
+      "options": [
+        "They are susceptible to genetic drift and inbreeding depression, which can pull them into an extinction vortex.",
+        "They are protected from chance changes in allele frequency because drift is weaker in a small population.",
+        "They automatically become biodiversity hotspots because every small population is endemic.",
+        "They escape overexploitation because harvesters prefer large populations only, and the vortex cannot start."
+      ],
+      "answer": "They are susceptible to genetic drift and inbreeding depression, which can pull them into an extinction vortex.",
+      "explanation": "Very small populations are susceptible to genetic drift and inbreeding depression. Genetic drift is a chance change in allele frequency, and the same chance event shifts frequencies more when few individuals breed. Inbreeding depression is the drop in survival and reproduction when close relatives mate and harmful recessive alleles are exposed. The population can then become still smaller, which strengthens drift and inbreeding again. That loop is an extinction vortex. Drift is not weaker in a small population. It is stronger. A hotspot is a place with high endemism and high human threat, not a label for every small population. Overexploitation can be what made the population small. A small population is not safe from harvest, and the vortex is the danger these notes name once it is very small."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do these notes say an extinction vortex can be fought?"
+      },
+      "options": [
+        "By increasing population size and genetic diversity, including translocation of animals for crossbreeding.",
+        "By keeping the population as small as possible so drift stops.",
+        "By harvesting the remaining individuals faster than they can rebound.",
+        "By introducing a competitor that outcompetes the remaining natives."
+      ],
+      "answer": "By increasing population size and genetic diversity, including translocation of animals for crossbreeding.",
+      "explanation": "These notes say the vortex is fought by increasing size and genetic diversity. Translocation of animals for crossbreeding brings individuals from another population so that relatives are less likely to mate and new alleles enter. That movement of alleles is gene flow. A larger population also makes the next chance swing in allele frequency smaller. Keeping the population small would worsen drift and inbreeding. Harvest faster than rebound is overexploitation, which can feed the vortex. An introduced competitor that excludes natives is an invasive species, not a remedy."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What conservation action do these notes illustrate with gray wolves and Yellowstone?"
+      },
+      "options": [
+        "Reintroduction of an extirpated species. Wolves had been lost from Yellowstone and were brought back.",
+        "Introduction of an invasive predator that gained a foothold at the expense of a native wolf.",
+        "Storage of wolf seeds in a seed bank.",
+        "Harvest of wolves faster than the pack could rebound."
+      ],
+      "answer": "Reintroduction of an extirpated species. Wolves had been lost from Yellowstone and were brought back.",
+      "explanation": "These notes use gray wolves returned to Yellowstone as the reintroduction of an extirpated species. Extirpated means gone from that region, not necessarily extinct as a species. Wolves still lived elsewhere and were brought back to a region they had been removed from. When the aim of that return is to restore ecosystem function, the action is also rewilding. Wolves do not have seeds to store. A seed bank is the plant tool for keeping genetic diversity. The wolves were not an invasive species from another part of the world replacing a native wolf. They were the missing native predator. The action was not a harvest."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What landscape approach do these notes give for habitat that has been broken apart?"
+      },
+      "options": [
+        "Create preserves, and link the fragmented pieces so organisms can move between them.",
+        "Leave the pieces isolated, because dispersal is safer when colonization is impossible.",
+        "Replace the preserves with a single invasive generalist.",
+        "Raise nutrient input in each fragment above the critical load."
+      ],
+      "answer": "Create preserves, and link the fragmented pieces so organisms can move between them.",
+      "explanation": "These notes say to create preserves and link fragmented land. A preserve keeps habitat that would otherwise be lost. A link, such as a corridor of habitat, lets individuals disperse and colonize other patches. That answers the impact of habitat loss that limits dispersal and colonization. Isolated pieces leave small populations more exposed to drift and to local extinction, and they block the immigration a metapopulation needs. Filling the landscape with one invasive generalist would homogenize the communities. Adding nutrients above the critical load causes eutrophication. Neither one links habitat."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about the four R's of reserve design."
+      },
+      "sentence": [
+        "Representation means the reserves ",
+        null,
+        ". Resiliency means they are ",
+        null,
+        ". Redundancy means ",
+        null,
+        ". Reality means ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "include the range of communities in the region",
+        "large enough to persist through disturbance",
+        "more than one example of each community is protected",
+        "there is enough support to acquire and manage the reserves"
+      ],
+      "bank": [
+        "include the range of communities in the region",
+        "large enough to persist through disturbance",
+        "more than one example of each community is protected",
+        "there is enough support to acquire and manage the reserves",
+        "nutrient input stays above the critical load",
+        "every species is moved out of its native range"
+      ],
+      "explanation": "These notes name four R's of reserve design: representation, resiliency, redundancy, and reality. Representation means the reserves include the range of communities in the region, so conservation is not limited to one easy habitat. Resiliency means the reserves are large enough to persist through disturbance. That use of resiliency fits the ecosystem idea of resilience, the tendency to recover after a change, because a reserve that is too small may not hold on through a fire, a storm, or a bad year. Redundancy means more than one example of each community is protected, so losing one site does not erase that community. Reality means there is enough funding, land, and political support to acquire and manage the reserves. A plan that cannot be carried out does not conserve anything. Nutrient input above the critical load is eutrophication. Moving every species out of its native range would create invaders. Neither one is a rule of reserve design."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is eutrophication?"
+      },
+      "options": [
+        "Nutrient input that exceeds the critical load. Algae then bloom, and when they die, decomposers use up the oxygen.",
+        "A toxin becoming more concentrated at each higher trophic level.",
+        "Loss of the ozone that filters ultraviolet rays.",
+        "A chance change in allele frequency inside a very small population."
+      ],
+      "answer": "Nutrient input that exceeds the critical load. Algae then bloom, and when they die, decomposers use up the oxygen.",
+      "explanation": "Eutrophication is nutrient input that exceeds the critical load, the amount the ecosystem can handle without being damaged. The nutrients are usually nitrogen and phosphorus, the same elements that cycle between organic and inorganic pools. Fertilizer, sewage, and runoff are the common sources. Algae grow rapidly, then die. Decomposers break that organic matter down and consume oxygen, so fish and other animals can die. An intact forest, as at Hubbard Brook, retains nitrate. A lake past its critical load has the opposite problem: too much of those nutrients has arrived. Biomagnification concentrates toxins up a food web. Ozone depletion lets more ultraviolet light through. Genetic drift is a chance change in allele frequency. None of those is extra nutrients past the critical load."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is biomagnification?"
+      },
+      "options": [
+        "Toxins become more concentrated at higher trophic levels in a food web.",
+        "Energy becomes more concentrated at each higher trophic level, so a top predator receives all of the plant's calories.",
+        "Nutrients exceed the critical load and algae bloom.",
+        "Ultraviolet rays are filtered more completely as the ozone layer thickens."
+      ],
+      "answer": "Toxins become more concentrated at higher trophic levels in a food web.",
+      "explanation": "Biomagnification means toxins become concentrated at higher trophic levels in a food web. A persistent toxin such as DDT or mercury is stored in tissue and is not excreted or broken down. Each predator eats many prey, so it stores the toxin those prey had stored. Concentration rises toward the top of the web. This is not what happens to energy. In the caterpillar example, only about 15 percent of the plant's energy became new biomass that a bird could eat. Most of the energy was lost as feces or as heat. The toxin, if it is retained, does the opposite of that loss: it accumulates. Eutrophication is excess nutrients, not a stored poison. A thicker ozone layer would filter more ultraviolet light. Biomagnification does not thicken ozone."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does the ozone layer do, and what was happening to it?"
+      },
+      "options": [
+        "It filters ultraviolet rays, and it was being depleted.",
+        "It traps heat, and depleting it is the direct cause of higher global temperatures.",
+        "It is the critical load of nitrogen a lake can receive.",
+        "It concentrates toxins in top predators."
+      ],
+      "answer": "It filters ultraviolet rays, and it was being depleted.",
+      "explanation": "The ozone layer filters out ultraviolet rays, and these notes say it was being depleted. Chlorine released from CFCs, once used in refrigerants and spray propellants, breaks ozone apart in the stratosphere. With less ozone, more ultraviolet radiation reaches living tissue. That is a different problem from climate change. Carbon dioxide and other greenhouse gases trap heat. Ozone depletion is about ultraviolet light, not about the warming, the shifting Hadley cells, or the stronger storms. The critical load is the nutrient input a system can tolerate. Toxins rising toward top predators are biomagnification. Neither one is the ozone filter."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every effect of climate change listed in these notes."
+      },
+      "bank": [
+        "Increased temperatures",
+        "Changing hydrological cycles",
+        "Shifting Hadley cells",
+        "Increased storm frequency and intensity",
+        "A thicker ozone layer that blocks more ultraviolet light",
+        "Nutrient input falling below the critical load in every lake"
+      ],
+      "answers": [
+        "Increased temperatures",
+        "Changing hydrological cycles",
+        "Shifting Hadley cells",
+        "Increased storm frequency and intensity"
+      ],
+      "explanation": "These notes list four effects of climate change: increased temperatures, changing hydrological cycles, shifting Hadley cells, and increased storm frequency and intensity. The hydrological cycle is the movement of water by evaporation, transpiration, precipitation, and runoff. Changing it means rains, droughts, snow, and river flow shift. Hadley cells are the tropical overturning circulation: warm moist air rises near the equator and rains, then descends as dry air near 30 degrees latitude. Shifting those cells moves the wet and dry belts. Storms become more frequent and more intense. The extra carbon dioxide from burning fossil fuels and from deforestation is the usual driver. That flux was already part of the carbon cycle. A thicker ozone layer is the opposite of ozone depletion, and it is not a climate effect on this list. Lakes falling below their critical load would be a retreat from eutrophication, not one of these effects."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why is the present time considered a sixth mass extinction?"
+      },
+      "options": [
+        "Extinctions are far above the background rate and are driven by human activity, at a pace comparable to the five earlier mass extinctions in the fossil record.",
+        "The background rate has fallen to zero, so any single natural death counts as a mass extinction.",
+        "Only keystone species are disappearing, and abundant species are unaffected.",
+        "Islands near a mainland are gaining species, and that gain is called a mass extinction."
+      ],
+      "answer": "Extinctions are far above the background rate and are driven by human activity, at a pace comparable to the five earlier mass extinctions in the fossil record.",
+      "explanation": "The background rate is the pace of extinction between the rare, planet-wide catastrophes in the fossil record. Five earlier mass extinctions each removed a large share of species. The present losses are called a sixth because the current rate is far above that background, on the order of 100 to 1,000 times higher, and the cause is human activity rather than an asteroid or a similar ancient catastrophe. The four threats in these notes are the causes: habitat loss, the greatest of them, plus overexploitation, invasive species, and global change. A single natural death is not a mass extinction, and the background rate has not fallen to zero. Abundant species are not safe. Habitat loss and overexploitation hit them too, and losing a keystone is especially damaging but is not the only loss. Immigration onto a near island can raise that island's richness. That gain is the opposite of a mass extinction."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why do invasive species lead to biotic homogenization?"
+      },
+      "options": [
+        "The same successful invaders establish in many regions and replace unique native species, so communities that used to differ become more alike.",
+        "Each invader stays in one native range, so every community keeps its endemic species.",
+        "Invaders raise endemism, which makes hotspots more different from one another.",
+        "Invaders return every community to primary succession on bare rock, and bare rock is the same biome everywhere."
+      ],
+      "answer": "The same successful invaders establish in many regions and replace unique native species, so communities that used to differ become more alike.",
+      "explanation": "Biotic homogenization means living communities become more alike. Successful invaders have broad tolerances, disperse well, compete well, and live in many habitats. People move them to new regions, where they gain a foothold at the expense of native species. They alter habitat, change community dynamics, outcompete natives, change ecological processes, and bring diseases. Unique natives, including endemics that defined a hotspot, drop out, and the same widespread species show up in many places. The communities converge. An invader does not stay harmlessly in its old range, and it does not raise endemism. Endemism is what hotspots are chosen to protect. Primary succession on volcanic rock or glacial till is a sequence that starts without soil. An invasion is not that reset, and it does not make every region the same bare surface."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting the small-population approach and the declining-population approach."
+      },
+      "sentence": [
+        "The small-population approach focuses on ",
+        null,
+        ". The declining-population approach focuses on ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "a population that is already very small, where drift and inbreeding can pull it into an extinction vortex",
+        "the environmental cause of a shrink, such as habitat loss or overexploitation, while the population may still be large enough to save"
+      ],
+      "bank": [
+        "a population that is already very small, where drift and inbreeding can pull it into an extinction vortex",
+        "the environmental cause of a shrink, such as habitat loss or overexploitation, while the population may still be large enough to save",
+        "moving the species into a new region at the expense of the natives",
+        "raising nutrient input above the critical load"
+      ],
+      "explanation": "The small-population approach starts from the danger these notes name for very small populations. Genetic drift and inbreeding depression can start an extinction vortex, a loop in which poor reproduction makes the population smaller still. The response is to increase size and genetic diversity, for example by translocation and crossbreeding, or to keep diversity in a seed bank. The declining-population approach looks earlier. A population can be shrinking because of habitat loss, overexploitation, or another threat while it is still large enough that drift is not the main danger. The work is to find that cause and stop it. Waiting until the vortex has started makes recovery harder. Moving a species so that it harms natives is an introduction of an invader. Extra nutrients past the critical load cause eutrophication. Those are threats, not the two conservation approaches."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about how people have disrupted chemical cycles and what follows."
+      },
+      "sentence": [
+        "Fertilizer and sewage that add nitrogen and phosphorus cause ",
+        null,
+        ". Persistent toxins such as DDT or mercury cause ",
+        null,
+        ". Chlorine released from CFCs causes ",
+        null,
+        ". Sulfur dioxide and nitrogen oxides from burning fuel cause ",
+        null,
+        ". Extra carbon dioxide from burning fossil fuels causes ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "eutrophication once nutrient input exceeds the critical load",
+        "biomagnification, a rise in toxin concentration toward the top of the food web",
+        "ozone depletion, so more ultraviolet radiation passes the ozone layer",
+        "acid rain, which lowers the pH of soil and water",
+        "climate change, including higher temperatures, shifted rainfall, and stronger storms"
+      ],
+      "bank": [
+        "eutrophication once nutrient input exceeds the critical load",
+        "biomagnification, a rise in toxin concentration toward the top of the food web",
+        "ozone depletion, so more ultraviolet radiation passes the ozone layer",
+        "acid rain, which lowers the pH of soil and water",
+        "climate change, including higher temperatures, shifted rainfall, and stronger storms",
+        "a thicker ozone layer that blocks more ultraviolet light",
+        "coexistence of two species that share an identical niche"
+      ],
+      "explanation": "People have sped up or short-circuited several chemical cycles. Nitrogen and phosphorus added as fertilizer or sewage can push a lake or a coastal water past its critical load. That is eutrophication: algal blooms, then oxygen loss as decomposers break the dead algae down. Persistent toxins such as DDT and mercury are not excreted. They biomagnify, so a top predator holds more of the toxin than the water or the algae did. CFCs released chlorine that depleted stratospheric ozone, and more ultraviolet radiation got through. That is not the same as warming. Burning fuel also releases sulfur dioxide and nitrogen oxides. Those gases form sulfuric and nitric acids and fall as acid rain, which lowers the pH of soil and lakes and harms forests and aquatic life. Acid rain is a change in acidity. It is not the nutrient overload of eutrophication. Extra carbon dioxide from the same burning, and from deforestation, is the carbon-cycle flux that drives climate change: higher temperatures, a changed water cycle, shifting Hadley cells, and stronger, more frequent storms. A thicker ozone layer would block more ultraviolet light, which is the opposite of depletion. Two species with the identical niche cannot coexist. That rule is not a chemical consequence."
+    }
+  ]
+}

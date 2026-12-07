@@ -1,0 +1,561 @@
+{
+  "title": "Ecosystem Ecology",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is an ecosystem?"
+      },
+      "options": [
+        "An interacting system that includes the living community and the abiotic environment.",
+        "Only the living community, with the physical environment left out.",
+        "A group of organisms of one species living in one specific location.",
+        "The return of a damaged site to its condition before a disturbance."
+      ],
+      "answer": "An interacting system that includes the living community and the abiotic environment.",
+      "explanation": "An ecosystem is an interacting system that includes the living community and the abiotic environment. The community is the set of organisms. The abiotic environment is the nonliving part, such as light, water, temperature, and soil nutrients. A population is one species in one place, which is a smaller unit. Restoration is the attempt to return a damaged ecosystem toward its earlier condition. It is not the definition of the ecosystem itself."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What does ecosystem ecology emphasize?"
+      },
+      "options": [
+        "Interactions between organisms and the environment, especially energy flow and chemical recycling.",
+        "Only the spacing of individuals inside one population.",
+        "Only the genes that lay out an embryo from head to tail.",
+        "Only which animals learn a behavior during a critical period."
+      ],
+      "answer": "Interactions between organisms and the environment, especially energy flow and chemical recycling.",
+      "explanation": "Ecosystem ecology is the study of interactions between organisms and the environment, with the emphasis on energy flow and chemical recycling. Chemical recycling means chemical elements are used again as they move between living things and the nonliving environment. Spacing inside one population is population ecology. The genes that lay out a body, and learning during a critical period, belong to other topics. Energy flow and chemical recycling are the two processes this study puts at the center."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every one of the four basic processes in an ecosystem."
+      },
+      "bank": [
+        "Community dynamics",
+        "Energy flow",
+        "The water cycle",
+        "The mineral cycle",
+        "A carrying capacity that never changes",
+        "The Latin name of one species"
+      ],
+      "answers": [
+        "Community dynamics",
+        "Energy flow",
+        "The water cycle",
+        "The mineral cycle"
+      ],
+      "explanation": "Every ecosystem in these notes has four basic processes: community dynamics, energy flow, the water cycle, and the mineral cycle. Community dynamics include patterns such as where biodiversity is higher. Energy flow is the passage of energy through producers and consumers. The water cycle moves water between the air, the land, and living things. The mineral cycle moves mineral nutrients such as nitrogen and phosphorus. A carrying capacity is a population size from the growth models. It is not one of these four processes. A Latin name only labels a species."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every generalization used to predict which ecosystem has greater biodiversity."
+      },
+      "bank": [
+        "Tropics have greater diversity than temperate regions",
+        "Ecotones, which are edge habitats, have greater diversity than interiors",
+        "Low-elevation habitats have more diversity than high-elevation habitats",
+        "Larger areas have more biodiversity than smaller ones",
+        "Mainland communities have more overall biodiversity than island habitats",
+        "A tundra has a higher gross primary production than a rainforest",
+        "A clear-cut forest retains more nitrate than an intact forest"
+      ],
+      "answers": [
+        "Tropics have greater diversity than temperate regions",
+        "Ecotones, which are edge habitats, have greater diversity than interiors",
+        "Low-elevation habitats have more diversity than high-elevation habitats",
+        "Larger areas have more biodiversity than smaller ones",
+        "Mainland communities have more overall biodiversity than island habitats"
+      ],
+      "explanation": "These notes give five generalizations for which ecosystem will generally have greater biodiversity. The tropics have greater diversity than temperate regions. Ecotones, the edge habitats where two communities meet, have greater diversity than interiors. Low-elevation habitats have more diversity than high-elevation habitats. Larger areas have more biodiversity than smaller ones. Mainland communities have more overall biodiversity than island habitats. A rainforest has a much higher gross primary production than a tundra, so the tundra comparison is about production, not a claim that tundra is more diverse. An intact forest retains nutrients. A clear-cut forest loses them. That result is about nutrient retention, not about which place has more species."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every consequence these notes tie to higher biodiversity."
+      },
+      "bank": [
+        "Increased ecosystem services, including productivity",
+        "More structural complexity",
+        "More stability, in both resistance and resilience",
+        "Energy returns to the sun after consumers respire",
+        "Every function of a disturbed ecosystem can be fully restored"
+      ],
+      "answers": [
+        "Increased ecosystem services, including productivity",
+        "More structural complexity",
+        "More stability, in both resistance and resilience"
+      ],
+      "explanation": "When an ecosystem has higher biodiversity, these notes say it generally has three things. Ecosystem services increase, and the notes name productivity as one of those services. Structure is more complex. Stability is greater in both resistance and resilience. Resistance means the ecosystem changes little when it is disturbed. Resilience means that after a change, it returns toward its earlier state. Energy does not return to the sun. It enters as light and is lost as heat. Restoration cannot bring back every function of an ecosystem, so higher biodiversity is not a promise that every function can be fully restored."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What do trophic roles describe?"
+      },
+      "options": [
+        "Who eats whom.",
+        "How many individuals of one species live in one location.",
+        "The largest pool of water on Earth.",
+        "The release of new organisms into an existing population."
+      ],
+      "answer": "Who eats whom.",
+      "explanation": "Trophic roles describe who eats whom. Producers, consumers, and decomposers are those roles in a food web. Population size is a count of one species in one place. The ocean is the largest pool of water. Reinforcement releases new organisms into an existing population. None of those is the feeding relationship the phrase trophic role names."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why are plants often at the bottom of a food web?"
+      },
+      "options": [
+        "They are often the producers, the autotrophs that build organic matter from inorganic materials.",
+        "They eat herbivores, omnivores, and carnivores.",
+        "They return nitrate to nitrogen gas by denitrification.",
+        "They are the main pool of phosphate rock."
+      ],
+      "answer": "They are often the producers, the autotrophs that build organic matter from inorganic materials.",
+      "explanation": "Plants are often at the bottom of a food web because they are often the producers. A producer is an autotroph. It converts light energy into chemical energy and builds organic matter that the rest of the web can use. Algae and photosynthetic bacteria can fill the same role. Herbivores, omnivores, and carnivores are consumers. They feed on other organisms, so they sit above the producers. Denitrification is a bacterial return of nitrate to nitrogen gas. Phosphate rock is the main phosphorus pool, not a plant."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which organisms are the consumers in these notes?"
+      },
+      "options": [
+        "Organisms that feed on other organisms, including herbivores, omnivores, and carnivores.",
+        "Only the autotrophs that convert light into chemical energy.",
+        "Only fungi and bacteria that break down dead bodies.",
+        "Only the hardy plants used to pull pollutants out of soil."
+      ],
+      "answer": "Organisms that feed on other organisms, including herbivores, omnivores, and carnivores.",
+      "explanation": "Consumers feed on other organisms. These notes include herbivores, omnivores, and carnivores in that group. An herbivore eats producers. A carnivore eats other consumers. An omnivore eats both. Autotrophs are the producers, not the consumers. Fungi and bacteria are named separately as decomposers because they recycle nutrients from dead material. Hardy plants that extract soil pollutants are a bioremediation example. They are not the definition of a consumer."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What role do decomposers and detritivores play?"
+      },
+      "options": [
+        "They recycle nutrients from dead material. Fungi and bacteria are the decomposer examples.",
+        "They convert light energy into the total primary production of the ecosystem.",
+        "They are the edge habitats that hold more species than interiors.",
+        "They bring extinct animals back to a region in order to restore ecosystem function."
+      ],
+      "answer": "They recycle nutrients from dead material. Fungi and bacteria are the decomposer examples.",
+      "explanation": "Decomposers, such as fungi and bacteria, and detritivores play an important role in recycling nutrients. They feed on dead material and wastes, and that breakdown is what frees chemical elements for reuse. Primary production is the job of autotrophs, which convert light into chemical energy. An ecotone is an edge habitat with greater diversity than an interior. Rewilding brings species back to restore ecosystem function. Decomposition is the recycling role, not those other processes."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is primary productivity?"
+      },
+      "options": [
+        "The amount of light energy converted into chemical energy by autotrophs during a given time.",
+        "The chemical energy in a consumer's food that becomes that consumer's new biomass.",
+        "The percentage of energy transferred from producers to the next trophic level.",
+        "The movement of a nutrient from one pool to another."
+      ],
+      "answer": "The amount of light energy converted into chemical energy by autotrophs during a given time.",
+      "explanation": "Primary productivity is the amount of light energy converted into chemical energy by autotrophs during a given time. Those autotrophs are the primary producers. Secondary production is the later step, when a consumer turns chemical energy from its food into its own new biomass. Trophic efficiency is how much of the energy at one level is transferred to the next. A flux is movement between nutrient pools. Primary productivity is the producers' conversion of light into chemical energy."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting gross and net primary production."
+      },
+      "sentence": [
+        "Gross primary production is the ",
+        null,
+        ". Net primary production is that total minus the energy primary producers use for ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "total primary production in an ecosystem",
+        "metabolism"
+      ],
+      "bank": [
+        "total primary production in an ecosystem",
+        "metabolism",
+        "feces a caterpillar excretes",
+        "nitrate washed from a clear-cut valley"
+      ],
+      "explanation": "Gross primary production, GPP, is the total primary production in an ecosystem. It is the full amount of light energy autotrophs convert into chemical energy in a given time. Net primary production, NPP, is GPP minus the energy primary producers use for their own metabolism. That metabolism is cellular respiration. The producers spend some of what they captured just to stay alive, and NPP is what remains. In the caterpillar example, feces are energy the consumer never absorbed. Nitrate leaving a clear-cut valley is a nutrient loss. Neither one is subtracted from GPP to get NPP."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How does gross primary production compare between a rainforest and a tundra?"
+      },
+      "options": [
+        "A rainforest has a much higher gross primary production than a tundra.",
+        "A tundra has a much higher gross primary production because it is colder.",
+        "The two have the same gross primary production because both have producers.",
+        "A tundra has the higher value because decomposition there is slower."
+      ],
+      "answer": "A rainforest has a much higher gross primary production than a tundra.",
+      "explanation": "A rainforest has a much higher gross primary production than a tundra. Gross primary production is the total light energy autotrophs convert into chemical energy. The rainforest is warm and wet, so producers can work through the year. The tundra is cold and dry for much of the year, so that total is much smaller. Sharing the fact that both have producers does not make the totals equal. Slow decomposition in a cold place affects how fast nutrients are freed. It does not give the tundra the higher gross primary production."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "A plant contains 100 kcal. A caterpillar that eats it loses 50 kcal as feces, spends 35 kcal in cellular respiration, and uses 15 kcal for growth. If a bird eats the caterpillar, how much of the plant's energy can be transferred to the bird?"
+      },
+      "options": [
+        "About 15 kcal, or 15 percent, because only the energy in the caterpillar's new biomass can be eaten by the bird.",
+        "50 kcal, because the feces are the energy the next trophic level uses.",
+        "35 kcal, because cellular respiration stores energy for the bird.",
+        "100 kcal, because a consumer passes on all of the energy it eats."
+      ],
+      "answer": "About 15 kcal, or 15 percent, because only the energy in the caterpillar's new biomass can be eaten by the bird.",
+      "explanation": "As energy is transferred from producer to consumer, much of the stored energy is lost. The plant holds 100 kcal. The caterpillar excretes 50 kcal as feces, so that half was never absorbed. It spends 35 kcal in cellular respiration, and that energy leaves as heat. It uses 15 kcal for growth, which is new caterpillar biomass. A bird that eats the caterpillar can receive only that 15 kcal. That is about 15 percent of the plant's original energy. The feces are not a meal for the next trophic level in this accounting. Respiration does not store energy for the bird. The consumer does not pass on the full 100 kcal."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is secondary production?"
+      },
+      "options": [
+        "The amount of chemical energy in a consumer's food that is converted into that consumer's own new biomass.",
+        "The total light energy autotrophs convert into chemical energy.",
+        "Gross primary production minus the energy producers use for metabolism.",
+        "The movement of water from the ocean to the air."
+      ],
+      "answer": "The amount of chemical energy in a consumer's food that is converted into that consumer's own new biomass.",
+      "explanation": "Secondary production is the amount of chemical energy in a consumer's food that is converted into that consumer's own new biomass. In the caterpillar example, the plant holds 100 kcal. Fifty kcal leave as feces, 35 kcal are spent in cellular respiration, and 15 kcal become new caterpillar tissue. Those 15 kcal are the secondary production. The total light energy converted by autotrophs is primary production, and the total of that production is gross primary production. Net primary production subtracts the producers' own metabolism from that total. Evaporation moves water. It does not build consumer biomass."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is trophic efficiency?"
+      },
+      "options": [
+        "How efficient the energy transfer is between trophic levels, such as from producers to consumers.",
+        "The energy producers spend on their own metabolism.",
+        "The number of species at a forest edge compared with the interior.",
+        "The return of nitrate to nitrogen gas by bacteria."
+      ],
+      "answer": "How efficient the energy transfer is between trophic levels, such as from producers to consumers.",
+      "explanation": "Trophic efficiency is how efficient the transfer of energy is between trophic levels, including the transfer from producers to consumers. In the caterpillar example, only the 15 kcal used for growth can move to the bird. That is about 15 percent of the plant's 100 kcal, so the transfer is inefficient. Most of the energy was lost as feces or as heat from respiration. The energy producers spend on their own metabolism is the amount subtracted from gross primary production to get net primary production. An ecotone is an edge with more species than an interior. Denitrification returns nitrate to nitrogen gas. Those are not the efficiency of energy transfer."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why are decomposers critical to chemical cycling?"
+      },
+      "options": [
+        "They break dead organic matter into inorganic nutrients that producers can take up again. Without that return, elements stay locked in bodies and waste.",
+        "They convert light into gross primary production, which is the start of the energy flow.",
+        "They keep energy cycling back to sunlight so producers do not need a new input of light.",
+        "They are the sedimentary rocks that hold most of Earth's carbon."
+      ],
+      "answer": "They break dead organic matter into inorganic nutrients that producers can take up again. Without that return, elements stay locked in bodies and waste.",
+      "explanation": "Decomposition is critical for recycling chemical elements. Decomposers such as fungi and bacteria, and detritivores, break dead organic matter and wastes into inorganic forms. Producers can take those inorganic nutrients up again and rebuild organic molecules. If that return stopped, nitrogen, phosphorus, and other elements would stay tied up in dead bodies and waste, and new primary production would run short of nutrients. Autotrophs, not decomposers, convert light into gross primary production. Energy does not cycle back to sunlight. It is lost as heat. Sedimentary rocks are the main carbon pool. They are not the decomposers."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What affects how fast decomposition proceeds?"
+      },
+      "options": [
+        "Temperature and rain. Warm, wet conditions speed the breakdown. Cold or dry conditions slow it.",
+        "Only the Latin name of the dead organism.",
+        "Only whether the site is an island or a mainland.",
+        "The decision to restore every function of the ecosystem, which sets the decomposition rate by itself."
+      ],
+      "answer": "Temperature and rain. Warm, wet conditions speed the breakdown. Cold or dry conditions slow it.",
+      "explanation": "Decomposition rates are affected by temperature and rain. Warm, wet conditions let fungi and bacteria break organic matter down faster, so nutrients return to inorganic forms sooner. Cold or dry conditions slow that breakdown, and more organic matter can accumulate. A rainforest therefore recycles nutrients faster than a tundra, just as it also has a much higher gross primary production. The name of the organism does not set the rate. Island and mainland communities differ in overall biodiversity. That geographic pattern is not the control on decomposition rate. Restoration cannot bring back every function, and that limit does not itself set how fast dead matter decays."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is biogeochemical cycling?"
+      },
+      "options": [
+        "The cycling of water and nutrients between biotic and abiotic components.",
+        "The one-way flow of energy from light to heat.",
+        "The spacing of individuals in a population.",
+        "The release of new organisms into an existing population to increase genetic variation."
+      ],
+      "answer": "The cycling of water and nutrients between biotic and abiotic components.",
+      "explanation": "Biogeochemical cycling is the cycling of water and nutrients between biotic and abiotic components. Biotic means the living parts. Abiotic means the nonliving parts, such as air, water, rocks, and soil. This is the chemical recycling that ecosystem ecology emphasizes. Energy flow is different. Energy moves one way and is lost as heat. It does not cycle between those components the way nutrients do. Spacing is a population pattern. Reinforcement adds organisms to an existing population. Neither one is the cycling of water and nutrients."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about pools and flux."
+      },
+      "sentence": [
+        "An inorganic or organic resource is a ",
+        null,
+        ". Movement of a nutrient from one resource to another is a ",
+        null,
+        ", and environmental conditions affect that movement."
+      ],
+      "blanks": [
+        "pool",
+        "flux"
+      ],
+      "bank": [
+        "pool",
+        "flux",
+        "trophic efficiency",
+        "rewilding"
+      ],
+      "explanation": "The inorganic and organic resources in a cycle are called pools, or reservoirs. The ocean is a water pool. Sedimentary rock is a carbon pool. Atmospheric nitrogen gas is a nitrogen pool. The movement between pools is a flux. Photosynthesis, rainfall, weathering, and denitrification are fluxes. Environmental conditions affect flux. Temperature and rain, for example, change how fast decomposition moves nutrients from organic matter back to inorganic soil pools. Trophic efficiency is the fraction of energy transferred between feeding levels. Rewilding is a reintroduction aimed at restoring ecosystem function. Those are not the resource and the movement between resources."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is ecological restoration?"
+      },
+      "options": [
+        "The return of an ecosystem to a close approximation of its condition before a disturbance.",
+        "The total light energy autotrophs convert into chemical energy.",
+        "A regional set of populations in separate habitat patches.",
+        "The loss of energy as heat when a consumer respires."
+      ],
+      "answer": "The return of an ecosystem to a close approximation of its condition before a disturbance.",
+      "explanation": "Ecological restoration is the return of an ecosystem to a close approximation of its condition prior to disturbance. The goal is a close approximation, not a perfect copy of the past. Gross primary production is the total chemical energy autotrophs make from light. A metapopulation is a regional set of populations in habitat patches. Heat lost in respiration is part of energy flow. Restoration is the repair of the ecosystem after a disturbance."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every perspective modern restoration ecology considers."
+      },
+      "bank": [
+        "Landscape ecology, the spatial arrangement of the surrounding habitats",
+        "Community ecology, restoring species and their interactions",
+        "Ecosystem ecology, with a desired outcome for structure and function",
+        "Cutting a forest so that nitrate export can be measured",
+        "Returning energy from consumers to sunlight"
+      ],
+      "answers": [
+        "Landscape ecology, the spatial arrangement of the surrounding habitats",
+        "Community ecology, restoring species and their interactions",
+        "Ecosystem ecology, with a desired outcome for structure and function"
+      ],
+      "explanation": "Modern restoration ecology considers three things. Landscape ecology deals with the spatial arrangement of the surrounding habitats, because a site is not isolated from the land around it. Community ecology means restoring species and the interactions among them. Ecosystem ecology here means choosing a desired outcome and restoring structure and function, such as productivity and nutrient cycling. Cutting a forest to measure nitrate loss is the Hubbard Brook experiment. It is a study of nutrient retention, not a restoration perspective. Energy cannot be returned to sunlight."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How complete can restoration of an ecosystem's functions be?"
+      },
+      "options": [
+        "Most ecologists agree that not all functions of an ecosystem can be restored.",
+        "Every function can be restored if the work continues long enough.",
+        "Only gross primary production can be restored, and no species interactions can.",
+        "Functions can be restored only by clear-cutting the site first."
+      ],
+      "answer": "Most ecologists agree that not all functions of an ecosystem can be restored.",
+      "explanation": "Most ecologists agree that we cannot restore all functions of an ecosystem. Restoration aims at a close approximation of the condition before disturbance, and at a chosen structure and function, not at a complete recovery of every process. That limit is why the outcome has to be chosen rather than assumed. Species interactions are part of what community-level restoration tries to bring back. They are not excluded. Clear-cutting increases nutrient loss. It is not the method that restores function."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Why is adaptive restoration used?"
+      },
+      "options": [
+        "Experiments are built into the work at a particular site so the results improve understanding of how to restore that site.",
+        "One fixed plan is applied everywhere, and the results are never used to change the work.",
+        "The goal is to restore every function, so experiments would only slow that complete recovery.",
+        "Animals are removed from a region where they are still common, to test whether the site stays the same."
+      ],
+      "answer": "Experiments are built into the work at a particular site so the results improve understanding of how to restore that site.",
+      "explanation": "Today restoration is practiced as adaptive restoration. Experiments are incorporated so the work advances understanding of how to restore that particular site. The site's conditions are learned while the restoration is underway, and the actions can be adjusted from those results. A single plan that is never checked does not do this. Because not every function can be restored, learning which actions move this site toward the chosen structure and function matters. Removing animals that are still common is not the method. Reintroduction brings animals back to a region where they have gone extinct, and reinforcement adds individuals to a population that is still there."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence about translocation by augmentation."
+      },
+      "sentence": [
+        "Reinforcement releases new organisms into ",
+        null,
+        " to increase genetic health and variation. Reintroduction brings animals back to ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "an existing population",
+        "a region where they have gone extinct"
+      ],
+      "bank": [
+        "an existing population",
+        "a region where they have gone extinct",
+        "a contaminated soil that plants are cleaning",
+        "a watershed cut to measure nutrient loss"
+      ],
+      "explanation": "Translocation is used to restore populations and ecosystems by augmentation, which means adding organisms. Reinforcement releases new organisms into an existing population. The population is still present, and the added individuals increase genetic health and variation. Reintroduction brings animals back to a region where they have gone extinct. The population had been lost from that region. Bioremediation uses hardy plants to extract pollutants from contaminated soil. It is reclamation of a polluted area, not the return of an extinct population. A clear-cut watershed is a way to measure how plants retain nutrients. It is not augmentation."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is rewilding?"
+      },
+      "options": [
+        "The reintroduction of species in order to restore ecosystem function.",
+        "Adding individuals to a population that is still present, to increase genetic variation.",
+        "Using hardy plants to extract pollutants from contaminated soil.",
+        "Measuring how much nitrate a clear-cut forest loses in stream water."
+      ],
+      "answer": "The reintroduction of species in order to restore ecosystem function.",
+      "explanation": "Rewilding is the reintroduction of species to restore ecosystem function. The animals or plants are brought back because their activity, such as grazing, predation, or digging, helps rebuild how the ecosystem works. Reintroduction on its own is bringing animals back to a region where they have gone extinct. Rewilding is that return when the aim is the function, not only the presence of the species. Reinforcement is different. It adds organisms to an existing population for genetic health and variation. Bioremediation reclaims a contaminated area, for example when hardy plants extract soil pollutants. The clear-cut watershed measures nutrient loss. It does not restore function by returning a species."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What is bioremediation?"
+      },
+      "options": [
+        "Reclamation of a contaminated area, for example by hardy plants that extract soil pollutants.",
+        "The reintroduction of an extinct animal to restore grazing or predation.",
+        "The total primary production minus producer metabolism.",
+        "The one-way loss of energy as heat between trophic levels."
+      ],
+      "answer": "Reclamation of a contaminated area, for example by hardy plants that extract soil pollutants.",
+      "explanation": "Bioremediation is the reclamation of a contaminated area. The example in these notes is hardy plants that extract soil pollutants. The plants take the pollutants up from the soil, which is a step toward cleaning the site. Rewilding reintroduces a species to restore ecosystem function, such as a missing grazer or predator. That is a different strategy. Net primary production is gross primary production minus the energy producers use for metabolism. Trophic efficiency describes energy lost between feeding levels. Neither of those is the cleanup of a contaminated area."
+    },
+    {
+      "type": "drag_sentence",
+      "prompt": {
+        "text": "Complete the sentence contrasting energy flow and chemical cycling."
+      },
+      "sentence": [
+        "The path of energy is ",
+        null,
+        ". The path of chemical elements is ",
+        null,
+        "."
+      ],
+      "blanks": [
+        "a one-way flow that enters as light and is lost as heat",
+        "a cycle between organic and inorganic pools"
+      ],
+      "bank": [
+        "a one-way flow that enters as light and is lost as heat",
+        "a cycle between organic and inorganic pools",
+        "the 15 kcal a caterpillar spends on growth",
+        "a promise that every ecosystem function can be restored"
+      ],
+      "explanation": "Energy and chemicals do not take the same path. Energy flows one way. It enters when autotrophs capture light, moves into chemical energy, and is lost as heat when organisms respire. In the caterpillar, 35 kcal of the plant's 100 kcal are spent in cellular respiration, and only 15 kcal become new biomass that a bird could eat. That lost energy does not return to the producers as light, so the ecosystem needs a continuing input of sunlight. Chemical elements cycle. They move between organic and inorganic pools, and decomposers return them to inorganic forms that producers can use again. The 15 kcal is one step of energy transfer, not the whole contrast. Restoration cannot bring back every function, and that limit is not the path of energy or of nutrients."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "How do nutrients move between the organic and inorganic parts of an ecosystem?"
+      },
+      "options": [
+        "Producers build inorganic nutrients into organic molecules. Consumers move those molecules by feeding. Decomposers return them to inorganic forms the producers can take up again.",
+        "Nutrients flow one way from light to heat and cannot reenter a producer.",
+        "Consumers convert sunlight directly into phosphate rock, and decomposers convert that rock into light.",
+        "Nutrients leave in feces and then return to the sun, so decomposers are not involved."
+      ],
+      "answer": "Producers build inorganic nutrients into organic molecules. Consumers move those molecules by feeding. Decomposers return them to inorganic forms the producers can take up again.",
+      "explanation": "Nutrients move back and forth between inorganic and organic parts. Producers take up inorganic forms, such as nitrate or phosphate, and build them into organic molecules. Consumers obtain those nutrients by eating organic matter. Decomposers and detritivores break dead organic matter and wastes back into inorganic forms. That return is why decomposition is critical to chemical cycling. The pools are the organic and inorganic resources, and each of these steps is a flux. Energy, not nutrients, is what flows one way and is lost as heat. Feces still contain nutrients. In the caterpillar, 50 kcal leave as feces, and decomposers can mineralize the nutrients in that waste. Those nutrients do not travel back to the sun."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which statement describes the major pools and fluxes of the water cycle?"
+      },
+      "options": [
+        "The ocean is the largest pool. Evaporation and plant transpiration move water into the air, precipitation returns it, and runoff carries it back toward the ocean.",
+        "The atmosphere holds most of Earth's water, and denitrification returns that water to nitrogen gas.",
+        "Sedimentary rock is the largest pool, and photosynthesis is the flux that fills it.",
+        "Phosphate rock is the largest pool, and weathering is the only way water moves."
+      ],
+      "answer": "The ocean is the largest pool. Evaporation and plant transpiration move water into the air, precipitation returns it, and runoff carries it back toward the ocean.",
+      "explanation": "In the water cycle, the ocean is the largest pool. Ice and groundwater are the major stores of fresh water. The atmosphere holds only a small amount at any moment, but water moves through it quickly. Evaporation lifts water from the ocean and other surfaces. Transpiration is water leaving plants, and together with evaporation it supplies much of the water vapor over land. Precipitation returns that water. Runoff and groundwater flow carry it back toward the ocean. Those movements are fluxes, and temperature and other conditions affect them. Denitrification returns nitrogen, not water, to the air. Sedimentary rock is the main carbon pool. Phosphate rock is the main phosphorus pool. Photosynthesis and weathering are not the main water fluxes."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which statement describes the major pools and fluxes of the carbon cycle?"
+      },
+      "options": [
+        "Most carbon is in sedimentary rocks. The ocean holds the largest faster-cycling pool, mainly as dissolved inorganic carbon. Photosynthesis, respiration, decomposition, burning, and exchange with the ocean move carbon dioxide into and out of organic matter and the air.",
+        "Most carbon is nitrogen gas in the atmosphere, and denitrification is the only flux.",
+        "Carbon has no inorganic pool. It stays in caterpillar biomass and never returns to the air.",
+        "The main flux is weathering of phosphate rock, and the atmosphere holds almost all of the carbon."
+      ],
+      "answer": "Most carbon is in sedimentary rocks. The ocean holds the largest faster-cycling pool, mainly as dissolved inorganic carbon. Photosynthesis, respiration, decomposition, burning, and exchange with the ocean move carbon dioxide into and out of organic matter and the air.",
+      "explanation": "Most of Earth's carbon is in sedimentary rocks, including limestone and buried fossil carbon. Among the pools that exchange more quickly, the ocean is the largest. Most of that ocean carbon is dissolved inorganic carbon, such as bicarbonate, not living tissue. The atmosphere and living biomass are smaller pools. Photosynthesis moves carbon dioxide into organic molecules. Cellular respiration and decomposition return it to carbon dioxide. Burning fossil fuels and vegetation also returns carbon dioxide to the air. The ocean and the atmosphere exchange carbon dioxide as well. These are fluxes between organic and inorganic pools. Nitrogen gas and denitrification belong to the nitrogen cycle. The caterpillar's 15 kcal of growth is a short stop for carbon in consumer biomass, not a place where carbon is trapped forever. Weathering of phosphate rock is the major release in the phosphorus cycle, and the atmosphere does not hold almost all of the carbon."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every major flux of the nitrogen cycle."
+      },
+      "bank": [
+        "Nitrogen fixation converts atmospheric N2 into ammonia",
+        "Nitrification converts ammonium into nitrate",
+        "Assimilation builds ammonium or nitrate into organic molecules",
+        "Decomposition releases ammonium from organic nitrogen",
+        "Denitrification returns nitrate to atmospheric N2",
+        "Weathering of phosphate rock frees nitrogen gas",
+        "Evaporation moves nitrogen from the ocean into clouds"
+      ],
+      "answers": [
+        "Nitrogen fixation converts atmospheric N2 into ammonia",
+        "Nitrification converts ammonium into nitrate",
+        "Assimilation builds ammonium or nitrate into organic molecules",
+        "Decomposition releases ammonium from organic nitrogen",
+        "Denitrification returns nitrate to atmospheric N2"
+      ],
+      "explanation": "The main pool of nitrogen is N2 gas in the atmosphere. Most organisms cannot use that gas. Nitrogen fixation, by bacteria and also by lightning and industrial processes, converts N2 into ammonia, which becomes ammonium. Nitrification is the bacterial conversion of ammonium to nitrate, with nitrite in between. Assimilation is the uptake of ammonium or nitrate into organic molecules by producers, and then by the consumers that eat them. Decomposition, also called ammonification, releases ammonium from that organic nitrogen. Denitrification returns nitrate to N2, closing the cycle to the atmosphere. Soil ammonium, soil nitrate, and organic nitrogen in organisms are the other important pools. Weathering of phosphate rock releases phosphorus, not nitrogen gas. Evaporation moves water. It does not move the nitrogen cycle."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "Which statement describes the major pool and fluxes of the phosphorus cycle?"
+      },
+      "options": [
+        "The main pool is phosphate in rocks and soil minerals. Weathering releases it, organisms assimilate it, and decomposers return it to the soil. There is no major atmospheric pool.",
+        "The main pool is nitrogen gas, and denitrification returns phosphorus to the air.",
+        "The main pool is carbon dioxide, so phosphorus depends on a large atmospheric reservoir.",
+        "Evaporation from the ocean is the flux that delivers phosphorus to plants."
+      ],
+      "answer": "The main pool is phosphate in rocks and soil minerals. Weathering releases it, organisms assimilate it, and decomposers return it to the soil. There is no major atmospheric pool.",
+      "explanation": "The main pool of phosphorus is phosphate in rocks and soil minerals. Weathering is the flux that releases phosphate into soil and water. Producers assimilate that inorganic phosphate into organic molecules, and consumers obtain it in their food. Decomposers return phosphate from dead organic matter to the soil. Runoff can carry it to lakes and oceans, where it may settle into sediments. There is no major atmospheric pool of phosphorus, unlike nitrogen's store of N2 or carbon's carbon dioxide. Uplift of rock much later can expose phosphate to weathering again. Denitrification and evaporation do not run this cycle. Mining and fertilizer add a human flux from rock to farms, and the extra phosphate can wash into water, but the natural reservoir is still the rock."
+    },
+    {
+      "type": "multiple_choice",
+      "prompt": {
+        "text": "What did the Hubbard Brook experiment show?"
+      },
+      "options": [
+        "After a forested New Hampshire watershed was cut and regrowth was prevented, the stream lost much more nitrate than the stream of an uncut watershed. Plants had been retaining those nutrients.",
+        "Cutting a forest caused energy to cycle back to sunlight, so primary production no longer needed light.",
+        "The clear-cut watershed retained more nitrate than the intact forest.",
+        "Hardy plants were planted in a mine to extract metal pollutants from the soil."
+      ],
+      "answer": "After a forested New Hampshire watershed was cut and regrowth was prevented, the stream lost much more nitrate than the stream of an uncut watershed. Plants had been retaining those nutrients.",
+      "explanation": "Hubbard Brook Experimental Forest is in the White Mountains of New Hampshire. A watershed is the area of land that drains to one stream. The bedrock there is tight, so water and dissolved nutrients leave a valley mainly through its stream. Researchers measured inputs in precipitation and outputs in stream water. They cut the trees on one watershed and kept plants from growing back, and they left another watershed forested. The cut valley exported much more nitrate in its stream. Water runoff also increased because the trees were no longer taking water up and losing it by transpiration. The comparison showed that the plants and the intact nutrient cycle retain nitrogen that would otherwise wash away. Cutting the forest does not send energy back to the sun, and it does not make the valley hold more nitrate. Planting hardy plants to pull pollutants from soil is bioremediation, a different practice."
+    },
+    {
+      "type": "select_all",
+      "prompt": {
+        "text": "Select every factor that limits primary production."
+      },
+      "bank": [
+        "Light",
+        "Temperature and moisture",
+        "Nutrients such as nitrogen and phosphorus",
+        "The Latin name of the producer",
+        "A plan to restore every function of a disturbed site"
+      ],
+      "answers": [
+        "Light",
+        "Temperature and moisture",
+        "Nutrients such as nitrogen and phosphorus"
+      ],
+      "explanation": "Primary production is limited by what autotrophs need in order to convert light into chemical energy. Light sets an upper bound, and in water it fades quickly with depth. On land, temperature and moisture are major limits. That is why a rainforest has a much higher gross primary production than a tundra. Nutrients limit production when they are scarce. Nitrogen and phosphorus are the usual ones, on land and in water. If decomposers are slow, or if a clear-cut watershed has lost its nitrate, producers can be short of nitrogen. The name of a species does not limit the conversion of light. The fact that restoration cannot bring back every function is a limit on restoration, not a limit on primary production. Gross primary production is the total conversion. Net primary production is what remains after producers spend energy on metabolism. Both are smaller when light, climate, or nutrients restrict the producers."
+    }
+  ]
+}
