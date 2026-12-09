@@ -22,12 +22,12 @@
       },
       "options": [
         "Population dynamics, and how populations change over time and space.",
-        "Only the bones and muscles an individual uses to move.",
-        "Only the genes that lay out the head-to-tail axis of an embryo.",
-        "Only the climate averages of a continent, with no count of individuals."
+        "Only the spacing of individuals, with no question about how the number of individuals changes.",
+        "Only the schedule of growth and reproduction in one individual, with no count of the population.",
+        "Only the interactions among different species, with no count of one species."
       ],
       "answer": "Population dynamics, and how populations change over time and space.",
-      "explanation": "Population ecology focuses on population dynamics: how populations change over time and space. The change can be in how many individuals there are, how crowded they are, and where they are. Bones, muscles, and the genes that lay out a body belong to other topics. Climate can affect a population, but a climate average by itself is not the focus of this study."
+      "explanation": "Population ecology focuses on population dynamics: how populations change over time and space. The change can be in how many individuals there are, how crowded they are, and where they are. Spacing is dispersion, a description of a population, but it is not the whole focus. A life history is the schedule of one individual. Interactions among different species are community ecology. Population ecology follows one species through time and space."
     },
     {
       "type": "select_all",
@@ -41,7 +41,7 @@
         "Disturbance",
         "Availability of propagules, a biogeographic limit on who can arrive",
         "A carrying capacity that stays exactly the same forever",
-        "The Latin name of the species"
+        "The choice of an exponential or a logistic model to describe the growth"
       ],
       "answers": [
         "Environmental conditions",
@@ -50,7 +50,7 @@
         "Disturbance",
         "Availability of propagules, a biogeographic limit on who can arrive"
       ],
-      "explanation": "Population dynamics are affected by environmental conditions, resource availability, competition, and disturbance. They are also affected by the availability of propagules. A propagule is a disperser, such as a seed, spore, or larva, that can start or add to a population somewhere else. Whether those dispersers can reach a place is a biogeographic limit. Carrying capacity is a population size that logistic growth rises toward. The notes treat it as rarely constant, and it is not one of these five factors. The Latin name only labels the species."
+      "explanation": "Population dynamics are affected by environmental conditions, resource availability, competition, and disturbance. They are also affected by the availability of propagules. A propagule is a disperser, such as a seed, spore, or larva, that can start or add to a population somewhere else. Whether those dispersers can reach a place is a biogeographic limit. Carrying capacity is a population size that logistic growth rises toward. It is rarely constant, and it is not one of these five factors. An exponential or logistic model is a way to describe growth. Choosing a model does not cause the population to change."
     },
     {
       "type": "multiple_choice",
@@ -92,7 +92,7 @@
         "Whether the organism is semelparous or iteroparous."
       ],
       "answer": "Species abundance.",
-      "explanation": "Size and density together are called species abundance. Size is how many individuals there are. Density is how many occupy each unit of volume. Spatial dispersion is the pattern of spacing, such as clumped, uniform, or random. The intrinsic rate of growth is a speed of increase per individual. Semelparous and iteroparous describe whether reproduction happens once, at the end of life, or repeatedly. Abundance is the size-and-density pair."
+      "explanation": "Size and density together are called species abundance. Size is how many individuals there are. Density is how many occupy each unit of volume. Spatial dispersion is the pattern of spacing, such as clumped, uniform, or random. The intrinsic rate of growth is a speed of increase per individual. Semelparous and iteroparous describe whether reproduction happens once, followed by death, or in repeated episodes. Abundance is the size-and-density pair."
     },
     {
       "type": "drag_sentence",
@@ -138,7 +138,7 @@
         "The maximum rate of growth when resources are unlimited."
       ],
       "answer": "The pattern of spacing of individuals in a population.",
-      "explanation": "Spatial dispersion is the pattern of spacing of individuals in a population. The three patterns in these notes are clumped, uniform, and random. Population size is the total count. Demography is the study of population size and structure through time. The intrinsic rate of growth is how fast the population can increase per individual when resources are unlimited. Spacing is not the same as any of those."
+      "explanation": "Spatial dispersion is the pattern of spacing of individuals in a population. The three patterns are clumped, uniform, and random. Population size is the total count. Demography is the study of population size and structure through time. The intrinsic rate of growth is how fast the population can increase per individual when resources are unlimited. Spacing is not the same as any of those."
     },
     {
       "type": "drag_sentence",
@@ -163,10 +163,10 @@
         "a school of fish",
         "stiff competition for resources, as with penguin nests",
         "uniform habitat and constant resources, as with dandelions",
-        "growth that is unrelated to population size",
-        "one reproductive bout at the end of life"
+        "many offspring early in life, with little parental care",
+        "one reproductive episode followed by death"
       ],
-      "explanation": "Clumped dispersion is the spacing in a school of fish. The notes give that example and do not add a separate cause. Uniform dispersion occurs where stiff competition for resources exists. Penguin nests show that even spacing. Random dispersion occurs where habitat conditions are uniform and resource availability is constant. Dandelions are the example. Growth that is unrelated to population size is the notes' description of an r-selected, density-independent population. One reproductive bout at the end of life is semelparity. Neither of those is a spacing pattern."
+      "explanation": "Clumped dispersion is the spacing in a school of fish. Uniform dispersion occurs where stiff competition for resources exists. Penguin nests show that even spacing. Random dispersion occurs where habitat conditions are uniform and resource availability is constant. Dandelions are the example. Many offspring early in life, with little parental care, is an r-selected life history. One reproductive episode followed by death is semelparity. Neither of those is a spacing pattern."
     },
     {
       "type": "multiple_choice",
@@ -188,20 +188,20 @@
         "text": "Select every vital statistic collected to study demography."
       },
       "bank": [
-        "The number of genetically distinct individuals",
-        "The number of vegetatively reproduced individuals",
-        "The number of leaves, branches, tillers, stems, and flowers",
-        "Movement of seeds by dispersal and storage in a seed bank",
+        "The proportion of individuals still alive at each age",
+        "The average number of offspring produced at each age",
+        "The birth rate",
+        "The death rate",
         "The intrinsic rate of growth",
         "Carrying capacity"
       ],
       "answers": [
-        "The number of genetically distinct individuals",
-        "The number of vegetatively reproduced individuals",
-        "The number of leaves, branches, tillers, stems, and flowers",
-        "Movement of seeds by dispersal and storage in a seed bank"
+        "The proportion of individuals still alive at each age",
+        "The average number of offspring produced at each age",
+        "The birth rate",
+        "The death rate"
       ],
-      "explanation": "The vital statistics in these notes are counts used to study demography. They include the number of genetically distinct individuals and the number of vegetatively reproduced individuals. A plant that spreads by runners can be many attached copies of one genetic individual, so both counts matter. The notes also count leaves, branches, tillers, stems, and flowers. They include movement of seeds by dispersal and storage in a seed bank, because seeds can add individuals later. The intrinsic rate of growth and carrying capacity belong to the growth models. They are not these vital statistics. Life tables are a tool demographers use, and they are a separate list from these counts."
+      "explanation": "Vital statistics are the birth and death data used to study demography. They include the birth rate, the death rate, the proportion of individuals still alive at each age, and the average number of offspring produced at each age. A life table summarizes the survival numbers. A reproductive table summarizes the offspring numbers. The intrinsic rate of growth is the maximum per-individual increase when resources are unlimited. Carrying capacity is the size logistic growth rises toward. Both belong to the growth models. A count of leaves, stems, or seeds stored in a seed bank can describe a plant. It is not a vital statistic of the population."
     },
     {
       "type": "multiple_choice",
@@ -211,11 +211,11 @@
       "options": [
         "An age-specific summary of a population's survival pattern.",
         "A graph that assumes unlimited resources and a constant maximum growth rate.",
-        "A list of the Latin names of every species in a community.",
+        "A count of how many species share a community.",
         "The total number of individuals divided by the volume they occupy."
       ],
       "answer": "An age-specific summary of a population's survival pattern.",
-      "explanation": "A life table is an age-specific summary of a population's survival pattern. It records how survival changes from one age to the next. A graph of unlimited increase at a constant maximum rate is the exponential model, not a life table. A list of species names is not a survival summary. Individuals divided by volume is density. Demographers use the life table, along with survivorship curves and a reproductive table, to study size and structure through time."
+      "explanation": "A life table is an age-specific summary of a population's survival pattern. It records how survival changes from one age to the next. A graph of unlimited increase at a constant maximum rate is the exponential model, not a life table. A count of species is a community measure, not a survival summary for one population. Individuals divided by volume is density. Demographers use the life table, along with survivorship curves and a reproductive table, to study size and structure through time."
     },
     {
       "type": "select_all",
@@ -227,14 +227,14 @@
         "Survivorship curves",
         "Reproductive tables",
         "The exponential growth model",
-        "A map of climate zones"
+        "A count of how many species share the habitat"
       ],
       "answers": [
         "Life tables",
         "Survivorship curves",
         "Reproductive tables"
       ],
-      "explanation": "Demographers use life tables, survivorship curves, and reproductive tables. A life table is an age-specific summary of the survival pattern. A survivorship curve is the graph of that pattern, from the many young to the few that reach old age. A reproductive table records reproduction by age, so it shows when individuals actually produce offspring. The exponential growth model predicts a maximum rate of increase when resources are unlimited. It is a growth model, not one of these three tools. A map of climate zones describes the environment. It is not a demographic table."
+      "explanation": "Demographers use life tables, survivorship curves, and reproductive tables. A life table is an age-specific summary of the survival pattern. A survivorship curve is the graph of that pattern, from the many young to the few that reach old age. A reproductive table records reproduction by age, so it shows when individuals actually produce offspring. The exponential growth model predicts a maximum rate of increase when resources are unlimited. It is a growth model, not one of these three tools. A count of species describes a community. It is not a demographic table for one population."
     },
     {
       "type": "multiple_choice",
@@ -259,10 +259,10 @@
         "Density-dependent growth that accounts for resource scarcity and increases up to carrying capacity, K.",
         "Unlimited growth at the intrinsic rate, with no resource scarcity.",
         "Random spacing where habitat and resources are uniform and constant, as with dandelions.",
-        "One reproductive bout at the end of life, usually where resources are limited."
+        "One reproductive episode followed by death, as in salmon."
       ],
       "answer": "Density-dependent growth that accounts for resource scarcity and increases up to carrying capacity, K.",
-      "explanation": "Logistic growth is density-dependent and accounts for resource scarcity. The population increases up to carrying capacity, K. As the population approaches K, growth slows because resources are no longer enough for the same per-individual increase. Exponential growth does the opposite job in these notes: it predicts the maximum rate, the intrinsic rate of growth, when that scarcity is not included. Dandelions illustrate random dispersion. One reproductive bout at the end of life is semelparity, a life history, not the shape of logistic growth."
+      "explanation": "Logistic growth is density-dependent and accounts for resource scarcity. The population increases up to carrying capacity, K. As the population approaches K, growth slows because resources are no longer enough for the same per-individual increase. Exponential growth does the opposite job: it predicts the maximum rate, the intrinsic rate of growth, when that scarcity is not included. Dandelions illustrate random dispersion. One reproductive episode followed by death is semelparity, a life history, not the shape of logistic growth."
     },
     {
       "type": "multiple_choice",
@@ -297,7 +297,7 @@
         "Population boundaries are poorly defined",
         "Biomass may affect carrying capacity more than the number of individuals"
       ],
-      "explanation": "The growth models are limited in four ways named in the notes. Carrying capacities are rarely constant, because the environment and the resources change. Birth and death rates are not constant either, so a single intrinsic rate does not hold for long. Population boundaries are poorly defined, because it is often unclear who is inside the population. Biomass may affect carrying capacity more than the number of individuals. A few large individuals can use more resources than many small ones, so a count of bodies can miss the real demand. Resources are not always unlimited. That unlimited case is what the exponential model assumes, and it is not a limitation statement. Populations do not share one carrying capacity."
+      "explanation": "The growth models are limited in four ways. Carrying capacities are rarely constant, because the environment and the resources change. Birth and death rates are not constant either, so a single intrinsic rate does not hold for long. Population boundaries are poorly defined, because it is often unclear who is inside the population. Biomass may affect carrying capacity more than the number of individuals. A few large individuals can use more resources than many small ones, so a count of bodies can miss the real demand. Resources are not always unlimited. That unlimited case is what the exponential model assumes, and it is not a limitation statement. Populations do not share one carrying capacity."
     },
     {
       "type": "multiple_choice",
@@ -319,13 +319,13 @@
         "text": "Which organisms are semelparous?"
       },
       "options": [
-        "Animals that reproduce once, when they die, usually in places with limited resources.",
-        "Organisms that produce offspring continuously, such as mammals.",
-        "Populations whose growth is unrelated to population size.",
+        "Organisms that reproduce once and then die, such as salmon and agave.",
+        "Organisms that reproduce in repeated episodes across a lifetime, such as most mammals.",
+        "Populations whose per capita growth does not change with crowding.",
         "Subpopulations that live in favorable areas and produce emigrants."
       ],
-      "answer": "Animals that reproduce once, when they die, usually in places with limited resources.",
-      "explanation": "Semelparous animals reproduce when they die. That means one reproductive bout at the end of life, after which the animal dies. The notes place this life history usually where resources are limited. The animal spends its reproduction in that single bout rather than saving resources for later seasons. Organisms that produce offspring continuously, such as mammals, are iteroparous. Populations whose growth is unrelated to size are called r-selected in these notes. Subpopulations in favorable areas that produce emigrants are source populations. Those are not names for this one-bout life history."
+      "answer": "Organisms that reproduce once and then die, such as salmon and agave.",
+      "explanation": "Semelparous organisms have one reproductive episode and then die. Pacific salmon spawn once and die. An agave grows for years, flowers once, and dies. This life history is favored when an adult is unlikely to survive to another breeding season, or when one large effort produces far more offspring than saving resources for later would. It is not defined by scarce resources. Iteroparous organisms, such as most mammals, reproduce in more than one episode. Growth that does not change with crowding is density-independent growth. A source population produces emigrants. Neither of those is this one-bout life history."
     },
     {
       "type": "multiple_choice",
@@ -333,37 +333,37 @@
         "text": "Which organisms are iteroparous?"
       },
       "options": [
-        "Organisms that produce offspring continuously, such as mammals.",
-        "Animals that reproduce once, when they die, usually where resources are limited.",
-        "Populations whose growth changes with density and are called K-selected.",
+        "Organisms that reproduce in repeated episodes across a lifetime, such as most mammals.",
+        "Organisms that reproduce once and then die, such as salmon and agave.",
+        "Life histories favored by selection for competitive ability near carrying capacity.",
         "Sink populations that cannot continue existing without immigrants."
       ],
-      "answer": "Organisms that produce offspring continuously, such as mammals.",
-      "explanation": "Iteroparous organisms produce offspring continuously. Mammals are the example. Reproduction is spread across the life instead of being a single bout tied to death. Semelparous animals reproduce when they die, usually where resources are limited. K-selected, in these notes, names density-dependent populations, whose growth changes with density. A sink population is a patch that needs immigrants to continue existing. Continuous reproduction is the iteroparous life history, not a patch type and not the K-selected label."
+      "answer": "Organisms that reproduce in repeated episodes across a lifetime, such as most mammals.",
+      "explanation": "Iteroparous organisms reproduce more than once. Most mammals breed across several seasons, often with a gap between bouts, rather than producing offspring without a pause. Semelparous organisms, such as salmon and agave, reproduce once and then die. Selection for competitive ability near carrying capacity is K-selection, a statement about which traits are favored. A sink population is a patch that needs immigrants. Repeated reproduction is the iteroparous life history, not a mode of selection and not a patch type."
     },
     {
       "type": "drag_sentence",
       "prompt": {
-        "text": "Complete the sentence about density-independent and density-dependent populations."
+        "text": "Complete the sentence about r-selection and K-selection."
       },
       "sentence": [
-        "Populations whose growth is unrelated to population size are density-independent and are called ",
+        "Selection for early reproduction and many offspring when density is low is called ",
         null,
-        ". Populations whose growth changes with density are density-dependent and are called ",
+        ". Selection for competitive ability and greater parental care near carrying capacity is called ",
         null,
         "."
       ],
       "blanks": [
-        "r-selected",
-        "K-selected"
+        "r-selection",
+        "K-selection"
       ],
       "bank": [
-        "r-selected",
-        "K-selected",
-        "semelparous",
-        "iteroparous"
+        "r-selection",
+        "K-selection",
+        "semelparity",
+        "iteroparity"
       ],
-      "explanation": "These notes call density-independent populations r-selected, because their growth is unrelated to population size. Density-dependent populations are the opposite. They are called K-selected, because growth changes as density changes. The logistic model is the density-dependent model, and it rises toward K. Semelparous and iteroparous are life histories. Semelparous animals reproduce once, when they die. Iteroparous organisms, such as mammals, produce offspring continuously. Those words do not name the density relationship."
+      "explanation": "r-selection and K-selection name which life-history traits selection favors. r-selection favors a high rate of increase at low density: reproduce early, produce many offspring, and provide little care. K-selection favors traits that succeed when the population is close to carrying capacity: compete well and invest more in each offspring. Semelparity is one reproductive episode followed by death. Iteroparity is repeated reproduction across a lifetime. Those words count reproductive episodes. They do not name these two modes of selection. Density-dependent and density-independent describe whether a factor's effect changes with crowding. They are not the names of r-selection and K-selection."
     },
     {
       "type": "multiple_choice",
@@ -433,7 +433,7 @@
         "penguins",
         "dandelions"
       ],
-      "explanation": "A survivorship curve graphs the survival pattern that a life table summarizes. Type I, the human curve, stays high through early and middle life. Most deaths come late, so parental care and a long life put most mortality at old age. Type II, the squirrel curve, declines steadily. The chance of dying is about the same at each age. Type III, the oyster curve, drops sharply at the start. Many young are produced and most die, and the few that survive can live a long time. Penguins in these notes illustrate uniform nest spacing under stiff competition. Dandelions illustrate random spacing where habitat and resources are uniform and constant. Those examples are about dispersion, not about which survivorship type the animal has."
+      "explanation": "A survivorship curve graphs the survival pattern that a life table summarizes. Type I, the human curve, stays high through early and middle life. Most deaths come late, so parental care and a long life put most mortality at old age. Type II, the squirrel curve, declines steadily. The chance of dying is about the same at each age. Type III, the oyster curve, drops sharply at the start. Many young are produced and most die, and the few that survive can live a long time. Penguins illustrate uniform nest spacing under stiff competition. Dandelions illustrate random spacing where habitat and resources are uniform and constant. Those examples are about dispersion, not about which survivorship type the animal has."
     },
     {
       "type": "multiple_choice",
@@ -471,7 +471,7 @@
         "semelparous",
         "iteroparous"
       ],
-      "explanation": "A density-dependent factor changes birth or death rates as the population becomes more crowded. Competition for resources does this, and so does disease, which spreads more readily when individuals are close together. Scarce resources are why logistic growth slows as the population approaches K. These notes call populations regulated in this density-dependent way K-selected. A density-independent factor changes the population whether or not it is crowded. A storm or a hard freeze can kill individuals in a small population or a large one. These notes call populations whose growth is unrelated to population size r-selected. A storm is not limited to r-selected populations, and crowding is not limited to K-selected ones. The labels name how growth relates to density. Semelparous animals reproduce once, when they die. Iteroparous organisms, such as mammals, produce offspring continuously. Those are life histories, not these two kinds of factors."
+      "explanation": "A density-dependent factor changes birth or death rates as the population becomes more crowded. Competition for resources does this, and so does disease, which spreads more readily when individuals are close together. Scarce resources are why logistic growth slows as the population approaches K. A density-independent factor changes the population whether or not it is crowded. A storm or a hard freeze can kill individuals in a small population or a large one. These two words name the factors. They do not name life histories. r-selection favors many offspring at low density. K-selection favors competitive ability near carrying capacity. Semelparous organisms reproduce once and then die. Iteroparous organisms, such as most mammals, reproduce in repeated episodes. Those are life histories, not these two kinds of factors."
     },
     {
       "type": "multiple_choice",
@@ -496,10 +496,10 @@
         "Protect source populations in favorable areas, and keep individuals able to move between patches, because sinks persist only if immigrants arrive.",
         "Protect only sink populations, and block movement, so each patch has to persist with no immigrants and no emigrants.",
         "Hold every patch at the intrinsic rate of growth by assuming resources are unlimited.",
-        "Remove the distinction between sources and sinks by giving every patch the same Latin name."
+        "Move animals from sink patches into source patches, and block movement the other way."
       ],
       "answer": "Protect source populations in favorable areas, and keep individuals able to move between patches, because sinks persist only if immigrants arrive.",
-      "explanation": "A metapopulation persists when subpopulations in habitat patches can replace one another through movement. Source populations live in favorable areas and produce emigrants. Sink populations cannot continue existing without immigrants. Management therefore protects the sources, which supply those emigrants, and keeps individuals able to move between patches. Protecting only sinks, and blocking movement, removes the immigrants the sinks need and wastes the emigrants the sources produce. The intrinsic rate of growth is the maximum per-individual rate under unlimited resources. Real patches are not managed by pretending resources are unlimited. The Latin name does not change which patches are sources or sinks."
+      "explanation": "A metapopulation persists when subpopulations in habitat patches can replace one another through movement. Source populations live in favorable areas and produce emigrants. Sink populations cannot continue existing without immigrants. Management therefore protects the sources, which supply those emigrants, and keeps individuals able to move between patches. Protecting only sinks, and blocking movement, removes the immigrants the sinks need and wastes the emigrants the sources produce. Moving animals from sinks into sources takes individuals out of the patches that need immigrants. The intrinsic rate of growth is the maximum per-individual rate under unlimited resources. Real patches are not managed by pretending resources are unlimited."
     },
     {
       "type": "multiple_choice",
@@ -509,11 +509,11 @@
       "options": [
         "Resources used for offspring now cannot also be used to survive and reproduce later. A semelparous animal spends them on one bout and then dies. An iteroparous mammal keeps enough to survive and reproduce again.",
         "Reproduction always raises survival, so animals that produce more offspring always live longer.",
-        "Only r-selected populations reproduce, so survival has no connection to how many offspring are made.",
+        "Only organisms under r-selection reproduce, so survival has no connection to how many offspring are made.",
         "A sink population survives by producing emigrants, and reproduction has no cost in resources."
       ],
       "answer": "Resources used for offspring now cannot also be used to survive and reproduce later. A semelparous animal spends them on one bout and then dies. An iteroparous mammal keeps enough to survive and reproduce again.",
-      "explanation": "A life history has a limited budget of resources. Resources put into offspring now are not available for maintenance, survival, or a later bout of reproduction. That is the trade-off between reproduction and survival. A semelparous animal reproduces once, when it dies, usually where resources are limited. The whole reproductive budget goes into that one bout, and the adult does not survive to breed again. An iteroparous mammal produces offspring continuously and holds resources back so it can survive and reproduce at later times. More offspring do not automatically mean a longer life. The cost runs the other way. r-selected, in these notes, means growth is unrelated to population size. It does not mean that only those populations reproduce. A sink population continues because immigrants arrive. It does not survive by producing emigrants, and producing offspring still costs resources."
+      "explanation": "A life history has a limited budget of resources. Resources put into offspring now are not available for maintenance, survival, or a later bout of reproduction. That is the trade-off between reproduction and survival. A semelparous animal reproduces once and then dies. The whole reproductive budget goes into that one bout, and the adult does not survive to breed again. An iteroparous mammal reproduces in repeated episodes and holds resources back so it can survive and reproduce at later times. More offspring do not automatically mean a longer life. The cost runs the other way. r-selection favors many offspring when density is low. It does not mean that only those organisms reproduce. A sink population continues because immigrants arrive. It does not survive by producing emigrants, and producing offspring still costs resources."
     },
     {
       "type": "multiple_choice",
@@ -527,7 +527,7 @@
         "A type II survivorship curve, as in squirrels, forces the population count to swing up and down each generation."
       ],
       "answer": "Numbers rise and fall repeatedly because species affect one another's births and deaths, as when lynx and snowshoe hares drive each other's cycles, often together with food supply.",
-      "explanation": "A population cycle is a repeated rise and fall in numbers. The cycle can come from complex interactions rather than from one population growing alone. Lynx eat snowshoe hares. When hares are common, lynx increase. More lynx then reduce the hares, lynx later decline, and hares can increase again. Food shortage for the hares can reinforce the same swing, so predation and food act together. That is more than a single species approaching a constant size. Logistic growth toward K does not by itself make this repeated cycle, and the notes already say carrying capacity is rarely constant. A fixed K is not the cause of the oscillation. A type II curve, as in squirrels, means a steady chance of dying at each age. It describes survival within a life. It does not force the population total to swing each generation."
+      "explanation": "A population cycle is a repeated rise and fall in numbers. The cycle can come from complex interactions rather than from one population growing alone. Lynx eat snowshoe hares. When hares are common, lynx increase. More lynx then reduce the hares, lynx later decline, and hares can increase again. Food shortage for the hares can reinforce the same swing, so predation and food act together. That is more than a single species approaching a constant size. Logistic growth toward K does not by itself make this repeated cycle, and carrying capacity is rarely constant. A fixed K is not the cause of the oscillation. A type II curve, as in squirrels, means a steady chance of dying at each age. It describes survival within a life. It does not force the population total to swing each generation."
     }
   ]
 }
